@@ -1,4 +1,4 @@
-# Flutter
+# [Flutter](https://github.com/flutter/flutter)
 Flutters enables you to craft enjoyable experiences for users for mobile, web and desktop from a single codebase.
 
 Some qualities of **Flutter**:
