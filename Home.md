@@ -10,7 +10,7 @@
 * [Ege Can Kaya](https://github.com/bounswe/2021SpringGroup2/wiki/Ege-Can-Kaya)
 * [Bengisu Özaydın](https://github.com/bounswe/2021SpringGroup2/wiki/Bengisu-Özaydın)
 * [Mehmet Saraçoğlu](https://github.com/bounswe/2021SpringGroup2/wiki/Mehmet-Sara%C3%A7o%C4%9Flu)
-* Kerem Zaman
+* [Kerem Zaman](https://github.com/bounswe/2021SpringGroup2/wiki/Kerem-Zaman)
 
 ## Research
 * [Some interesting GitHub repositories](https://github.com/bounswe/2021SpringGroup2/wiki/Some-interesting-GitHub-repositories)
