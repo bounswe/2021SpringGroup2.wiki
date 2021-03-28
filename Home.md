@@ -14,7 +14,7 @@
 
 ## Research
 * [Some interesting GitHub repositories](https://github.com/bounswe/2021SpringGroup2/wiki/Some-interesting-GitHub-repositories)
-* Git study
+* [Git study](https://github.com/bounswe/2021SpringGroup2/wiki/Git-study)
 
 ## Platforms
 
