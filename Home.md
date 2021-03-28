@@ -26,8 +26,7 @@
 * You can find our plan in a nice table format in the following link: [Communication plan](https://github.com/bounswe/2021SpringGroup2/wiki/Communication-plan)
 
 ## Meeting notes
-
-All the meeting notes can be found in this link: [Meeting Notes](https://github.com/bounswe/2021SpringGroup2/wiki/Meeting-Notes)
+* [Meeting notes](https://github.com/bounswe/2021SpringGroup2/wiki/Meeting-notes)
 
 
 
