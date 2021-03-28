@@ -1,7 +1,7 @@
 # CMPE352 2021 Spring Group 2 wiki
 
 ## Our squad
-* Doğukan Akar
+* [Doğukan Akar](https://github.com/bounswe/2021SpringGroup2/wiki/Do%C4%9Fukan-Akar)
 * [Şefika Akman](https://github.com/bounswe/2021SpringGroup2/wiki/%C5%9Eefika-Akman)
 * [Ömer Arslan](https://github.com/bounswe/2021SpringGroup2/wiki/%C3%96mer-Arslan)
 * [İbrahim Kağan Bayat](https://github.com/bounswe/2021SpringGroup2/wiki/%C4%B0brahim-Ka%C4%9Fan-Bayat)
