@@ -18,3 +18,7 @@ QT is a widely used GUI language. Well known programs like AutoCAD, KDE Display 
 ## [Seaborn Python Library](https://github.com/mwaskom/seaborn)
 
 This repository includes the source code of the Seaborn library of Python which is widely used in data science. It allows us quickly to create graphs, plots, and much more about a person needs while working a subject about data processing. (Contributor: [Mehmet Saraçoğlu](https://github.com/bounswe/2021SpringGroup2/wiki/Mehmet-Sara%C3%A7o%C4%9Flu))
+
+## [GTKWave](https://github.com/gtkwave/gtkwave)
+
+GTKWave is a program which shows the signals of a circuit. It waits the input in Verilog language, and shows a nice output using GUI. This repository is also created nicely and well-organized. (Contributor: [Mehmet Saraçoğlu](https://github.com/bounswe/2021SpringGroup2/wiki/Mehmet-Sara%C3%A7o%C4%9Flu))
