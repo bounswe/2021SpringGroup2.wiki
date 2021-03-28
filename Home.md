@@ -11,3 +11,7 @@
 * Bengisu Özaydın
 * Mehmet Saraçoğlu
 * Kerem Zaman
+
+## Research
+* Some interesting GitHub repositories
+* Git study
