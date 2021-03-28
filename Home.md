@@ -8,7 +8,7 @@
 * Şefika Akman
 * Ömer Arslan
 * [İbrahim Kağan Bayat](https://github.com/bounswe/2021SpringGroup2/wiki/%C4%B0brahim-Ka%C4%9Fan-Bayat)
-* Berkay Döner
+* {Berkay Döner](https://github.com/bounswe/2021SpringGroup2/wiki/Berkay-D%C3%B6ner)
 * Ahmet Necip Görgülü
 * [Ege Can Kaya](https://github.com/bounswe/2021SpringGroup2/wiki/Ege-Can-Kaya)
 * [Bengisu Özaydın](https://github.com/bounswe/2021SpringGroup2/wiki/Bengisu-Özaydın)
