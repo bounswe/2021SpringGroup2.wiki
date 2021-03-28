@@ -1,2 +1,3 @@
 ## Communication Plan
-> dd
+* d
+* s
