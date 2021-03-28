@@ -18,6 +18,10 @@
 * Deciding on meeting times.
 * Overall learning about github and wiki pages.
 # Meeting Notes
-* We read about the assignment together and worked out a road map.
-* Everyone was assigned to a unique task in order to tidy up our repository.
-
+* Discussed available hours for meetings
+* Prepared the communication plan
+* Created the wiki home page, personal pages, github repository research page and git study page
+* Created issues and made assignments
+* Modified the README doc of the repository
+* Filled out the repository research page
+* Decided that everybody documents their personal effort after the meeting.
