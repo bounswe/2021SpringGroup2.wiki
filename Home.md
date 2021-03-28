@@ -1,8 +1,5 @@
 # CMPE352 2021 Spring Group 2 wiki
 
-[NOHUT](https://eksisozluk.com/)
-
-
 ## Our squad
 * Doğukan Akar
 * Şefika Akman
