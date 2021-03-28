@@ -1,5 +1,9 @@
-*[An example, which is about Verilog language.](https://github.com/steveicarus/iverilog)
+*[Verilog Language](https://github.com/steveicarus/iverilog)
 
-*[V language github page.](https://github.com/vlang/v)
+*[V language](https://github.com/vlang/v)
 
-*[QT-everywhere-opensource page.](https://github.com/wweiradio/qt-everywhere-opensource)
+*[QT-everywhere-opensource](https://github.com/wweiradio/qt-everywhere-opensource)
+
+*[Seaborn Python Library](https://github.com/mwaskom/seaborn)
+
+*[GTKWave](https://github.com/gtkwave/gtkwave)
