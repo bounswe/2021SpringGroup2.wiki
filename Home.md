@@ -7,7 +7,7 @@
 * İbrahim Kağan Bayat
 * Berkay Döner
 * Ahmet Necip Görgülü
-* Ege Can Kaya
+* [Ege Can Kaya](https://github.com/bounswe/2021SpringGroup2/wiki/Ege-Can-Kaya)
 * Bengisu Özaydın
 * Mehmet Saraçoğlu
 * Kerem Zaman
