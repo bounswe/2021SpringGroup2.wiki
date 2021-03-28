@@ -9,7 +9,7 @@
 * Ahmet Necip Görgülü
 * [Ege Can Kaya](https://github.com/bounswe/2021SpringGroup2/wiki/Ege-Can-Kaya)
 * [Bengisu Özaydın](https://github.com/bounswe/2021SpringGroup2/wiki/Bengisu-Özaydın)
-* Mehmet Saraçoğlu
+* [Mehmet Saraçoğlu](https://github.com/bounswe/2021SpringGroup2/wiki/Mehmet-Sara%C3%A7o%C4%9Flu)
 * Kerem Zaman
 
 ## Research
