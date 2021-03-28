@@ -1,1 +1,0 @@
-Doğukan Akar
