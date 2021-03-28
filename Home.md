@@ -21,5 +21,9 @@
 * Discord
 * Whatsapp
 
+## Communication plan
+
+
+
 
 
