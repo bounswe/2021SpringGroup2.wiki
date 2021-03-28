@@ -13,7 +13,7 @@
 * Kerem Zaman
 
 ## Research
-* [Some interesting GitHub repositories](https://github.com/bounswe/2021SpringGroup2.wiki.git)
+* [Some interesting GitHub repositories](https://github.com/bounswe/2021SpringGroup2/wiki/Some-interesting-GitHub-repositories)
 * Git study
 
 ## Platforms
