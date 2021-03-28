@@ -1,6 +1,6 @@
 Welcome to the 2021SpringGroup2 wiki!
 
-# Our squad
+## Our squad
 * Doğukan Akar
 * Şefika Akman
 * Ömer Arslan
