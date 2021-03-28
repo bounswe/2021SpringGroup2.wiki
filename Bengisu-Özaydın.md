@@ -1,1 +1,1 @@
-# [Repository research](https://github.com/bounswe/2021SpringGroup2/wiki/Bengisu-Özaydın-Repository-Research)
+[Repository research](https://github.com/bounswe/2021SpringGroup2/wiki/Bengisu-Özaydın-Repository-Research)
