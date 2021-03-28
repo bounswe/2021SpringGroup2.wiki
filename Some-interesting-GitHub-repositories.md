@@ -23,7 +23,7 @@ This repository includes the source code of the Seaborn library of Python which 
 
 GTKWave is a program which shows the signals of a circuit. It waits the input in Verilog language, and shows a nice output using GUI. This repository is also created nicely and well-organized. (Contributor: [Mehmet Saraçoğlu](https://github.com/bounswe/2021SpringGroup2/wiki/Mehmet-Sara%C3%A7o%C4%9Flu))
 
-# [Flutter](https://github.com/flutter/flutter)
+## [Flutter](https://github.com/flutter/flutter)
 Flutters enables you to craft enjoyable experiences for users for mobile, web and desktop from a single codebase.
 
 Some qualities of **Flutter**:
@@ -32,6 +32,27 @@ Some qualities of **Flutter**:
 * It's powered by the same hardware-accelerated 2D graphics library that underpins Chrome and Android: Skia. That means it's fast.
 * With the help of stateful hot reload, Flutter let's you see the changes you made to your code instantly.
 * Flutter works with whatever development tool you're using including Visual Studio Code.
-# [Physarum](https://github.com/fogleman/physarum)
+## [Physarum](https://github.com/fogleman/physarum)
 
 This is a slime mold simulation. The name is based on Physarum polycephalum slime mold. This simple algorithm generates some cool outputs makes you feel as if you are looking through a microscope.
+
+## [Transformers](https://github.com/huggingface/transformers)
+
+HuggingFace Transformers is one of the most powerful tools in modern NLP. It gathers implementations and pretrained weights of the state-of-the-art models into the single library by providing related interfaces for fast experimenting and fast deployment. The thing I most like about the Transformers is that it's a very useful tool for both research and productionizing the most up-to-date techniques. Also, the implementations provided inside the library are clean and very well-documented. 
+
+
+## [youtube-dl](https://github.com/ytdl-org/youtube-dl)
+
+youtube-dl is the greatest video downloader for YouTube with a large number of options to customize. It can be used as either a standalone script or a Python package with the same functionality. It makes automated video downloading process super-easy for YouTube.
+
+
+## [linux](https://github.com/torvalds/linux)
+
+We can barely say that the Linux kernel is one of the most sophiscated open-source projects in the GitHub. The craziest thing about this repository is you can see the progress of the Linux kernel commit by commit since 2005. If you be a nice developer, you can see a recently committed code by Linus Torvalds himself.
+
+![A recently committed code by Linus Torvalds](https://i.imgur.com/WeASZUP.png)
+
+
+## [AllenNLP](https://github.com/allenai/allennlp)
+
+AllenNLP is a well-designed NLP framework built on PyTorch for making development of new state-of-the-art models easier. It has a very flexible and easy-to-use structure. You can easily design your own brand-new architecture by using the default building blocks. Moreover, you can easily define new blocks to build your architecture with.
