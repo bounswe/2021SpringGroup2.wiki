@@ -1,6 +1,6 @@
 ## [An example, which is about Verilog language.](https://github.com/steveicarus/iverilog) 
 
-This is about the source code of Verilog language. It is a completely professional page, which is downloaded and inspected by the a lot of programmers. It includes every part of we need to do.
+This is about the source code of Verilog language. It is a completely professional page, which is downloaded and inspected by the a lot of programmers. It includes every part of we need to do. (Contributor: [Mehmet Saraçoğlu](https://github.com/bounswe/2021SpringGroup2/wiki/Mehmet-Sara%C3%A7o%C4%9Flu))
 
 ## [A collection of high-impact and state-of-the-art methods for superresolution problems using deep learning](https://github.com/YapengTian/Single-Image-Super-Resolution)
 
