@@ -10,7 +10,7 @@ V is a new programming language that is a compiled very fast, and provides sever
 
 ## [PyTorch, a Python package for Tensor computation with strong GPU acceleration](https://github.com/pytorch/pytorch)
 
-## [QT-everywhere-opensource page.](https://github.com/wweiradio/qt-everywhere-opensource)
+## [QT-everywhere-opensource](https://github.com/wweiradio/qt-everywhere-opensource)
 
 QT is a widely used GUI language. Well known programs like AutoCAD, KDE Display Manager, Telegram and more is created by this language. This repository is created nicely and holds information that we need to see. (Contributor: [Mehmet Saraçoğlu](https://github.com/bounswe/2021SpringGroup2/wiki/Mehmet-Sara%C3%A7o%C4%9Flu))
 
