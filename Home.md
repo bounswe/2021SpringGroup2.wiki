@@ -5,7 +5,7 @@
 
 ## Our squad
 * Doğukan Akar
-* Şefika Akman(https://github.com/bounswe/2021SpringGroup2/wiki/%C5%9Eefika-Akman)
+* Şefika Akman
 * Ömer Arslan
 * [İbrahim Kağan Bayat](https://github.com/bounswe/2021SpringGroup2/wiki/%C4%B0brahim-Ka%C4%9Fan-Bayat)
 * [Berkay Döner](https://github.com/bounswe/2021SpringGroup2/wiki/Berkay-D%C3%B6ner)
