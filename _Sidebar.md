@@ -3,6 +3,7 @@
 [Git study](https://github.com/bounswe/2021SpringGroup2/wiki/Git-study)<br>
 [Communication plan](https://github.com/bounswe/2021SpringGroup2/wiki/Communication-plan)<br>
 [Meeting Notes](https://github.com/bounswe/2021SpringGroup2/wiki/Meeting-Notes)
+
 People
 * [Doğukan Akar](https://github.com/bounswe/2021SpringGroup2/wiki/Do%C4%9Fukan-Akar)
 * [Şefika Akman](https://github.com/bounswe/2021SpringGroup2/wiki/%C5%9Eefika-Akman)
