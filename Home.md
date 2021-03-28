@@ -22,7 +22,7 @@
 * Whatsapp
 
 ## Communication plan
-* [Communication plan](https://github.com/bounswe/2021SpringGroup2/wiki/Communication-plan)
+* You can find our plan in a nice table format in the following link: [Communication plan](https://github.com/bounswe/2021SpringGroup2/wiki/Communication-plan)
 
 
 
