@@ -15,3 +15,11 @@
 ## Research
 * Some interesting GitHub repositories
 * Git study
+
+## Platforms
+
+* Discord
+* Whatsapp
+
+
+
