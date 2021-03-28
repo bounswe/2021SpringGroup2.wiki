@@ -1,6 +1,7 @@
 [Home](https://github.com/bounswe/2021SpringGroup2/wiki)<br>
 [Some interesting GitHub repositories](https://github.com/bounswe/2021SpringGroup2/wiki/Some-interesting-GitHub-repositories)<br>
 [Git study](https://github.com/bounswe/2021SpringGroup2/wiki/Git-study)<br>
+[Communication plan](https://github.com/bounswe/2021SpringGroup2/wiki/Communication-plan)<br>
 People
 * [Doğukan Akar](https://github.com/bounswe/2021SpringGroup2/wiki/Do%C4%9Fukan-Akar)
 * [Şefika Akman](https://github.com/bounswe/2021SpringGroup2/wiki/%C5%9Eefika-Akman)
