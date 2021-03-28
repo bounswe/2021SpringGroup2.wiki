@@ -18,7 +18,7 @@
 
 ## Platforms
 
-* Discord
+* Discord, [Join Us On Discord!](https://discord.gg/S7gFUqH9)
 * Whatsapp
 
 ## Communication plan
