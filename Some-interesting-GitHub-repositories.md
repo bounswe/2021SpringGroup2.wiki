@@ -4,6 +4,8 @@ This is about the source code of Verilog language. It is a completely profession
 
 ## [A collection of high-impact and state-of-the-art methods for superresolution problems using deep learning](https://github.com/YapengTian/Single-Image-Super-Resolution)
 
-## [V language github page.](https://github.com/vlang/v)
+## [V language Github page.](https://github.com/vlang/v)
+
+V is a new programming language that is a compiled very fast, and provides several major improvements. Github page consists of the necessary codes about its compiler. Its page is created well and is organized. (Contributor: [Mehmet Saraçoğlu](https://github.com/bounswe/2021SpringGroup2/wiki/Mehmet-Sara%C3%A7o%C4%9Flu))
 
 ## [PyTorch, a Python package for Tensor computation with strong GPU acceleration](https://github.com/pytorch/pytorch)
