@@ -20,6 +20,7 @@
 
 * Discord, [Join Us On Discord!](https://discord.gg/S7gFUqH9)
 * Whatsapp
+* Zoom
 
 ## Communication plan
 * You can find our plan in a nice table format in the following link: [Communication plan](https://github.com/bounswe/2021SpringGroup2/wiki/Communication-plan)
