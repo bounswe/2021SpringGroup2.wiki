@@ -13,3 +13,7 @@ V is a new programming language that is a compiled very fast, and provides sever
 ## [QT-everywhere-opensource page.](https://github.com/wweiradio/qt-everywhere-opensource)
 
 QT is a widely used GUI language. Well known programs like AutoCAD, KDE Display Manager, Telegram and more is created by this language. This repository is created nicely and holds information that we need to see.
+
+## [Seaborn Python Library](https://github.com/mwaskom/seaborn)
+
+This repository includes the source code of the Seaborn library of Python which is widely used in data science. It allows us quickly to create graphs, plots, and much more about a person needs while working a subject about data processing.
