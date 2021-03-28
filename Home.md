@@ -1,4 +1,4 @@
-Welcome to the 2021SpringGroup2 wiki!
+Welcome to the CMPE352 2021 Spring - Group 2's wiki!
 
 ## Our squad
 * Doğukan Akar
