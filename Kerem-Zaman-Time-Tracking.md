@@ -1,0 +1,8 @@
+# Week 1 (23-30 March 2021)
+
+| Task  | Type | Duration
+| ------ | ---- |----|
+| Attending group meeting  | Meeting  | 2 hours  |
+| Research about interesting Github repositories and documenting them   | Research, Documentation  | 45 mins  |
+| Creating personal wiki page | Documentation | 15 mins |
+| Opening issues and editing some issues | Organization | 10 mins |
