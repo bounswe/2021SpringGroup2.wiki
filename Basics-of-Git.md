@@ -81,12 +81,12 @@ Apply the changes in the remote repository to the local repository.
 
 
 ## References  
-*https://www.atlassian.com/git/tutorials
-*https://github.com/joshnh/Git-Commands/blob/master/README.md
-*https://www.javatpoint.com/git
-*https://git-scm.com/docs
-*https://www.fatalerrors.org/a/git-basic-operations-and-branch-management.html
-*https://stackoverflow.com/questions/8358035/whats-the-difference-between-git-revert-checkout-and-reset
+* https://www.atlassian.com/git/tutorials  
+* https://github.com/joshnh/Git-Commands/blob/master/README.md  
+* https://www.javatpoint.com/git  
+* https://git-scm.com/docs  
+* https://www.fatalerrors.org/a/git-basic-operations-and-branch-management.html  
+* https://stackoverflow.com/questions/8358035/whats-the-difference-between-git-revert-checkout-and-reset  
 
 
 
