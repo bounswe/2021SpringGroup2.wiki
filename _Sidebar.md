@@ -1,10 +1,11 @@
+# General
 [Home](https://github.com/bounswe/2021SpringGroup2/wiki)<br>
 [Some interesting GitHub repositories](https://github.com/bounswe/2021SpringGroup2/wiki/Some-interesting-GitHub-repositories)<br>
 [Git study](https://github.com/bounswe/2021SpringGroup2/wiki/Git-study)<br>
 [Communication plan](https://github.com/bounswe/2021SpringGroup2/wiki/Communication-plan)<br>
 [Meeting Notes](https://github.com/bounswe/2021SpringGroup2/wiki/Meeting-Notes)
 
-People
+# People
 * [Doğukan Akar](https://github.com/bounswe/2021SpringGroup2/wiki/Do%C4%9Fukan-Akar)
 * [Şefika Akman](https://github.com/bounswe/2021SpringGroup2/wiki/%C5%9Eefika-Akman)
 * [Ömer Arslan](https://github.com/bounswe/2021SpringGroup2/wiki/%C3%96mer-Arslan)
@@ -15,3 +16,7 @@ People
 * [Bengisu Özaydın](https://github.com/bounswe/2021SpringGroup2/wiki/Bengisu-Özaydın)
 * [Mehmet Saraçoğlu](https://github.com/bounswe/2021SpringGroup2/wiki/Mehmet-Sara%C3%A7o%C4%9Flu)
 * [Kerem Zaman](https://github.com/bounswe/2021SpringGroup2/wiki/Kerem-Zaman)
+
+# [Meeting Notes](https://github.com/bounswe/2021SpringGroup2/wiki/Meeting-Notes)
+* [Week 1](https://github.com/bounswe/2021SpringGroup2/wiki/Meeting-Notes-%231)
+
