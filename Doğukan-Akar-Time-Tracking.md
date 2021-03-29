@@ -1,3 +1,4 @@
+# Week 1
 | Task  | Duration | Type of Work |
 | ------------- | ------------- | ------------- |
 | Meeting with the Team  | 2 Hours | Organization |
