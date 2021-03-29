@@ -1,4 +1,5 @@
 * Watching [this](https://www.youtube.com/watch?v=3RjQznt-8kE&list=PL4cUxeGkcC9goXbgTDQ0n_4TBzOO0ocPR) git and github tutorial and some other tutorials for github. (Task: Learning git and github) (1.5 hour) (Study)
+* Completing github tutorial (Task: Learning Github) (30 min) (Study)
 * Planned Discord meeting (Task: Arranging our repository) (2 hour) (Meeting)
 * Task: Creating personal and time tracking wiki pages (30 min) (Documentation)
 * Task: Searching and creating wiki page for interesting Github repositories (1 hour) (Documentation, Research)
