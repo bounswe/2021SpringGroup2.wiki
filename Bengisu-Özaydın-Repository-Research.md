@@ -8,7 +8,6 @@
 ***
 ### [_every-programmer-should-know_ by _mtdvio_](https://github.com/mtdvio/every-programmer-should-know)
 * A curation of resources for software engineers.
-* Is open to contribution.
 * The most useful aspect of this repo is that quality is preferred over quantity in a curation.
 * The resources are mostly technical, though important non-technical topics are also provided.
 ***
