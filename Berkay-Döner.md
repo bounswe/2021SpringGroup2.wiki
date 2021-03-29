@@ -9,6 +9,8 @@ I am a senior computer engineering student at Boğaziçi University. My main int
 * SQL
 * PyTorch
 * Keras
+### Time Tracking  
+You can access my personal efforts from [here](https://github.com/bounswe/2021SpringGroup2/wiki/Time-Tracking---Berkay-D%C3%B6ner)
 ### Contact Me
 * [LinkedIn](https://www.linkedin.com/in/berkaydoner/)  
 * [Github](https://github.com/berkaydoner)
