@@ -11,9 +11,9 @@ During the first week, we mostly spent our time learning Git and setting up Wiki
 **Details:** I assembled the articles and manual pages I have found. I also searched for some diagrams to include in the page. Even though I did not write a very long Wiki page, it still took me some time.  
 
 ### Task: GitHub Repository Research  
-**Duration:** 30 minutes  
+**Duration:** 35 minutes  
 **Type of Work:** Research  
-**Details:** I decided my favorite repository easily because it was a repository I was using for a time. I just checked its Wiki page to prepare a good summary.  
+**Details:** I decided one of the repositories easily because it was a repository I was using for a time. I just checked its Wiki page to prepare a good summary. I also searched and added one more repository.
 
 ### Task: Writing the Personal Wiki Page  
 **Duration:** 10 minutes  
