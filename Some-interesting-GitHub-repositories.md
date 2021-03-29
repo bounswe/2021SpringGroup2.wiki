@@ -4,11 +4,19 @@ This is about the source code of Verilog language. It is a completely profession
 
 ## [A collection of high-impact and state-of-the-art methods for superresolution problems using deep learning](https://github.com/YapengTian/Single-Image-Super-Resolution)
 
+Superresolution is a very interesting hot topic in deep learning. It involves inferring a higher-resolution image from a lower-resolution without losing the visual semantics of the image. This repository is a survey of the latest methods used in superresolution problems.
+
+Contributor: Ege Can Kaya
+
 ## [V Language](https://github.com/vlang/v)
 
 V is a new programming language that is a compiled very fast, and provides several major improvements. Github page consists of the necessary codes about its compiler. Its page is created well and is organized. (Contributor: [Mehmet Saraçoğlu](https://github.com/bounswe/2021SpringGroup2/wiki/Mehmet-Sara%C3%A7o%C4%9Flu))
 
-## [PyTorch, a Python package for Tensor computation with strong GPU acceleration](https://github.com/pytorch/pytorch)
+## [PyTorch](https://github.com/pytorch/pytorch)
+
+PyTorch is a Python package for Tensor computation with strong GPU acceleration. It is widely used in deep learning problems and provides users with an excellent toolset suited for tensor manipulation and neural network creation. 
+
+Contributor: Ege Can Kaya
 
 ## [QT-everywhere-opensource](https://github.com/wweiradio/qt-everywhere-opensource)
 
