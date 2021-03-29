@@ -33,6 +33,16 @@ CompressAI is a PyTorch library that provides easy to use data compression, spec
 * Its license permits even commercial use in addition to private and patent use.  
 
 Contributor: Berkay Döner
+
+## [Face Recognition](https://github.com/ageitgey/face_recognition)  
+
+This GitHub page includes some state-of-the-art face recognition models. 
+* Has a Wiki page that answers almost all errors. I only had to check Wiki for several errors I encountered. 
+* Serves many purposes such as identifying faces in a photo, drawing boxes around faces and blink detection.
+* Very easy to use, it contains many examples for several cases that can be easily modified.
+* Has a very high accuracy.
+
+Contributor: Berkay Döner
 ## [Seaborn Python Library](https://github.com/mwaskom/seaborn)
 
 This repository includes the source code of the Seaborn library of Python which is widely used in data science. It allows us quickly to create graphs, plots, and much more about a person needs while working a subject about data processing. (Contributor: [Mehmet Saraçoğlu](https://github.com/bounswe/2021SpringGroup2/wiki/Mehmet-Sara%C3%A7o%C4%9Flu))
