@@ -1,0 +1,5 @@
+* Watching [this](https://www.youtube.com/watch?v=3RjQznt-8kE&list=PL4cUxeGkcC9goXbgTDQ0n_4TBzOO0ocPR) git and github tutorial and some other tutorials for github. (1.5 hour) (Study)
+* Planned Discord meeting (2 hour) (Meeting)
+* Creating personal and time tracking wiki pages (30 min)(Documentation)
+* Searching and creating wiki page for interesting Github repositories (1 hour) (Documentation, Research)
+* Creating infrastructure setup document (30 min) (Documentation)
