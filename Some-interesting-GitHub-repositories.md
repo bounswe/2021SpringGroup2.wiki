@@ -14,7 +14,17 @@ V is a new programming language that is a compiled very fast, and provides sever
 
 QT is a widely used GUI language. Well known programs like AutoCAD, KDE Display Manager, Telegram and more is created by this language. This repository is created nicely and holds information that we need to see. (Contributor: [Mehmet Saraçoğlu](https://github.com/bounswe/2021SpringGroup2/wiki/Mehmet-Sara%C3%A7o%C4%9Flu))
 
+## [CompressAI](https://github.com/InterDigitalInc/CompressAI)
 
+CompressAI is a PyTorch library that provides easy to use data compression, specifically image/video compression, tools. It contains deep learning based data compression models that can be trained easily on many datasets. It also includes pre-trained state-of-the-art models for image compression.
+* Has a detailed Wiki page that shows the installation and training processes. It also explains the structures of the models.
+* Has evaluation scripts that measures the performance with respect to several metrics.
+* Allows training directly on images, it converts images to tensors automatically.
+* Models are written as Python classes. This allows users to modify and improve such models easily.
+* Since learned image compression is a very recent research area, CompressAI is one of the very first efforts to assemble such research.
+* Its license permits even commercial use in addition to private and patent use.  
+
+Contributor: Berkay Döner
 ## [Seaborn Python Library](https://github.com/mwaskom/seaborn)
 
 This repository includes the source code of the Seaborn library of Python which is widely used in data science. It allows us quickly to create graphs, plots, and much more about a person needs while working a subject about data processing. (Contributor: [Mehmet Saraçoğlu](https://github.com/bounswe/2021SpringGroup2/wiki/Mehmet-Sara%C3%A7o%C4%9Flu))
