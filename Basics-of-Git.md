@@ -9,6 +9,7 @@ Git is an open-source Version Control System software that was developed by Linu
 
 **Repository** is the main project directory under the `./git` folder. It stores commits and branches to track the history. Note that, there are both local and remote repositories. Remote repositories are usually stored on a network. Local repository is changed through commits and remote repository is changed through push and pull commands.  
 
+
 ![File Storage](https://www.fatalerrors.org/images/blog/ae380c79400f164b3607a9a9c00f2e50.jpg)
 
 **Branches** are similar to the "branches" of a tree in a way that they are diverging from the main line. In Git, a branch represents a separate development environment from the main environment. It allows users to make changes in their repository without changing or breaking the main line. The default branch is called the **master**. At the end of the development of a new feature, a branch can be merged with other branches. Also, checkout command can be used to switch between branches.  
@@ -80,9 +81,12 @@ Apply the changes in the remote repository to the local repository.
 
 
 ## References  
-*
-*
-*
+*https://www.atlassian.com/git/tutorials
+*https://github.com/joshnh/Git-Commands/blob/master/README.md
+*https://www.javatpoint.com/git
+*https://git-scm.com/docs
+*https://www.fatalerrors.org/a/git-basic-operations-and-branch-management.html
+*https://stackoverflow.com/questions/8358035/whats-the-difference-between-git-revert-checkout-and-reset
 
 
 
