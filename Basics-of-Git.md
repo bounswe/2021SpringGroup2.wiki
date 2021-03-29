@@ -1,6 +1,6 @@
 ## What is Git?
 
-Git is an open-source Version Control System software that was developed by Linus Torvalds who is also the genius behind Linux kernel. Version Control System software products aim to provide an environment for software developers to collaborate without causing any conflicts or overwriting. Git is also a distributed system such that all users have their own repositories in addition to the main repository, this provides a nice backup system. Git is the most popular Version Control System software and definitely worth to learn. 
+Git is an open-source Version Control System software that was developed by Linus Torvalds who is also the genius behind Linux kernel. Version Control System software products aim to provide an environment for software developers to collaborate without causing any conflicts or overwriting. Git is also a distributed system such that all users have their own repositories in addition to the main repository, which provides a nice backup system. Git is the most popular Version Control System software and definitely worth to learn. 
 
 ## Basic Concepts
 **Working Directory** is where the files are first modified. After modifications, some files are moved to the staging area. Add is used to move files from this stage to stating area.
