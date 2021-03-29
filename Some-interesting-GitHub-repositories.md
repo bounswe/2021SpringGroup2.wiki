@@ -42,7 +42,8 @@ This GitHub page includes some state-of-the-art face recognition models.
 * Very easy to use, it contains many examples for several cases that can be easily modified.
 * Has a very high accuracy.
 
-Contributor: Berkay Döner
+Contributor: Berkay Döner  
+
 ## [Seaborn Python Library](https://github.com/mwaskom/seaborn)
 
 This repository includes the source code of the Seaborn library of Python which is widely used in data science. It allows us quickly to create graphs, plots, and much more about a person needs while working a subject about data processing. (Contributor: [Mehmet Saraçoğlu](https://github.com/bounswe/2021SpringGroup2/wiki/Mehmet-Sara%C3%A7o%C4%9Flu))
