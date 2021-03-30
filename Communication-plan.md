@@ -3,7 +3,7 @@
 | Audience  | Purpose | Where | When |
 | ------------- | ------------- | ------------- | ------------- |
 | All Team Members  | General Discussion | Whatsapp | Anytime |
-| All Team Members | Reviewing the freshly given assignment  | Discord | Tuesday at 17:00 |
-| All Team Members | Working on the Assignment  | Discord | Will be decided on Tuesdays |
+| All Team Members | Initial meeting to review the weekly Assignment  | Discord | Wednesdays at 21:00 |
+| All Team Members | Extra meeting if needed | Discord | Will be decided on Wednesday meetings |
 
 
