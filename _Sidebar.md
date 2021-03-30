@@ -18,4 +18,5 @@
 
 # [Meeting Notes](https://github.com/bounswe/2021SpringGroup2/wiki/Meeting-Notes)
 * [Week 1](https://github.com/bounswe/2021SpringGroup2/wiki/Meeting-Notes-%231)
+* [Week 2 - Meeting 1](https://github.com/bounswe/2021SpringGroup2/wiki/Meeting-Notes-%232)
 
