@@ -17,6 +17,6 @@
 * [Kerem Zaman](https://github.com/bounswe/2021SpringGroup2/wiki/Kerem-Zaman)
 
 # [Meeting Notes](https://github.com/bounswe/2021SpringGroup2/wiki/Meeting-Notes)
-* [Week 1](https://github.com/bounswe/2021SpringGroup2/wiki/Meeting-Notes-%231)
-* [Week 2 - Meeting 1](https://github.com/bounswe/2021SpringGroup2/wiki/Meeting-Notes-%232)
+* [Week 1 (28.03.2021)](https://github.com/bounswe/2021SpringGroup2/wiki/Meeting-Notes-%231-(28.03.2021))
+* [Week 2 - Meeting 1 (30.03.2021)](https://github.com/bounswe/2021SpringGroup2/wiki/Meeting-Notes-%232-(30.03.2021))
 
