@@ -1,16 +1,12 @@
 # CMPE352 2021 Spring Group 2 wiki
 
 ## Our Squad
-* [Doğukan Akar](https://github.com/bounswe/2021SpringGroup2/wiki/Do%C4%9Fukan-Akar)
-* [Şefika Akman](https://github.com/bounswe/2021SpringGroup2/wiki/%C5%9Eefika-Akman)
-* [Ömer Arslan](https://github.com/bounswe/2021SpringGroup2/wiki/%C3%96mer-Arslan)
-* [İbrahim Kağan Bayat](https://github.com/bounswe/2021SpringGroup2/wiki/%C4%B0brahim-Ka%C4%9Fan-Bayat)
-* [Berkay Döner](https://github.com/bounswe/2021SpringGroup2/wiki/Berkay-D%C3%B6ner)
-* [Ahmet Necip Görgülü](https://github.com/bounswe/2021SpringGroup2/wiki/Ahmet-Necip-G%C3%B6rg%C3%BCl%C3%BC)
-* [Ege Can Kaya](https://github.com/bounswe/2021SpringGroup2/wiki/Ege-Can-Kaya)
-* [Bengisu Özaydın](https://github.com/bounswe/2021SpringGroup2/wiki/Bengisu-Özaydın)
-* [Mehmet Saraçoğlu](https://github.com/bounswe/2021SpringGroup2/wiki/Mehmet-Sara%C3%A7o%C4%9Flu)
-* [Kerem Zaman](https://github.com/bounswe/2021SpringGroup2/wiki/Kerem-Zaman)
+| | | | | |
+| :---: | :---: | :---: | :---: | :---: |
+| ![Doğukan Akar](https://avatars.githubusercontent.com/u/36790615?v=4) <br> [Doğukan Akar](https://github.com/bounswe/2021SpringGroup2/wiki/Do%C4%9Fukan-Akar) | ![Şefika Akman](https://avatars.githubusercontent.com/u/36790615?v=4) <br> [Şefika Akman](https://github.com/bounswe/2021SpringGroup2/wiki/%C5%9Eefika-Akman) | ![Şefika Akman](https://avatars.githubusercontent.com/u/36790615?v=4) <br> [Ömer Arslan](https://github.com/bounswe/2021SpringGroup2/wiki/%C3%96mer-Arslan) | ![Şefika Akman](https://avatars.githubusercontent.com/u/36790615?v=4) <br> [İbrahim Kağan Bayat](https://github.com/bounswe/2021SpringGroup2/wiki/%C4%B0brahim-Ka%C4%9Fan-Bayat) | ![Şefika Akman](https://avatars.githubusercontent.com/u/36790615?v=4) <br> [Berkay Döner](https://github.com/bounswe/2021SpringGroup2/wiki/Berkay-D%C3%B6ner) | 
+| ![Doğukan Akar](https://avatars.githubusercontent.com/u/36790615?v=4) <br> [Ahmet Necip Görgülü](https://github.com/bounswe/2021SpringGroup2/wiki/Ahmet-Necip-G%C3%B6rg%C3%BCl%C3%BC) | ![Şefika Akman](https://avatars.githubusercontent.com/u/36790615?v=4) <br> [Ege Can Kaya](https://github.com/bounswe/2021SpringGroup2/wiki/Ege-Can-Kaya) | ![Şefika Akman](https://avatars.githubusercontent.com/u/36790615?v=4) <br> [Bengisu Özaydın](https://github.com/bounswe/2021SpringGroup2/wiki/Bengisu-Özaydın) | ![Şefika Akman](https://avatars.githubusercontent.com/u/36790615?v=4) <br> [Mehmet Saraçoğlu](https://github.com/bounswe/2021SpringGroup2/wiki/Mehmet-Sara%C3%A7o%C4%9Flu) | ![Şefika Akman](https://avatars.githubusercontent.com/u/36790615?v=4) <br> [Kerem Zaman](https://github.com/bounswe/2021SpringGroup2/wiki/Kerem-Zaman) | 
+| | | | | |
+
 
 ## Research
 * [Some interesting GitHub repositories](https://github.com/bounswe/2021SpringGroup2/wiki/Some-interesting-GitHub-repositories)
@@ -31,4 +27,5 @@
 | :---: | :---: | :---: | :---: |
 | 1 | Week 1 | 28.03.2021 | [📝](https://github.com/bounswe/2021SpringGroup2/wiki/Meeting-Notes-%231-(28.03.2021)) |
 | 2 | Week 2 | 30.03.2021 | [📝](https://github.com/bounswe/2021SpringGroup2/wiki/Meeting-Notes-%232-(30.03.2021)) |
+
 
