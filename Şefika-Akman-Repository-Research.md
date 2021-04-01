@@ -13,4 +13,6 @@
 
 
 # [build-your-own-x](https://github.com/danistefanovic/build-your-own-x)
-*
+* Has lots of tutorials.
+* Has many resources such as creating your own language and so on...
+* 
