@@ -1,4 +1,4 @@
-https://www.sporteasy.net/en/home/
+Reference for creating and managing amateur clubs: [Sporteasy](https://www.sporteasy.net/en/home/)
 
 Reference for event creation: [Meetup](https://www.meetup.com/)
 
