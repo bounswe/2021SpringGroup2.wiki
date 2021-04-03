@@ -3,10 +3,25 @@
 * Date : 03.04.2021
 * Time : 17.00-19.00
 # Attendees
-
+* Doğukan Akar
+* Şefika Akman
+* Ömer Arslan
+* İbrahim Kağan Bayat
+* Berkay Döner
+* Ahmet Necip Görgülü
+* Ege Can Kaya
+* Bengisu Özaydın
+* Mehmet Saraçoğlu
+* Kerem Zaman
 # Agenda
-What we are going to do this meeting.
+* Discussing about the overall project that was given to us.
+* Understanding what was asked from us together.
+* Determining the tasks and assigning them to team members.
 # Meeting Notes
-What we did in this meeting.
+* Read about the project given to us.
+* Superficially went over the requirements specified in the document.
+* Shared our knowledge about similar platforms.
+* Discussed and decided on requirements page format.
+* Determined the tasks and split them among team members.
 # Task Distribution
 Who was assigned to do what.
