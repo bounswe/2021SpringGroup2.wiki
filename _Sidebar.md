@@ -17,3 +17,8 @@
 * [Mehmet Saraçoğlu](https://github.com/bounswe/2021SpringGroup2/wiki/Mehmet-Sara%C3%A7o%C4%9Flu)
 * [Kerem Zaman](https://github.com/bounswe/2021SpringGroup2/wiki/Kerem-Zaman)
 
+# Amateur Sports Platform Basic Issues and Ideas
+
+* [Requirements](https://github.com/bounswe/2021SpringGroup2/wiki/System-Requirements)
+* [Existing Examples](https://github.com/bounswe/2021SpringGroup2/wiki/Existing-Amateur-Sports-Coordination-Platforms-Research)
+
