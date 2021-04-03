@@ -6,10 +6,4 @@ Reference for user types (event creator / spectator corresponds to host / guest 
 
 Reference for rating and voting system: [Stack Exchange](https://stackexchange.com/)
 
-Some similar applications focused solely on football:
-
-[Sosyal Halı Saha](https://sosyalhalisaha.com/)
-
-[Adam Eksik](https://adameksik.com/giris-yap/?_redirected=yes)
-
-[RakipBul](https://www.rakipbul.com/)
+Some similar applications focused solely on football: [Sosyal Halı Saha](https://sosyalhalisaha.com/), [Adam Eksik](https://adameksik.com/giris-yap/?_redirected=yes), [RakipBul](https://www.rakipbul.com/)
