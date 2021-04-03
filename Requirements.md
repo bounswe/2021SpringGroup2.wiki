@@ -32,7 +32,7 @@ The system that we are working for needs to satisfy some requirements. These req
 19. Users can send and receive messages from other users.
 20. Users can block other users permanently, which is used for blocking messages, invitations etc. from the blocked user. Only the administrators can ban a user.
 21. Players can discuss topics in the forum which is specialized only about the contents of the program.
-
+22. Images and charts can be created by users.
 
 
 
