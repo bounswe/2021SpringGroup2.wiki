@@ -28,6 +28,6 @@
 |--------|----------- |---------|
 | Ege Can Kaya, Bengisu Özaydın | Related Software Research | 08.04.2021 23:59|
 | Berkay Döner, Ahmet Necip Görgülü | Preparing questions for customers | 08.04.2021 23:59 |
-| | | |
-| | | |
-| | | |
+| Mehmet Saraçoğlu, İbrahim Kağan Bayat, Kerem Zaman | Documenting system requirements | 08.04.2021 23:59 |
+| Doğukan Akar, Şefika Akman, Bengisu Özaydın, Ömer Arslan | Documenting user requirements | 08.04.2021 23:59 |
+| Ömer Arslan, Berkay Döner | Documenting non functional requirements | 08.04.2021 23:59 |
