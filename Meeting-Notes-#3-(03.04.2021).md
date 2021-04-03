@@ -27,7 +27,7 @@
 | Members | Task | Deadline |
 |--------|----------- |---------|
 | Ege Can Kaya, Bengisu Özaydın | Related Software Research | 08.04.2021 23:59|
-| | | |
+| Berkay Döner, Ahmet Necip Görgülü | Preparing questions for customers | 08.04.2021 23:59 |
 | | | |
 | | | |
 | | | |
