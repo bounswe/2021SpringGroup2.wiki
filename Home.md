@@ -1,4 +1,4 @@
-# CMPE352 2021 Spring Group 2 wiki
+# CMPE352 2021 Spring Group 2 Wiki
 
 ## Our Squad
 | | | | | |
