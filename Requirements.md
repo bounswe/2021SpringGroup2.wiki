@@ -3,8 +3,11 @@ The system that we are working for needs to satisfy some requirements. These req
 ## SYSTEM REQUIREMENTS
 
 1. User data are held in a data structure that contains the all necessary info.
-2. Events are held in a data structure that contains the all necessary info.
-3. 
+2. User data is consisting of name, address, gender, personal bio, personal ID, skills, interests etc.
+3. Events are held in a data structure that contains the all necessary info.
+4. Events have the attributes that event ID, event name, participant list, participant ID's, owner list etc.
+5. Member types are kept as integer values. Higher values means more privileges. The highest one is the system administrator.
+
 
 ## USER REQUIREMENTS
 
@@ -15,9 +18,49 @@ The system that we are working for needs to satisfy some requirements. These req
 5. Users can search games near a specified region.
 6. Events can be created by users. 
 7. Users can apply to join an event.
-8. Events are managed by their owners and other administrators.
-9. Participants are managed by event owners.
-10. 
+8. Events are managed by their owners and other administrators. To change an event's content, a user must have the privileges on this event.
+9. Participants are managed by event owners. Owners can accept or reject the newcomers and inform those about the events.
+10. Event creators can choose preset event type while creating, or create a custom event and list its characteristics.
+11. Users will receive notifications and recommendations about events, people and other sports related content from the system.
+12. Events can be viewed by all users, but only members see the full set of visible contents.
+13. The badge system is used for specifying events and members.
+14. A reputation system used for evaluating users according to the contributions to the community.
+15. Users can give badges to players according to their participation in specific events.
+16. Event owners are responsible for reporting results of their events to keep the users informed constantly.
+17. Users can share their profile.
+18. Users can follow another user.
+19. Users can send and receive messages from other users.
+20. Users can block other users permanently, which is used for blocking messages, invitations etc. from the blocked user. Only the administrators can ban a user.
+21. Players can discuss topics in the forum which is specialized only about the contents of the program.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
