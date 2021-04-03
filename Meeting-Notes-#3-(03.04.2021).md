@@ -26,4 +26,8 @@
 # Task Distribution
 | Members | Task | Deadline |
 |--------|----------- |---------|
-| | |
+| Ege Can Kaya, Bengisu Özaydın | Related Software Research | 08.04.2021 23:59|
+| | | |
+| | | |
+| | | |
+| | | |
