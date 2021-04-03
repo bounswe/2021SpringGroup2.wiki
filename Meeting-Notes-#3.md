@@ -24,4 +24,6 @@
 * Discussed and decided on requirements page format.
 * Determined the tasks and split them among team members.
 # Task Distribution
-Who was assigned to do what.
+| Members | Task | Deadline |
+|--------|----------- |---------|
+| | |
