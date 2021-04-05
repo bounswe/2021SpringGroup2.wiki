@@ -30,17 +30,17 @@ I also opened and closed some issues and modified the labels of the issues. Howe
 
 ## Week 2  
 
-### Task: Attending the Meeting
-**Duration:** 2.5 Hours
-**Type of Work:** Meeting
-**Details:** I have attended both of the meetings we have organized this week. 
+### Task: Attending the Meeting  
+**Duration:** 2.5 Hours  
+**Type of Work:** Meeting  
+**Details:** I have attended both of the meetings we have organized this week.   
 
-### Task: Preparing Questions to be Asked to Customers
-**Duration:** 1 Hours
-**Type of Work:** Documentation
-**Details:** I have prepared some questions about some confusing parts of the project description and also about some design choices.
+### Task: Preparing Questions to be Asked to Customers  
+**Duration:** 1 Hours  
+**Type of Work:** Documentation  
+**Details:** I have prepared some questions about some confusing parts of the project description and also about some design choices.  
 
-### Task: Formulating the Non-Functional Requirements
-**Duration:** 2 Hours
-**Type of Work:** Research&Documentation
-**Details:** I made a research about some types of non-functional requirements and selected some of them. Then, I formulated the necessary requirements for these types according to our project description.
+### Task: Formulating the Non-Functional Requirements  
+**Duration:** 2 Hours  
+**Type of Work:** Research&Documentation  
+**Details:** I made a research about some types of non-functional requirements and selected some of them. Then, I formulated the necessary requirements for these types according to our project description.  
