@@ -6,3 +6,11 @@
 | Research about interesting Github repositories and documenting them   | Research, Documentation  | 45 mins  |
 | Creating personal wiki page | Documentation | 15 mins |
 | Opening issues and editing some issues | Organization | 10 mins |
+
+
+# Week 2 (31 March-7 April 2021)
+
+| Task  | Type | Duration
+| ------ | ---- |----|
+| Attending group meeting  | Meeting  | 1 hour 30 mins  |
+| Documenting system requirements   | Documentation  | 1 hour 15 mins  |
