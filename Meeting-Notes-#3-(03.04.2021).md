@@ -2,6 +2,8 @@
 * Platform : Discord
 * Date : 03.04.2021
 * Time : 17.00-19.00
+### IMPORTANT
+This meeting was held under unusual circumstances therefore did not follow the Communication Plan.
 # Attendees
 * Doğukan Akar
 * Şefika Akman
