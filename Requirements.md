@@ -1,17 +1,17 @@
 The system that we are working for needs to satisfy some requirements. These requirements can be split into the two major categories: The system requirements that about the system, and the user requirements which are visible and manageable by users.
 ## Glossary
-* User
-* Guest
-* Event
-* Interest 
-* Skills
-* Event Creator
-* Participant
-* Badge System
-* Reputation System
-* Profile
-* Player
-* Sports Field
+* User: All people who use this app are users. 
+* Guest: Non-registered user.
+* Interest: Interest of a user. Interests help users to filter events that they are interested in. 
+* Skills: Skill of a user. 
+* Event: A post in the app that is created by users and corresponding to a sports event in real life.
+* Game: A sports event that participants are competing each other. (e.g., football)
+* Event Creator: A user who created an event. 
+* Participant: User who participates in an event.
+* Badge System: The badge system is used for specifying events and members.
+* Profile: A page that includes user information.
+* Player: Participant of a game.
+* Sports Field: Location of a sports event.
 
 
 ## SYSTEM REQUIREMENTS
