@@ -4,6 +4,7 @@
 * [Communication plan](https://github.com/bounswe/2021SpringGroup2/wiki/Communication-plan)<br>
 * [Some interesting GitHub repositories](https://github.com/bounswe/2021SpringGroup2/wiki/Some-interesting-GitHub-repositories)<br>
 * [Git Basics](https://github.com/bounswe/2021SpringGroup2/wiki/Git-Basics)
+* [Time Tracking](https://github.com/bounswe/2021SpringGroup2/wiki/Time-Tracking)
 
 # People
 * [Doğukan Akar](https://github.com/bounswe/2021SpringGroup2/wiki/Do%C4%9Fukan-Akar)
@@ -22,4 +23,5 @@
 * [Requirements](https://github.com/bounswe/2021SpringGroup2/wiki/Requirements)
 * [Existing Examples](https://github.com/bounswe/2021SpringGroup2/wiki/Existing-Amateur-Sports-Coordination-Platforms-Research)
 * [Questions for Customers](https://github.com/bounswe/2021SpringGroup2/wiki/Questions-for-Customers)
+
 
