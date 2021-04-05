@@ -1,4 +1,18 @@
 The system that we are working for needs to satisfy some requirements. These requirements can be split into the two major categories: The system requirements that about the system, and the user requirements which are visible and manageable by users.
+## Glossary
+* User
+* Guest
+* Event
+* Interest 
+* Skills
+* Event Creator
+* Participant
+* Badge System
+* Reputation System
+* Profile
+* Player
+* Sports Field
+
 
 ## SYSTEM REQUIREMENTS
 
@@ -10,6 +24,14 @@ The system that we are working for needs to satisfy some requirements. These req
 
 
 ## USER REQUIREMENTS
+
+* SIGN UP
+* SIGN IN
+* GUESTS
+* VIEW EVENTS
+* MANAGING EVENTS
+* ANALYTICS
+* 
 
 1. Users should be able to register. Non-registered users can use the program with only a subset of complete functions.
 2. Users have a personal profile page.
@@ -34,7 +56,7 @@ The system that we are working for needs to satisfy some requirements. These req
 21. Players can discuss topics in the forum which is specialized only about the contents of the program.
 22. Images and charts can be created by users.
 
-
+***
 
 
 
