@@ -1,9 +1,12 @@
 The system that we are working for needs to satisfy some requirements. These requirements can be split into the two major categories: The system requirements that about the system, and the user requirements which are visible and manageable by users.
 ## Glossary
 * User: All people who use this app are users. 
-* Guest: Non-registered user.
+
+  * Guest: Non-registered user.
+  * Registered User: User who is already registered .
+* Profile Page: A page that corresponds to a user and shows personal information of the user.
 * Interest: Interest of a user. Interests help users to filter events that they are interested in. 
-* Skills: Skill of a user. 
+* Skills: Skills of a user. 
 * Event: A post in the app that is created by users and corresponding to a sports event in real life.
 * Game: A sports event that participants are competing each other. (e.g., football)
 * Event Creator: A user who created an event. 
@@ -27,12 +30,27 @@ The system that we are working for needs to satisfy some requirements. These req
 ## USER REQUIREMENTS
 
 * SIGN UP
+  * Users shall register to be a registered user.
+  * Users shall specify their email, password and user name while registering.
+  * Users shall accept the terms and conditions document to register.
+  * Users shall fill personal information form while registering.
+  * Users should select their interests and skills to get suggestions from the system.    
+
 * SIGN IN
+  * Registered users shall enter their email or user name and password to sign in.
+* REGISTERED USERS
+  * Registered users shall have a personal profile page.
+  * Registered users should edit their profile page according to their interests and skills.
+  * Registered users should be able to edit their profile page and password.
+
 * GUESTS
+  * Guests shall be able to view events list.
+  * Guests shall be able to view event pages.
+  * Guests shall not be able to participate any event.
+
 * VIEW EVENTS
-* MANAGING EVENTS
+* MANAGE EVENTS
 * ANALYTICS
-* 
 
 1. Users should be able to register. Non-registered users can use the program with only a subset of complete functions.
 2. Users have a personal profile page.
