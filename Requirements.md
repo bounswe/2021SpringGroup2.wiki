@@ -14,8 +14,9 @@ The system that we are working for needs to satisfy some requirements. These req
 * Sports Field: Location of a sports event.
 
 
-## SYSTEM REQUIREMENTS
+## 1. Functional Requirements
 
+## SYSTEM REQUIREMENTS
 1. User data are held in a data structure that contains the all necessary info.
 2. User data is consisting of name, address, gender, personal bio, personal ID, skills, interests etc.
 3. Events are held in a data structure that contains the all necessary info.
@@ -56,7 +57,64 @@ The system that we are working for needs to satisfy some requirements. These req
 21. Players can discuss topics in the forum which is specialized only about the contents of the program.
 22. Images and charts can be created by users.
 
-***
+## 2. Non-Functional Requirements
+<details>
+  <summary><b>2.1. Availability</b>
+</summary>
+
+**2.1.1.** System shall be available as a web application for modern browsers such as Chrome, Firefox, Opera, Microsoft Edge and Safari.  
+**2.1.2.** System shall be available for Android based devices.  
+**2.1.3.** Both English and Turkish characters shall be supported.   
+</details>
+
+<details>
+  <summary><b>2.2. Deployment</b>  
+</summary>
+
+**2.2.1.** System shall be containerized using Docker.  
+**2.2.2.** System shall run on an Amazon EC2 server.  
+
+</details>
+
+<details>
+  <summary><b>2.3. Performance</b>
+</summary>
+
+**2.3.1.** Response time for any request shall be below 5 seconds.  
+
+</details>
+
+<details>
+  <summary><b>2.4. Privacy</b>
+</summary>
+
+**2.4.1.** All personal data shall be stored and processed according to KVKK.   
+**2.4.2.** Users shall accept the privacy policy when signing up to the system.
+
+</details>
+
+<details>
+  <summary><b>2.5. Security</b>
+</summary>
+
+**2.5.1.** Passwords shall be at least 8 characters long and be a mixture of lowercase characters, uppercase characters and digits.  
+**2.5.2.** Passwords shall be encrypted using SHA-256 before storing.  
+**2.5.3.** Users shall verify their login information via email after 3 unsuccessful login attempts.  
+**2.5.4.** All inputs from users shall be checked to prevent SQL injections.  
+
+</details>
+
+<details>
+  <summary><b>2.6. Standards</b>
+</summary>
+
+**2.6.1.** System shall follow the standards introduced by W3C Activity Stream Standard 2.0.  
+**2.6.2.** The semantic taggings should be supported with Wikidata.  
+
+</details>
+
+
+
 
 
 
