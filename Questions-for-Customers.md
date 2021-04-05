@@ -6,4 +6,3 @@
 # Event Related Questions 
 * Are the event locations can be viewed by any user? If not elaborate.
 * Can events be created by any user? If not elaborate.
-* 
