@@ -11,12 +11,35 @@
 * ( _0.3 hr_ | documentation ) 
    * Setting up personal time tracking page and filling it.
 
-***
+
 Pages created:
 1. [Personal wiki page](https://github.com/bounswe/2021SpringGroup2/wiki/Bengisu-Özaydın)
 2. [Personal interesting repositories page](https://github.com/bounswe/2021SpringGroup2/wiki/Bengisu-Özaydın-Repository-Research)
 3. [Personal time tracking page](https://github.com/bounswe/2021SpringGroup2/wiki/Bengisu-Özaydın-Time-Tracking)
-***
+
 
 Issues created:
 1. [Issue](https://github.com/bounswe/2021SpringGroup2/issues/9)
+
+*** 
+
+### Week 2
+* ( _0.5 hr_ | study )
+  *  Revising _Software Lifecycles & Introduction to Requirements Elicitation File_.
+* ( _2.0 hr_ | team )
+   *  Participating in team Discord meeting. 
+      * Discussing project details.
+      * Assigning roles to team members.
+      * Preparing questions for the customer.
+      * Brainstorming about related software and user / system requirements.
+* ( _0.5 hr_ | organization ) 
+   * Creating issues, assigning/editing already created issues to team members as discussed in the meeting, editing labels of past issues for a uniform style.
+* ( _0.5 hr_ | documentation ) 
+   * Adding details to [existing examples wiki](https://github.com/bounswe/2021SpringGroup2/wiki/Existing-Amateur-Sports-Coordination-Platforms-or-Other-Related-Software-Research).
+* ( _0.1 hr_ | documentation ) 
+   * Adding time tracking details.
+
+Issues created:
+1. [Issue](https://github.com/bounswe/2021SpringGroup2/issues/18)
+
+
