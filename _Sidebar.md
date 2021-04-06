@@ -21,7 +21,7 @@
 # Amateur Sports Platform Basic Issues and Ideas
 
 * [Requirements](https://github.com/bounswe/2021SpringGroup2/wiki/Requirements)
-* [Existing Examples](https://github.com/bounswe/2021SpringGroup2/wiki/Existing-Amateur-Sports-Coordination-Platforms-Research)
+* [Existing Examples](https://github.com/bounswe/2021SpringGroup2/wiki/Existing-Amateur-Sports-Coordination-Platforms-or-Other-Related-Software-Research)
 * [Questions for Customers](https://github.com/bounswe/2021SpringGroup2/wiki/Questions-for-Customers)
 
 
