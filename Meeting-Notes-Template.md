@@ -8,3 +8,5 @@ What we are going to do this meeting.
 What we did in this meeting.
 # Task Distribution
 Who was assigned to do what.
+
+|.|.|.|.|.|
