@@ -71,15 +71,21 @@ The system that we are working for needs to satisfy some requirements. These req
   <summary><b>1.2. System Requirements</b>
 </summary>
 
+<ul>
+
 <details>
   <summary><b>1.2.1 Sign Up</b>
 </summary>
+
+<ul>
 
 **1.2.1.1.** System shall provide registration through Google and Facebook besides regular signup.  
 **1.2.1.2.** System shall ask for username, email and password for regular signup.  
 **1.2.1.3.** System shall send verification mail after regular signup.  
 **1.2.1.4.** System shall redirect users to profile creation page immediately after signup.  
-**1.2.1.5.** System will not allow to sign up with same e-mail more than once at the same time.  
+**1.2.1.5.** System will not allow to sign up with same e-mail more than once at the same time. 
+ 
+</ul>
 
 </details>
 
@@ -87,8 +93,12 @@ The system that we are working for needs to satisfy some requirements. These req
   <summary><b>1.2.2 Sign In</b>
 </summary>
 
+<ul>
+
 **1.2.2.1.** System shall allow users to sign in with Google, Facebook or email/username.  
 **1.2.2.2.** System will allow users to logout by clicking a button.  
+
+</ul>
 
 </details>
 
@@ -96,9 +106,13 @@ The system that we are working for needs to satisfy some requirements. These req
   <summary><b>1.2.3 User Types</b>
 </summary>
 
+<ul>
+
 **1.2.3.1.** Banned User  
 **1.2.3.2.** Regular User  
 **1.2.3.3.** Administrator  
+
+</ul>
 
 </details>
 
@@ -106,15 +120,21 @@ The system that we are working for needs to satisfy some requirements. These req
   <summary><b>1.2.4 User Profile</b>
 </summary>
 
+<ul>
+
 **1.2.4.1.** System shall ask user their interests and skills while creating profile  
 **1.2.4.2.** Interests and skills shall be updated according to games registered to system by admins  
 **1.2.4.3.** System should allow users to give point or attributes to each other anonymously, so users can have foreknowledge about other people.  
+
+</ul>
 
 </details>
 
 <details>
   <summary><b>1.2.5 Events</b>
 </summary>
+
+<ul>
 
 **1.2.5.1.** System shall notify users for any related event happening around.  
 **1.2.5.2.** System should recommend sports events to the users according to their interests.  
@@ -125,15 +145,21 @@ event time, skills of participants, age of participants.
 **1.2.5.6.** Users shall be notified if some people withdraw from an event after the event is signed as full. (Both registered users and users signed as want to attend but can’t register because of capacity)  
 **1.2.5.7** Events with needed users registered shall be signed as full, so other people can filter them.  
 
+</ul>
+
 </details>
 
 <details>
   <summary><b>1.2.6 Searching</b>
 </summary>
 
+<ul>
+
 <details>
   <summary><b>1.2.6.1 Event Search</b>
 </summary>
+
+<ul>
 
 **1.2.6.1.1.** Events shall be filtered by user according to event type.  
 **1.2.6.1.2.** Events shall be filtered by user according to appropriate age range.  
@@ -146,11 +172,15 @@ event time, skills of participants, age of participants.
 **1.2.6.1.9.** Events shall be sorted with respect to location (e.g. from closer events to far away ones)  
 **1.2.6.1.10.** Events with needed users registered shall be signed as full, so other people can filter them.  
 
+</ul>
+
 </details>
 
 <details>
   <summary><b>1.2.6.2 User Search</b>
 </summary>
+
+<ul>
 
 **1.2.6.2.1.** Users shall be filtered with their ages.  
 **1.2.6.2.2.** Users shall be filtered with their skills.  
@@ -162,12 +192,19 @@ event time, skills of participants, age of participants.
 **1.2.6.2.8.** Users shall be sorted with their locations ( from close to far away).  
 **1.2.6.2.9.** Users shall be sorted with their ratings.  
 
+</ul>
+
 </details>
+
+</ul>
+
 </details>
 
 <details>
   <summary><b>1.2.7 Sport Equipment Recommendations</b>
 </summary>
+
+<ul>
 
 **1.2.7.1.** System shall recommend some websites to the users for their requirement needs.  
 **1.2.7.2.** System should allow users to rate sport equipment websites.  
@@ -175,21 +212,29 @@ event time, skills of participants, age of participants.
 **1.2.7.4.** System shall allow filtering and sorting these equipment websites according to name of sport.  
 **1.2.7.5.** System shall allow filtering and sorting these equipment websites according to user ratings.  
 
+</ul>
+
 </details>
 
 <details>
   <summary><b>1.2.8 Reporting</b>
 </summary>
 
+<ul>
+
 **1.2.8.1.** System shall allow users to report some problems to event creators in the event.  
 **1.2.8.2.** System shall allow users to report some bugs to administrators.  
 **1.2.8.3.** System shall allow users to report some users for misusage.  
+
+</ul>
 
 </details>
 
 <details>
   <summary><b>1.2.9 GUI</b>
 </summary>
+
+<ul>
 
 **1.2.9.1.** System shall allow users to use functionalities by a categorized sub-menu system.  
 **1.2.9.2.** System shall provide several subcategories that namely "main page", "events", "solutions", "contact us" and so on.  
@@ -199,11 +244,15 @@ event time, skills of participants, age of participants.
 **1.2.9.6.** System shall let the buttons which are used frequently are placed in more visible places with bigger sizes.  
 **1.2.9.7.** System shall allow the play videos, see images and use the functionalities of some other websites like Youtube without visiting that website.  
 
+</ul>
+
 </details>
 
 <details>
   <summary><b>1.2.10 Security</b>
 </summary>
+
+<ul>
 
 **1.2.10.1.** System shall not allow any user to change another user's profile.  
 **1.2.10.2.** System shall not allow any user to see another user's hidden profile information.  
@@ -215,16 +264,24 @@ event time, skills of participants, age of participants.
 **1.2.10.8.** System shall provide the resetting the password facility by sending a verification code via email or SMS.  
 **1.2.10.9.** System shall hide the passwords while typing on password bar.  
 
+</ul>
+
 </details>
 
 <details>
   <summary><b>1.2.11 Other Functionalities</b>
 </summary>
 
+<ul>
+
 **1.2.11.1.** System shall provide another forum-like page which is a platform that users can write and share their thoughts. Also they can read texts that other users create.  
 **1.2.11.2.** System shall redirect the users to the other websites if necessary by clicking links.  
 
+</ul>
+
 </details>
+
+</ul>
 
 </details>
 
