@@ -166,7 +166,7 @@ event time, skills of participants, age of participants.
 **1.2.10.8.** System shall provide the resetting the password facility by sending a verification code via email or SMS.  
 **1.2.10.9.** System shall hide the passwords while typing on password bar.  
 
-**1.2.11.** Other Functionalities  
+**1.2.11. Other Functionalities**
 **1.2.11.1.** System shall provide another forum-like page which is a platform that users can write and share their thoughts. Also they can read texts that other users create.  
 **1.2.11.2.** System shall redirect the users to the other websites if necessary by clicking links.  
 
