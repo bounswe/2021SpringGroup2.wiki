@@ -1,18 +1,18 @@
 ## Week 1
 
-** Task: Creating discord page.**
+**Task: Creating discord page.**
 
 Duration: 10 minutes
 Type of Work:
 Work: Creating the group's own discord server channel.
 
-** Task: Creating the personal wiki pages.**
+**Task: Creating the personal wiki pages.**
 
 Duration: 30 minutes
 Type of Work:
 Work: My personal wiki page and links to the main wiki page were created. Enough amount of information about me has been added.
 
-** Task: Finding GitHub repositories.**
+**Task: Finding GitHub repositories.**
 
 Duration: 50 minutes
 Work: I found nice and well ordered GitHub repositories and shared their link in the wiki page with detailed description.
@@ -23,7 +23,7 @@ Duration: 5 minutes
 Type of Work:
 Work: I created issues about the our page and problems encountered.
 
-** Task: Discussion about future events and organizing. Analyzing the current situation.**
+**Task: Discussion about future events and organizing. Analyzing the current situation.**
 
 Duration: 2 Hours
 Type of Work:
@@ -31,28 +31,40 @@ Work: Discussed about the events, projects, work distribution and so on. Everyth
 
 ## Week 2
 
-** Task: Discussion with my group members. **
+**Task: Discussion with my group members.**
 
 Duration: 1 Hour
 Type of Work:
 Work: Discussed about the events, and determined what will anyone do after the discussion. Future plans are discussed.
 
-** Task: Discord Server management and improvements **
+**Task: Discord Server management and improvements.**
 Type of Work:
 Work: New channels were added and Discord group were improved.
 
 ## Week 3
 
-** Task: Determining the system requirements with my own subgroup. **
+**Task: Determining the system requirements with my own subgroup.**
 
 Duration: 2 Hours
 Type of Work:
-Work: System requirements of our project are determined with my own subgroup. Decided what to write to the wiki page. Improved my profile.
+Work: System requirements of our project were determined with my own subgroup. Decided what to write to the wiki page. 
 
+**Task: Creating issues.**
 
+Duration: 5 Minutes
+Type of Work: Organization
+Work: New issue topics were created and after finding the solution it was closed.
 
+**Task: Collecting the texts written in from the Discord chat**
 
+Duration: 1.5 Hour
+Type of Work:
+Work: Collected the scatted texts around the Discord chat, ordered those and added these into the proper locations.
 
+**Task: Discussion with my group members.**
 
+Duration: 1 Hour
+Type of Work:
+Work: Discussed about the events, determined the questions to ask to our TA and organized by talking our other group members.
 
 
