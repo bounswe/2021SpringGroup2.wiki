@@ -8,6 +8,6 @@
 - [Ahmet Necip Görgülü](https://github.com/bounswe/2021SpringGroup2/wiki/Ahmet-Necip-G%C3%B6rg%C3%BCl%C3%BC-Time-Tracking)
 - Ege Can Kaya
 - [Bengisu Özaydın](https://github.com/bounswe/2021SpringGroup2/wiki/Bengisu-%C3%96zayd%C4%B1n-Time-Tracking)
-- Mehmet Saraçoğlu
+- [Mehmet Saraçoğlu](https://github.com/bounswe/2021SpringGroup2/wiki/Mehmet-Sara%C3%A7o%C4%9Flu's-Time-Tracking)
 - [Kerem Zaman](https://github.com/bounswe/2021SpringGroup2/wiki/Kerem-Zaman-Time-Tracking)
 
