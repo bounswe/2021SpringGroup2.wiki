@@ -11,5 +11,6 @@
 **11.** What are the responsibilities of admins?   
 **12.** To what extent can event creators and users communicate? Can they communicate through a messaging system?  
 **13.** What are the items to be tagged with semantic tags? Are they badges or equipment?  
-**14.** What happens if a user doesn't participate in an event they have registered? Do they get a penalty once they don't show up multiple times?  
+**14.** What happens if a user doesn't participate in an event they have registered? Do they get a penalty once they don't show up multiple times?
+**15.** Which browsers should the software be compatible with?   
 
