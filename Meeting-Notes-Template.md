@@ -9,4 +9,6 @@ What we did in this meeting.
 # Task Distribution
 Who was assigned to do what.
 
-|.|.|.|.|.|
+| Members | Task | Deadline |
+|--------|----------- |---------|
+| . | . | . |
