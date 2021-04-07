@@ -131,6 +131,46 @@ event time, skills of participants, age of participants.
 **1.2.6.2.8.** Users shall be sorted with their locations ( from close to far away).  
 **1.2.6.2.9.** Users shall be sorted with their ratings.  
 
+**1.2.7.** Sport Equipment Recommendations  
+
+**1.2.7.1.** System shall recommend some websites to the users for their requirement needs.  
+**1.2.7.2.** System should allow users to rate sport equipment websites.  
+**1.2.7.3.** System shall allow filtering and sorting these equipment websites according to the name of the website.  
+**1.2.7.4.** System shall allow filtering and sorting these equipment websites according to name of sport.  
+**1.2.7.5.** System shall allow filtering and sorting these equipment websites according to user ratings.  
+
+
+**1.2.8.** Reporting  
+
+**1.2.8.1.** System shall allow users to report some problems to event creators in the event.  
+**1.2.8.2.** System shall allow users to report some bugs to administrators.  
+**1.2.8.3.** System shall allow users to report some users for misusage.  
+
+**1.2.9. GUI**  
+**1.2.9.1.** System shall allow users to use functionalities by a categorized sub-menu system.  
+**1.2.9.2.** System shall provide several subcategories that namely "main page", "events", "solutions", "contact us" and so on.  
+**1.2.9.3.** System shall provide minimized icons and small bars leading non-member users to get their login, signup, and pages which is the subset of all the functionalities. Members can reach their own profile by these buttons.  
+**1.2.9.4.** System shall theme colors and they are changeable.  
+**1.2.9.5.** System shall provide texts and texts are held block by block, and by moving the mouse scroll animations will be provided to have a better vision.  
+**1.2.9.6.** System shall let the buttons which are used frequently are placed in more visible places with bigger sizes.  
+**1.2.9.7.** System shall allow the play videos, see images and use the functionalities of some other websites like Youtube without visiting that website.  
+
+**1.2.10. Security**  
+**1.2.10.1.** System shall not allow any user to change another user's profile.  
+**1.2.10.2.** System shall not allow any user to see another user's hidden profile information.  
+**1.2.10.3.** System shall not allow users to have weak passwords.  
+**1.2.10.4.** System shall only allow predetermined known file types to be uploaded. (e.g. PNG and JPG for images)  
+**1.2.10.5.** System shall use CAPTCHA system while logging in after several unsuccessful attempts.  
+**1.2.10.6.** System shall request the computer time of the user.  
+**1.2.10.7.** System shall count the failed login attempts and those shall be provided to the user.  
+**1.2.10.8.** System shall provide the resetting the password facility by sending a verification code via email or SMS.  
+**1.2.10.9.** System shall hide the passwords while typing on password bar.  
+
+**1.2.11.** Other Functionalities  
+**1.2.11.1.** System shall provide another forum-like page which is a platform that users can write and share their thoughts. Also they can read texts that other users create.  
+**1.2.11.2.** System shall redirect the users to the other websites if necessary by clicking links.  
+
+
 
 ## 2. Non-Functional Requirements
 <details>
