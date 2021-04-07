@@ -100,7 +100,7 @@ The system that we are working for needs to satisfy some requirements. These req
 **1.2.5.5.** System shall allow event creators to specify needed number of player, location of event,
 event time, skills of participants, age of participants.  
 **1.2.5.6.** Users shall be notified if some people withdraw from an event after the event is signed as full. (Both registered users and users signed as want to attend but can’t register because of capacity)  
-**1.2.5.7. Events with needed users registered shall be signed as full, so other people can filter them.  
+**1.2.5.7.** Events with needed users registered shall be signed as full, so other people can filter them.  
 
 
 **1.2.6.** Searching**
