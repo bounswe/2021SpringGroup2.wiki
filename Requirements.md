@@ -19,14 +19,6 @@ The system that we are working for needs to satisfy some requirements. These req
 
 ## 1. Functional Requirements
 
-## SYSTEM REQUIREMENTS
-1. User data are held in a data structure that contains the all necessary info.
-2. User data is consisting of name, address, gender, personal bio, personal ID, skills, interests etc.
-3. Events are held in a data structure that contains the all necessary info.
-4. Events have the attributes that event ID, event name, participant list, participant ID's, owner list etc.
-5. Member types are kept as integer values. Higher values means more privileges. The highest one is the system administrator.
-
-
 ## USER REQUIREMENTS
 
 * SIGN UP
@@ -74,6 +66,71 @@ The system that we are working for needs to satisfy some requirements. These req
 20. Users can block other users permanently, which is used for blocking messages, invitations etc. from the blocked user. Only the administrators can ban a user.
 21. Players can discuss topics in the forum which is specialized only about the contents of the program.
 22. Images and charts can be created by users.
+
+**1.2.** System Requirements
+
+**1.2.1. Sign Up**  
+**1.2.1.1.** System shall provide registration through Google and Facebook besides regular signup.  
+**1.2.1.2.** System shall ask for username, email and password for regular signup.  
+**1.2.1.3.** System shall send verification mail after regular signup.  
+**1.2.1.4.** System shall redirect users to profile creation page immediately after signup.  
+**1.2.1.5.** System will not allow to sign up with same e-mail more than once at the same time.  
+
+
+**1.2.2. Sign In**  
+**1.2.2.1.** System shall allow users to sign in with Google, Facebook or email/username.  
+**1.2.2.2.** System will allow users to logout by clicking a button.  
+
+
+**1.2.3** User Types  
+**1.2.3.1.** Banned User  
+**1.2.3.2.** Regular User  
+**1.2.3.3.** Administrator  
+
+**1.2.4. User Profile**  
+**1.2.4.1.** System shall ask user their interests and skills while creating profile  
+**1.2.4.2.** Interests and skills shall be updated according to games registered to system by admins  
+**1.2.4.3.** System should allow users to give point or attributes to each other anonymously, so users can have foreknowledge about other people.  
+
+**1.2.5. Events**  
+**1.2.5.1.** System shall notify users for any related event happening around.  
+**1.2.5.2.** System should recommend sports events to the users according to their interests.  
+**1.2.5.3.** System shall send emails and push notifications when a registered event approaches.  
+**1.2.5.4.** System shall allow only event creators to create events.  
+**1.2.5.5.** System shall allow event creators to specify needed number of player, location of event,
+event time, skills of participants, age of participants.  
+**1.2.5.6.** Users shall be notified if some people withdraw from an event after the event is signed as full. (Both registered users and users signed as want to attend but can’t register because of capacity)  
+1.2.5.7 Events with needed users registered shall be signed as full, so other people can filter them.  
+
+
+**1.2.6.** Searching**
+
+**1.2.6.1 Event Search**
+
+**1.2.6.1.1.** Events shall be filtered by user according to event type.  
+**1.2.6.1.2.** Events shall be filtered by user according to appropriate age range.  
+**1.2.6.1.3.** Events shall be filtered by user according to location.  
+**1.2.6.1.4.** Events shall be filtered by user according to skill levels of attendees.  
+**1.2.6.1.5.** Events shall be filtered by user according to current ratings of events.  
+**1.2.6.1.6.** Events shall be filtered by user according to full or searching for player.  
+**1.2.6.1.7.** Events shall be sorted with respect to name.  
+**1.2.6.1.8.** Events shall be sorted with respect to time.  
+**1.2.6.1.9.** Events shall be sorted with respect to location (e.g. from closer events to far away ones)  
+**1.2.6.1.10.** Events with needed users registered shall be signed as full, so other people can filter them.  
+
+
+**1.2.6.2. User Search**  
+
+**1.2.6.2.1.** Users shall be filtered with their ages.  
+**1.2.6.2.2.** Users shall be filtered with their skills.  
+**1.2.6.2.3.** Users shall be filtered with their interested sports.  
+**1.2.6.2.4.** Users shall be filtered with their ratings.  
+**1.2.6.2.5.** Users shall be filtered with their locations.  
+**1.2.6.2.6.** Users shall be sorted with their names.  
+**1.2.6.2.7.** Users shall be sorted with their ages.  
+**1.2.6.2.8.** Users shall be sorted with their locations ( from close to far away).  
+**1.2.6.2.9.** Users shall be sorted with their ratings.  
+
 
 ## 2. Non-Functional Requirements
 <details>
