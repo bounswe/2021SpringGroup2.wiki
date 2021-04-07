@@ -67,7 +67,7 @@ The system that we are working for needs to satisfy some requirements. These req
 21. Players can discuss topics in the forum which is specialized only about the contents of the program.
 22. Images and charts can be created by users.
 
-**1.2.** System Requirements
+## System Requirements
 
 **1.2.1. Sign Up**  
 **1.2.1.1.** System shall provide registration through Google and Facebook besides regular signup.  
