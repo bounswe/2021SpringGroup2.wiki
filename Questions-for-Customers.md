@@ -1,5 +1,5 @@
 **1.** Should "Event Creator" be a role given by admins or can any user be an Event Creator?  
-**2.** Are spectators a different type of users in addition to participants? Or are they users who simply don't want to play in any event?  
+**2.** Are spectators a different type of users in addition to participants? Or are they users who simply don't want to play in an event?  
 **3.** Do spectators notify the Event Creator that they are coming to watch? Can they come without notifying?  
 **4.** What type of analytics is kept about users?  
 **5.** Are Sports Fields Owners users?  
