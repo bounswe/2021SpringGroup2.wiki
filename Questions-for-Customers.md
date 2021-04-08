@@ -1,7 +1,7 @@
 **1.** Should "Event Creator" be a role given by admins or can any user be an Event Creator?  
 **2.** Are spectators a different type of users in addition to participants? Or are they users who simply don't want to play in any event?  
 **3.** Do spectators notify the Event Creator that they are coming to watch? Can they come without notifying?  
-**4.** What type of analytics are kept about users?  
+**4.** What type of analytics is kept about users?  
 **5.** Are Sports Fields Owners users?  
 **6.** Are the event locations can be viewed by any user? If not elaborate.  
 **7.** Can events be created by any user? If not elaborate.  
@@ -13,4 +13,9 @@
 **13.** What are the items to be tagged with semantic tags? Are they badges or equipment?  
 **14.** What happens if a user doesn't participate in an event they have registered? Do they get a penalty once they don't show up multiple times?  
 **15.** Which browsers should the software be compatible with?   
+**16.** How many users should be able to use the system simultaneously?
+**17.** How do the event creators communicate with sport field owners?
+**18.** Must users share their location? Or is it optional?
+**19.** What are the limitations to badges? How many types can exist? How many badges can be rewarded by the event creators?
+
 
