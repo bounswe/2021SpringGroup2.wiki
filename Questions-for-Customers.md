@@ -13,9 +13,9 @@
 **13.** What are the items to be tagged with semantic tags? Are they badges or equipment?  
 **14.** What happens if a user doesn't participate in an event they have registered? Do they get a penalty once they don't show up multiple times?  
 **15.** Which browsers should the software be compatible with?   
-**16.** How many users should be able to use the system simultaneously?
-**17.** How do the event creators communicate with sport field owners?
-**18.** Must users share their location? Or is it optional?
-**19.** What are the limitations to badges? How many types can exist? How many badges can be rewarded by the event creators?
+**16.** How many users should be able to use the system simultaneously?  
+**17.** How do the event creators communicate with sport field owners?  
+**18.** Must users share their location? Or is it optional?  
+**19.** What are the limitations to badges? How many types can exist? How many badges can be rewarded by the event creators?  
 
 
