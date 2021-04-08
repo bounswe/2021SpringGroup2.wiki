@@ -1,28 +1,30 @@
 The system that we are working for needs to satisfy some requirements. These requirements can be split into the two major categories: The system requirements that about the system, and the user requirements which are visible and manageable by users.
 ## Glossary
-* User: All people who use this app are users. 
+* **User:** All people who use this app are users. 
 
-  * Guest: Non-registered user.
-  * Registered User: User who is already registered .
-* Profile Page: A page that corresponds to a user and shows personal information of the user.
-* Interest: Interest of a user. Interests help users to filter events that they are interested in. 
-* Skills: Skills of a user. 
-* Event: A post in the app that is created by users and corresponding to a sports event in real life.
-* Game: A sports event that participants are competing each other. (e.g., football)
-* Event Creator: A user who created an event. 
-* Participant: User who participates in an event.
-* Badge System: The badge system is used for specifying events and members.
-* Profile: A page that includes user information.
-* Player: A registered user who participated in a game.
-* Sports Field: Location of a sports event.
-* Event Page: A page that corresponds to an event and shows details of the event.
-* Sports Field Page: A page that corresponds to sports field and shows details of the sports field.
-* Analytics: Activity about sports according to age, region and season.
+  * **Guest:** Non-registered user.
+  * **Registered User:** User who is already registered .
+* **Profile Page:** A page that corresponds to a user and shows personal information of the user.
+* **Interest:** Interest of a user. Interests help users to filter events that they are interested in. 
+* **Skills:** Skills of a user. 
+* **Event:** A post in the app that is created by users and corresponding to a sports event in real life.
+* **Game:** A sports event that participants are competing each other. (e.g., football)
+* **Event Creator:** A user who created an event. 
+* **Participant:** User who participates in an event.
+* **Badge System:** The badge system is used for specifying events and members.
+* **Profile:** A page that includes user information.
+* **Player:** A registered user who participated in a game.
+* **Sports Field:** Location of a sports event.
+* **Event Page:** A page that corresponds to an event and shows details of the event.
+* **Sports Field Page:** A page that corresponds to sports field and shows details of the sports field.
+* **Analytics:** Activity about sports according to age, region and season.
 
 
 ## 1. Functional Requirements
 
 ### 1.1. User Requirements
+
+<ul>
 
 <details>
 
@@ -124,9 +126,9 @@ The system that we are working for needs to satisfy some requirements. These req
 
 </details>
 
-<details>
-  <summary><b>1.2. System Requirements</b>
-</summary>
+</ul>
+
+### 1.2. System Requirements
 
 <ul>
 
@@ -140,7 +142,7 @@ The system that we are working for needs to satisfy some requirements. These req
 **1.2.1.2.** System shall ask for username, email and password for regular signup.  
 **1.2.1.3.** System shall send verification mail after regular signup.  
 **1.2.1.4.** System shall redirect users to profile creation page immediately after signup.  
-**1.2.1.5.** System will not allow to sign up with same e-mail more than once at the same time. 
+**1.2.1.5.** System shall not allow to sign up with same e-mail more than once at the same time. 
  
 </ul>
 
@@ -153,7 +155,7 @@ The system that we are working for needs to satisfy some requirements. These req
 <ul>
 
 **1.2.2.1.** System shall allow users to sign in with Google, Facebook or email/username.  
-**1.2.2.2.** System will allow users to logout by clicking a button.  
+**1.2.2.2.** System shall allow users to logout by clicking a button.  
 
 </ul>
 
@@ -320,11 +322,10 @@ event time, skills of participants, age of participants.
 
 </ul>
 
-</details>
-
-
-
 ## 2. Non-Functional Requirements
+
+<ul>
+
 <details>
   <summary><b>2.1. Availability</b>
 </summary>
@@ -408,6 +409,8 @@ event time, skills of participants, age of participants.
 </ul>
 
 </details>
+
+</ul>
 
 
 
