@@ -13,59 +13,116 @@ The system that we are working for needs to satisfy some requirements. These req
 * Participant: User who participates in an event.
 * Badge System: The badge system is used for specifying events and members.
 * Profile: A page that includes user information.
-* Player: Participant of a game.
+* Player: A registered user who participated in a game.
 * Sports Field: Location of a sports event.
+* Event Page: A page that corresponds to an event and shows details of the event.
+* Sports Field Page: A page that corresponds to sports field and shows details of the sports field.
+* Analytics: Activity about sports according to age, region and season.
 
 
 ## 1. Functional Requirements
 
-### User Requirements
+### 1.1. User Requirements
 
-* Sign Up
-  * Users shall register to be a registered user.
-  * Users shall specify their email, password and user name while registering.
-  * Users shall accept the terms and conditions document to register.
-  * Users shall fill personal information form while registering.
-  * Users should select their interests and skills to get suggestions from the system.    
+<details>
 
-* Sign In
-  * Registered users shall enter their email or user name and password to sign in.
-* Registered Users
-  * Registered users shall have a personal profile page.
-  * Registered users should edit their profile page according to their interests and skills.
-  * Registered users should be able to edit their profile page and password.
+<summary><b>
+1.1.1. Sign Up
+</b></summary>
+<ul>
 
-* Guests
-  * Guests shall be able to view events list.
-  * Guests shall be able to view event pages.
-  * Guests shall not be able to participate any event.
+**1.1.1.1.** Users shall register to be a registered user.<br>
+**1.1.1.2.** Users shall specify their email, password and user name while registering.<br>
+**1.1.1.3.** Users shall accept the terms and conditions document to register.<br>
+**1.1.1.4.** Users shall fill personal information form while registering.<br>
+**1.1.1.5.** Users should select their interests and skills to get suggestions from the system.
 
-* View Events
-* Manage Events
-* Analytics
+</ul>
 
-1. Users should be able to register. Non-registered users can use the program with only a subset of complete functions.
-2. Users have a personal profile page.
-3. Users can specify their profile according to their interests and skills.
-4. Users can view potential games according to their interests.
-5. Users can search games near a specified region.
-6. Events can be created by users. 
-7. Users can apply to join an event.
-8. Events are managed by their owners and other administrators. To change an event's content, a user must have the privileges on this event.
-9. Participants are managed by event owners. Owners can accept or reject the newcomers and inform those about the events.
-10. Event creators can choose preset event type while creating, or create a custom event and list its characteristics.
-11. Users will receive notifications and recommendations about events, people and other sports related content from the system.
-12. Events can be viewed by all users, but only members see the full set of visible contents.
-13. The badge system is used for specifying events and members.
-14. A reputation system used for evaluating users according to the contributions to the community.
-15. Users can give badges to players according to their participation in specific events.
-16. Event owners are responsible for reporting results of their events to keep the users informed constantly.
-17. Users can share their profile.
-18. Users can follow another user.
-19. Users can send and receive messages from other users.
-20. Users can block other users permanently, which is used for blocking messages, invitations etc. from the blocked user. Only the administrators can ban a user.
-21. Players can discuss topics in the forum which is specialized only about the contents of the program.
-22. Images and charts can be created by users.
+</details>
+
+<details>
+
+<summary><b>
+1.1.2. Sign In
+</b></summary>
+<ul>
+
+  **1.1.2.1.** Registered users shall enter their email or user name and password to sign in.
+
+</ul>
+
+</details>
+
+<details>
+
+<summary><b>
+1.1.3. Registered Users
+</b></summary>
+<ul>
+
+  **1.1.3.1.** Registered users shall have a personal profile page.<br>
+  **1.1.3.2.** Registered users should edit their profile page according to their interests and skills.<br>
+  **1.1.3.3.** Registered users should be able to edit their profile page and password.
+
+</ul>
+
+</details>
+
+<details>
+<summary><b>
+1.1.4. Guests
+</b></summary>
+<ul>
+
+  **1.1.4.1.** Guests shall be able to view events list.<br>
+  **1.1.4.2.** Guests shall be able to view event pages.<br>
+  **1.1.4.3.** Guests shall not be able to participate any event.
+
+</ul>
+
+</details>
+
+<details>
+
+<summary><b>
+1.1.5. View Events
+</b></summary>
+<ul>
+
+  **1.1.5.1.** All users shall be able to list all events on the events page.<br>
+  **1.1.5.2.** All users shall be able to filter events according to type of sport, location, badges.<br>
+  **1.1.5.3.** Registered users shall be able to see the list of events filtered by his/her interests and skills.<br>
+  **1.1.5.4.** All users shall be able to see the event pages that includes event creator, location, participants and badges.<br>
+  **1.1.5.5.** All users shall be able to see the profile pages of the event participants.<br>
+  **1.1.5.6.** All users shall be able to see sports field pages of the event.<br>
+  **1.1.5.7.** Registered users shall be able to apply to join an event.<br>
+  **1.1.5.8.** Registered users shall be able to give badges to players.<br>
+  **1.1.5.9.** Registered users shall be able to tag customizable badges with semantic tags from Wikidata.<br>
+  **1.1.5.10.** All users shall be able to see the analytics of any player, event creator or sports field.<br>
+
+</ul>
+
+</details>
+
+<details>
+
+<summary><b>
+1.1.6. Manage Events
+</b></summary>
+<ul>
+
+  **1.1.6.1.** Registered users shall be able to create events.<br>
+  **1.1.6.2.** Event creators shall be able to select the type of sports events.<br>
+  **1.1.6.3.** Event creators shall be able to specify events in terms of its characteristics.<br>
+  **1.1.6.4.** Event creators shall be able to manage location and type of sports events.<br>
+  **1.1.6.5.** Event creators shall be able to select participants.<br>
+  **1.1.6.6.** All participants shall be informed whether he/she is selected.<br>
+  **1.1.6.7.** Event creators shall report game results.<br>
+
+</ul>
+
+</details>
 
 <details>
   <summary><b>1.2. System Requirements</b>
