@@ -19,30 +19,30 @@ The system that we are working for needs to satisfy some requirements. These req
 
 ## 1. Functional Requirements
 
-## USER REQUIREMENTS
+### User Requirements
 
-* SIGN UP
+* Sign Up
   * Users shall register to be a registered user.
   * Users shall specify their email, password and user name while registering.
   * Users shall accept the terms and conditions document to register.
   * Users shall fill personal information form while registering.
   * Users should select their interests and skills to get suggestions from the system.    
 
-* SIGN IN
+* Sign In
   * Registered users shall enter their email or user name and password to sign in.
-* REGISTERED USERS
+* Registered Users
   * Registered users shall have a personal profile page.
   * Registered users should edit their profile page according to their interests and skills.
   * Registered users should be able to edit their profile page and password.
 
-* GUESTS
+* Guests
   * Guests shall be able to view events list.
   * Guests shall be able to view event pages.
   * Guests shall not be able to participate any event.
 
-* VIEW EVENTS
-* MANAGE EVENTS
-* ANALYTICS
+* View Events
+* Manage Events
+* Analytics
 
 1. Users should be able to register. Non-registered users can use the program with only a subset of complete functions.
 2. Users have a personal profile page.
