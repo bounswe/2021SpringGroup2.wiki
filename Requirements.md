@@ -306,33 +306,13 @@ event time, skills of participants, age of participants.
 </details>
 
 <details>
-  <summary><b>1.2.10 Security</b>
+  <summary><b>1.2.10 Other Functionalities</b>
 </summary>
 
 <ul>
 
-**1.2.10.1.** System shall not allow any user to change another user's profile.  
-**1.2.10.2.** System shall not allow any user to see another user's hidden profile information.  
-**1.2.10.3.** System shall not allow users to have weak passwords.  
-**1.2.10.4.** System shall only allow predetermined known file types to be uploaded. (e.g. PNG and JPG for images)  
-**1.2.10.5.** System shall use CAPTCHA system while logging in after several unsuccessful attempts.  
-**1.2.10.6.** System shall request the computer time of the user.  
-**1.2.10.7.** System shall count the failed login attempts and those shall be provided to the user.  
-**1.2.10.8.** System shall provide the resetting the password facility by sending a verification code via email or SMS.  
-**1.2.10.9.** System shall hide the passwords while typing on password bar.  
-
-</ul>
-
-</details>
-
-<details>
-  <summary><b>1.2.11 Other Functionalities</b>
-</summary>
-
-<ul>
-
-**1.2.11.1.** System shall provide another forum-like page which is a platform that users can write and share their thoughts. Also they can read texts that other users create.  
-**1.2.11.2.** System shall redirect the users to the other websites if necessary by clicking links.  
+**1.2.10.1.** System shall provide another forum-like page which is a platform that users can write and share their thoughts. Also they can read texts that other users create.  
+**1.2.10.2.** System shall redirect the users to the other websites if necessary by clicking links.  
 
 </ul>
 
@@ -349,17 +329,26 @@ event time, skills of participants, age of participants.
   <summary><b>2.1. Availability</b>
 </summary>
 
-* **2.1.1.** System shall be available as a web application for modern browsers such as Chrome, Firefox, Opera, Microsoft Edge and Safari.  
-* **2.1.2.** System shall be available for Android based devices.  
-* **2.1.3.** Both English and Turkish characters shall be supported.   
+<ul>
+
+ **2.1.1.** System shall be available as a web application for modern browsers such as Chrome and Firefox.
+ **2.1.2.** System shall be available for Android based devices.  
+ **2.1.3.** English characters shall be supported.   
+
+</ul>
+
 </details>
 
 <details>
   <summary><b>2.2. Deployment</b>  
 </summary>
 
-* **2.2.1.** System shall be containerized using Docker.  
-* **2.2.2.** System shall run on an Amazon EC2 server.  
+<ul>
+
+ **2.2.1.** System should be containerized using [Docker](https://www.docker.com/).  
+ **2.2.2.** System should run on an [Amazon EC2](https://aws.amazon.com/tr/ec2/) server.  
+
+</ul>
 
 </details>
 
@@ -367,7 +356,11 @@ event time, skills of participants, age of participants.
   <summary><b>2.3. Performance</b>
 </summary>
 
-* **2.3.1.** Response time for any request shall be below 5 seconds.  
+<ul>
+
+ **2.3.1.** Response time for any request shall be below 5 seconds.  
+
+</ul>
 
 </details>
 
@@ -375,8 +368,13 @@ event time, skills of participants, age of participants.
   <summary><b>2.4. Privacy</b>
 </summary>
 
-* **2.4.1.** All personal data shall be stored and processed according to KVKK.   
-* **2.4.2.** Users shall accept the privacy policy when signing up to the system.
+<ul>
+
+ **2.4.1.** All personal data shall be stored and processed according to [KVKK](https://www.kvkk.gov.tr/) and [GDPR](https://gdpr-info.eu/).   
+ **2.4.2.** Users shall accept the privacy policy when signing up to the system.  
+ **2.4.3.** Users shall be able to choose which of their personal data to be seen publicly.   
+
+</ul>
 
 </details>
 
@@ -384,10 +382,17 @@ event time, skills of participants, age of participants.
   <summary><b>2.5. Security</b>
 </summary>
 
-* **2.5.1.** Passwords shall be at least 8 characters long and be a mixture of lowercase characters, uppercase characters and digits.  
-* **2.5.2.** Passwords shall be encrypted using SHA-256 before storing.  
-* **2.5.3.** Users shall verify their login information via email after 3 unsuccessful login attempts.  
-* **2.5.4.** All inputs from users shall be checked to prevent SQL injections.  
+<ul>
+
+ **2.5.1.** Passwords shall be at least 8 characters long and be a mixture of lowercase characters, uppercase characters and digits.  
+ **2.5.2.** Passwords shall be encrypted using [SHA-256](https://en.wikipedia.org/wiki/SHA-2) before storing.  
+ **2.5.3.** Users shall verify their login information via email after 3 unsuccessful login attempts.  
+ **2.5.4.** All inputs from users shall be checked to prevent SQL injections.  
+ **2.5.5.** There shall be a password reset facility that sends a verification code via email or SMS.  
+ **2.5.6.** System should only allow predetermined known file types to be uploaded. (e.g. PNG and JPG for images)   
+ **2.5.7.** System should hide the passwords while typing on password bar.  
+
+</ul>
 
 </details>
 
@@ -395,10 +400,54 @@ event time, skills of participants, age of participants.
   <summary><b>2.6. Standards</b>
 </summary>
 
-* **2.6.1.** System shall follow the standards introduced by W3C Activity Stream Standard 2.0.  
-* **2.6.2.** The semantic taggings should be supported with Wikidata.  
+<ul>
+
+ **2.6.1.** System shall follow the standards introduced by [W3C Activity Stream Standard 2.0](https://www.w3.org/TR/activitystreams-core/).  
+ **2.6.2.** The semantic taggings should be supported with [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page).   
+
+</ul>
 
 </details>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
