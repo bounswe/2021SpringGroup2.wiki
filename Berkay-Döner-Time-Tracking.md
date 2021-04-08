@@ -36,7 +36,7 @@ I also opened and closed some issues and modified the labels of the issues. Howe
 **Details:** I have attended both of the meetings we have organized this week.   
 
 ### Task: Preparing Questions to be Asked to Customers  
-**Duration:** 1 Hours  
+**Duration:** 1 Hour 
 **Type of Work:** Documentation  
 **Details:** I have prepared some questions about some confusing parts of the project description and also about some design choices.  
 
@@ -44,3 +44,9 @@ I also opened and closed some issues and modified the labels of the issues. Howe
 **Duration:** 2 Hours  
 **Type of Work:** Research&Documentation  
 **Details:** I made a research about some types of non-functional requirements and selected some of them. Then, I formulated the necessary requirements for these types according to our project description.  
+
+### Task: Editing&Formatting Requirements
+**Duration:** 1.5 Hours  
+**Type of Work:** Documentation  
+**Details:** I reviewed the requirements the other team members have written. I also made some modifications on the requirements I wrote earlier according to the feedback team members gave. I also changed the format of the requirements page, I added some nested collapsible headers to improve readability.
+
