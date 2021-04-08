@@ -20,7 +20,7 @@
 # Meeting Notes
 * Checked out the missing parts of our assignments.
 * Discussed about the format of Requirements page and decided that we should go for togglable subsections.
-* Discussed about the Security subsection in bot non-functional and system requirements and decided that it's good as it is.
+* Discussed about the Security subsection in both non-functional and system requirements and decided that it belong in the non-functional requirements subsection.
 * Studied other teams works from previous semester and compared them to our work.
 # Task Distribution
 Same as the previous meeting notes. Everyone's assignments remain since the deadline is yet to come and our work is not quite done.
