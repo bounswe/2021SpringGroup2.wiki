@@ -333,7 +333,7 @@ event time, skills of participants, age of participants.
 
  **2.1.1.** System shall be available as a web application for modern browsers such as Chrome and Firefox.  
  **2.1.2.** System shall be available for Android based devices.   
- **2.1.3.** English characters shall be supported.   
+ **2.1.3.** English language shall be supported.   
 
 </ul>
 
