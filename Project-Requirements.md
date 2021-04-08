@@ -282,8 +282,8 @@ event time, skills of participants, age of participants.
 <ul>
 
 **1.2.8.1.** System shall allow users to report some problems to event creators in the event.  
-**1.2.8.2.** System shall allow users to report some bugs to administrators.  
-**1.2.8.3.** System shall allow users to report some users for misusage.  
+**1.2.8.2.** System should allow users to report some bugs to administrators.  
+**1.2.8.3.** System should allow users to report some users for misusage.  
 
 </ul>
 
@@ -298,10 +298,10 @@ event time, skills of participants, age of participants.
 **1.2.9.1.** System shall allow users to use functionalities by a categorized sub-menu system.  
 **1.2.9.2.** System shall provide several subcategories that namely "main page", "events", "solutions", "contact us" and so on.  
 **1.2.9.3.** System shall provide minimized icons and small bars leading non-member users to get their login, signup, and pages which is the subset of all the functionalities. Members can reach their own profile by these buttons.  
-**1.2.9.4.** System shall theme colors and they are changeable.  
-**1.2.9.5.** System shall provide texts and texts are held block by block, and by moving the mouse scroll animations will be provided to have a better vision.  
-**1.2.9.6.** System shall let the buttons which are used frequently are placed in more visible places with bigger sizes.  
-**1.2.9.7.** System shall allow the play videos, see images and use the functionalities of some other websites like Youtube without visiting that website.  
+**1.2.9.4.** System should theme colors and they are changeable.  
+**1.2.9.5.** System should provide texts and texts are held block by block, and by moving the mouse scroll animations will be provided to have a better vision.  
+**1.2.9.6.** System should let the buttons which are used frequently are placed in more visible places with bigger sizes.  
+**1.2.9.7.** System should allow the play videos, see images and use the functionalities of some other websites like Youtube without visiting that website.  
 
 </ul>
 
@@ -313,8 +313,8 @@ event time, skills of participants, age of participants.
 
 <ul>
 
-**1.2.10.1.** System shall provide another forum-like page which is a platform that users can write and share their thoughts. Also they can read texts that other users create.  
-**1.2.10.2.** System shall redirect the users to the other websites if necessary by clicking links.  
+**1.2.10.1.** System should provide another forum-like page which is a platform that users can write and share their thoughts. Also they can read texts that other users create.  
+**1.2.10.2.** System should redirect the users to the other websites if necessary by clicking links.  
 
 </ul>
 
@@ -332,8 +332,8 @@ event time, skills of participants, age of participants.
 
 <ul>
 
- **2.1.1.** System shall be available as a web application for modern browsers such as Chrome and Firefox.
- **2.1.2.** System shall be available for Android based devices.  
+ **2.1.1.** System shall be available as a web application for modern browsers such as Chrome and Firefox.  
+ **2.1.2.** System shall be available for Android based devices.   
  **2.1.3.** English characters shall be supported.   
 
 </ul>
