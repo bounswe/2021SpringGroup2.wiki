@@ -11,4 +11,3 @@
 * Preparing a Meeting Notes template (15 minutes)(Organization)
 * Taking the notes for our meetings following the new template(30 minutes)(Documentation)
 * Helping coming up with questions for customers regarding our new project and documenting them(20 minutes)(Documentation)
-* 
