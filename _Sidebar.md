@@ -1,7 +1,6 @@
 # General
 * [Home](https://github.com/bounswe/2021SpringGroup2/wiki)<br>
 * [Meeting Notes](https://github.com/bounswe/2021SpringGroup2/wiki/Meeting-Notes)<br>
-* [Customer Meeting](https://github.com/bounswe/2021SpringGroup2/wiki/Customer-Meeting-%231)
 * [Communication plan](https://github.com/bounswe/2021SpringGroup2/wiki/Communication-plan)<br>
 * [Some interesting GitHub repositories](https://github.com/bounswe/2021SpringGroup2/wiki/Some-interesting-GitHub-repositories)<br>
 * [Git Basics](https://github.com/bounswe/2021SpringGroup2/wiki/Git-Basics)
@@ -25,5 +24,6 @@
 * [Project Requirements](https://github.com/bounswe/2021SpringGroup2/wiki/Project-Requirements)
 * [Existing Examples](https://github.com/bounswe/2021SpringGroup2/wiki/Existing-Amateur-Sports-Coordination-Platforms-or-Other-Related-Software-Research)
 * [Questions for Customers](https://github.com/bounswe/2021SpringGroup2/wiki/Questions-for-Customers)
+* [Customer Meeting](https://github.com/bounswe/2021SpringGroup2/wiki/Customer-Meeting-%231)
 
 
