@@ -23,4 +23,6 @@
 * Decided on 2 scenarios. For the last scenario we decided to wait until we meet with our TA to get answers for the customer questions.
 * Team members got assigned to scenarios as teams of 5 so we can start working on the scenarios.
 # Task Distribution
-Same as the previous meeting notes. Everyone's assignments remain since the deadline is yet to come and our work is not quite done.
+| Members | Task | Deadline |
+|--------|----------- |---------|
+|Bengisu Özaydın, Doğukan Akar, Şefika Akman, Ege Can Kaya, Kerem Zaman||
