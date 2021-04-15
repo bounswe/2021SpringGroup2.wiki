@@ -25,5 +25,6 @@
 * [Existing Examples](https://github.com/bounswe/2021SpringGroup2/wiki/Existing-Amateur-Sports-Coordination-Platforms-or-Other-Related-Software-Research)
 * [Questions for Customers](https://github.com/bounswe/2021SpringGroup2/wiki/Questions-for-Customers)
 * [Customer Meeting Notes](https://github.com/bounswe/2021SpringGroup2/wiki/Customer-Meeting-%231)
+* [Scenarios and Mockups](https://github.com/bounswe/2021SpringGroup2/wiki/Scenarios-and-Mockups)
 
 
