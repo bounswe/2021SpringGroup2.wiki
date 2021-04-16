@@ -33,4 +33,12 @@ Currently unemployed and bored out of his mind, Ali wants to play football while
 
 
 ## Scenario with Mockups
-
+* Ali wants to search for a game he can play in therefore he clicks "SEARCH EVENT" button while he is in his mom's house.
+* Search event feature shows events near your phone's location by default. Ali wants to find a game near his own house.
+* Ali uses "SELECT AREA" feature and draws a circle on the map centering his house.
+* He finds a football event which is going to take place in 3 days at "Moda Hali Saha".
+* He checks the field's information page to see if it has a parking lot.
+* Learns that the field has a big parking lot meaning he can drive there and not have problem while parking.
+* Ali decides to apply for a place in the game.
+* He applies for a defender role and starts waiting to get accepted.
+* 1 day later Ali gets a notification telling him that he got accepted.
