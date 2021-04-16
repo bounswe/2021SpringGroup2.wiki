@@ -11,6 +11,7 @@
 Currently unemployed and bored out of his mind, Ali wants to play football while he's still searching for a job. He thinks playing football also will help him lose some weight. Unfortunately he lost contact with his former football group, he wants to find people who loves the sport as much as he does and play football with them.
 ## Pre-conditions
 * Ali is already registered as a user.
+* Ali has already stated his skills and interests in his profile.
 ## Goals
 * Ali wants to play football with other people.
 ## Acceptance Criteria
