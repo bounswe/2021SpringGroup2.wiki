@@ -41,4 +41,6 @@ Currently unemployed and bored out of his mind, Ali wants to play football while
 * Learns that the field has a big parking lot meaning he can drive there and not have problem while parking.
 * Ali decides to apply for a place in the game.
 * He applies for a defender role and starts waiting to get accepted.
-* 1 day later Ali gets a notification telling him that he got accepted.
+* While he's waiting he decides to learn for himself how the atmosphere is at the field.
+* He finds a game at the same "Moda Hali Saha" that's going to be played the next day and signs himself as a spectator.
+* While he is watching the game he signed to be a spectator, he received a notification telling him he was accepted to play.
