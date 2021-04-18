@@ -14,10 +14,7 @@ Online education made him really bored and he wants to join activities which he 
 ## Goals
 * Zülfikar wants to ask the event creator if he can borrow a tennis racket.
 ## Acceptance Criteria
-* (**1.1.5.1.**) All users shall be able to list all events on the events page.
-* (**1.1.5.2.**) All users shall be able to filter events according to type of sport, location, badges.
-* (**1.2.6.1.1.**) Events shall be filtered by user according to event type.
-* (**1.2.6.1.3.**) Events shall be filtered by user according to location.
-* (**1.2.6.1.8.**) Events shall be sorted with respect to time.
-* (**1.2.6.1.9.**) Events shall be sorted with respect to location (e.g. from closer events to far away ones)
+* (**1.1.5.4.**) All users shall be able to see the event pages that includes event creator, location, participants and badges.
+* (**1.1.5.11.**) Registered users shall be able to ask questions and discuss on the discussion section of an event.
+* (**1.2.10.1.**) System should provide another forum-like page which is a platform that users can write and share their thoughts. Also they can read texts that other users create.
 * (**1.2.9**) GUI Requirements
