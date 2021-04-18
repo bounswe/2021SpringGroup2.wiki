@@ -15,17 +15,8 @@ Currently unemployed and bored out of his mind, Ali wants to play football while
 ## Goals
 * Ali wants to search for a football game he can play in.
 ## Acceptance Criteria
-* (**1.1.3.1.**) Registered users shall have a personal profile page.
-* (**1.1.3.2.**) Registered users should edit their profile page according to their interests and skills.
 * (**1.1.5.1.**) All users shall be able to list all events on the events page.
 * (**1.1.5.2.**) All users shall be able to filter events according to type of sport, location, badges.
-* (**1.1.5.3.**) Registered users shall be able to see the list of events filtered by his/her interests and skills.
-* (**1.1.5.4.**) All users shall be able to see the event pages that includes event creator, location, participants and badges.
-* (**1.1.5.7.**) Registered users shall be able to apply to join an event.
-* (**1.2.5.1.**) System shall notify users for any related event happening around.
-* (**1.2.5.2.**) System should recommend sports events to the users according to their interests.
-* (**1.2.5.3.**) System shall send emails and push notifications when a registered event approaches.
-* (**1.2.5.6.**) Users shall be notified if some people withdraw from an event after the event is signed as full.
 * (**1.2.6**) Searching Requirements
 * (**1.2.9**) GUI Requirements
 
