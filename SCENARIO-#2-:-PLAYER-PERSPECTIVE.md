@@ -38,3 +38,4 @@ Currently unemployed and bored out of his mind, Ali wants to play football while
 * After selecting the properties, Ali clicks "SELECT AREA" to define the area he wants to search.
 * He selects a circular area on the map and then clicks "SEARCH EVENTS".
 * After clicking "SEARCH EVENTS" he can browse the events with the properties he wants. 
+
