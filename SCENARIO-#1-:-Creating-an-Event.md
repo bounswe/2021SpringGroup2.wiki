@@ -6,7 +6,7 @@
 * He spends all day with playing computer games
 * He is a little interested in football, he can’t play well.
 ## Story
-After spending a couple of weeks, Eren realized that this lifestyle is very unhealty. He never do sport, he is mentally depressed because of attitudes of other gamers and he decided to give a break to online games. He wants to play football with his friends but he don’t have enough friends to organize a football match. He decided to use our application to create a football event. He wants players in beginner level because they are not well player.
+After spending a couple of weeks with online games, Eren realized that his lifestyle is very unhealty. He never do sport, he is mentally depressed because of attitudes of other gamers and he decided to give a break to online games. He wants to play football with his friends but he don’t have enough friends to organize a football match. He decided to use our application to create a football event. He wants players in beginner level because they are not well player.
 ## Pre-conditions
 * Eren registered to the system.
 * Eren signed on to the system.
