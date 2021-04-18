@@ -33,7 +33,7 @@ Currently unemployed and bored out of his mind, Ali wants to play football while
 
 
 ## Scenario with Mockups
-* Ali wants to search for a game he can play in therefore he clicks "SEARCH EVENT" button while he is in his mom's house.
+* Ali wants to search for a game he can play in therefore he clicks "SEARCH EVENT" button.
 * Ali uses the filtering feature find a game with the properties he wants.
 * After selecting the properties, Ali clicks "SELECT AREA" to define the area he wants to search.
 * He selects a circular area on the map and then clicks "SEARCH EVENTS".
