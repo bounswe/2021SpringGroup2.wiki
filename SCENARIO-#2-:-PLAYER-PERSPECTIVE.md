@@ -13,7 +13,7 @@ Currently unemployed and bored out of his mind, Ali wants to play football while
 * Ali is already registered as a user.
 * Ali has already stated his skills and interests in his profile.
 ## Goals
-* Ali wants to play football with other people.
+* Ali wants to search for a football game he can play in.
 ## Acceptance Criteria
 * (**1.1.3.1.**) Registered users shall have a personal profile page.
 * (**1.1.3.2.**) Registered users should edit their profile page according to their interests and skills.
@@ -34,13 +34,7 @@ Currently unemployed and bored out of his mind, Ali wants to play football while
 
 ## Scenario with Mockups
 * Ali wants to search for a game he can play in therefore he clicks "SEARCH EVENT" button while he is in his mom's house.
-* Search event feature shows events near your phone's location by default. Ali wants to find a game near his own house.
-* Ali uses "SELECT AREA" feature and draws a circle on the map centering his house.
-* He finds a football event which is going to take place in 3 days at "Moda Hali Saha".
-* He checks the field's information page to see if it has a parking lot.
-* Learns that the field has a big parking lot meaning he can drive there and not have problem while parking.
-* Ali decides to apply for a place in the game.
-* He applies for a defender role and starts waiting to get accepted.
-* While he's waiting he decides to learn for himself how the atmosphere is at the field.
-* He finds a game at the same "Moda Hali Saha" that's going to be played the next day and signs himself as a spectator.
-* While he is watching the game he signed to be a spectator, he received a notification telling him he was accepted to play.
+* Ali uses the filtering feature find a game with the properties he wants.
+* After selecting the properties, Ali clicks "SELECT AREA" to define the area he wants to search.
+* He selects a circular area on the map and then clicks "SEARCH EVENTS".
+* After clicking "SEARCH EVENTS" he can browse the events with the properties he wants. 
