@@ -101,6 +101,7 @@
   **1.1.5.8.** Registered users shall be able to give badges to players.<br>
   **1.1.5.9.** Registered users shall be able to tag customizable badges with semantic tags from Wikidata.<br>
   **1.1.5.10.** All users shall be able to see the analytics of any player, event creator or sports field.<br>
+  **1.1.5.11.** Registered users shall be able to ask questions and discuss on the discussion section of an event.<br>
 
 </ul>
 
