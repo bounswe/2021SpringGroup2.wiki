@@ -7,7 +7,7 @@
 * Roger Federer fan
 * Likes watching tennis and wants to start playing
 ## Story
-Online education made him really bored and he wants to join activities which he can go outside and enjoy. During quarantine, he started watching tennis games and he liked this sport. After the lockdown finished he decided to try playing tennis and found a good event online to join. He will apply for the event but he does not have a tennis racket.  
+Online education made him really bored and he wants to join activities which he can go outside and enjoy. During quarantine, he started watching tennis games and he liked this sport. After the lockdown ended he decided to try playing tennis and found a good event online to join. He will apply for the event but he does not have a tennis racket.  
 ## Pre-conditions
 * Zülfikar is already registered as a user.
 * Zülfikar has already found a game and opened the game page.
