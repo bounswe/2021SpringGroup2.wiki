@@ -20,20 +20,42 @@ After spending a couple of weeks with online games, Eren realized that his lifes
 * (**1.1.6.5.**) Event creators shall be able to select participants.
 * (**1.2.9**)  GUI Requirements
 
+## Scenario with Mockups
+### Web 
+1)Eren clicked on create event button.  
 
-![create1](https://user-images.githubusercontent.com/56365449/115162608-d6937200-a0a4-11eb-9595-f63882f0f3e0.PNG)
+<img src="https://user-images.githubusercontent.com/56365449/115162608-d6937200-a0a4-11eb-9595-f63882f0f3e0.PNG" data-canonical-src="https://user-images.githubusercontent.com/52797716/115156964-9d9cd280-a08f-11eb-9a31-47864cddc61d.jpg" height="400" width="auto" /> <br> 
 
-![create2](https://user-images.githubusercontent.com/56365449/115162613-de531680-a0a4-11eb-9f0b-bd2d65509ba1.PNG)
+2)Eren specified sport type, date, hours and location.  
 
+<img src="https://user-images.githubusercontent.com/56365449/115162613-de531680-a0a4-11eb-9f0b-bd2d65509ba1.PNG" data-canonical-src="https://user-images.githubusercontent.com/52797716/115156964-9d9cd280-a08f-11eb-9a31-47864cddc61d.jpg" height="400" width="auto" /> <br> 
 
-![create3](https://user-images.githubusercontent.com/56365449/115162616-e27f3400-a0a4-11eb-8b66-6ce79d4ab05e.PNG)
-
-
-![create4](https://user-images.githubusercontent.com/56365449/115162620-e57a2480-a0a4-11eb-8b14-15345069a8ec.PNG)
-
-
-![create5](https://user-images.githubusercontent.com/56365449/115162624-e7dc7e80-a0a4-11eb-8a39-d80542706ba0.PNG)
+3)Eren specified skills, count, age, gender and role of the players.
 
 
-![create6](https://user-images.githubusercontent.com/56365449/115162629-ead76f00-a0a4-11eb-95d1-96c9852be1f3.PNG)
+<img src="https://user-images.githubusercontent.com/56365449/115162616-e27f3400-a0a4-11eb-8b66-6ce79d4ab05e.PNG" data-canonical-src="https://user-images.githubusercontent.com/52797716/115156964-9d9cd280-a08f-11eb-9a31-47864cddc61d.jpg" height="400" width="auto" /> <br> 
+
+
+4) Eren described the event and made some comment about it.  
+
+
+<img src="https://user-images.githubusercontent.com/56365449/115162620-e57a2480-a0a4-11eb-8b14-15345069a8ec.PNG" data-canonical-src="https://user-images.githubusercontent.com/52797716/115156964-9d9cd280-a08f-11eb-9a31-47864cddc61d.jpg" height="400" width="auto" /> <br> 
+
+
+5) After some time, Eren received some notifications and checked them.  
+
+
+<img src="https://user-images.githubusercontent.com/56365449/115162624-e7dc7e80-a0a4-11eb-8a39-d80542706ba0.PNG" data-canonical-src="https://user-images.githubusercontent.com/52797716/115156964-9d9cd280-a08f-11eb-9a31-47864cddc61d.jpg" height="400" width="auto" /> <br> 
+
+6) Eren analysed applicants and approved them if he wants.  
+
+<img src="https://user-images.githubusercontent.com/56365449/115162629-ead76f00-a0a4-11eb-95d1-96c9852be1f3.PNG" data-canonical-src="https://user-images.githubusercontent.com/52797716/115156964-9d9cd280-a08f-11eb-9a31-47864cddc61d.jpg" height="400" width="auto" /> <br> 
+
+
+
+
+
+
+
+
 
