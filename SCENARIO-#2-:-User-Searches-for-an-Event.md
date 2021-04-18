@@ -33,7 +33,7 @@ Currently unemployed and bored out of his mind, Ali wants to play football while
 * He selects a circular area on the map and then clicks "SEARCH EVENTS".
 * After clicking "SEARCH EVENTS" he can browse the events with the properties he wants. 
 
-
+### Web Mockup
 1. HOMEPAGE
 
 ![homepage](https://user-images.githubusercontent.com/56501804/115138889-892ceb80-a037-11eb-90ea-004b41a938b5.png)
