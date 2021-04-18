@@ -4,7 +4,7 @@
 * University student
 * Has been staying at home for one year because of the pandemic
 * Tired of being inactive and wants to do sports
-* Bogazici Sultans fan
+* Roger Federer fan
 * Likes watching tennis and wants to start playing
 ## Story
 Online education made him really bored and he wants to join activities which he can go outside and enjoy. During quarantine, he started watching tennis games and he liked this sport. After the lockdown finished he decided to try playing tennis and found a good event online to join. He will apply for the event but he does not have a tennis racket.  
