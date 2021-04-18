@@ -1,5 +1,5 @@
 ### 1. Event Creator creates an event.
-### 2. [User searches for an event](https://github.com/bounswe/2021SpringGroup2/wiki/SCENARIO-%232-:-PLAYER-PERSPECTIVE)
+### 2. [User searches for an event](https://github.com/bounswe/2021SpringGroup2/wiki/SCENARIO-%232-:-User-Searches-for-an-Event)
 ### 3. User applies for an event
 ### 4. Event creator selects from appointees.
 ### 5. Discussion
