@@ -26,3 +26,27 @@ Melike is a senior philosophy student at Boğaziçi University. Studying online 
 
 
 ## Scenario with Mockups
+### Web 
+![HOMEPAGE - Apply Event Web-1](https://user-images.githubusercontent.com/52797716/115156964-9d9cd280-a08f-11eb-9a31-47864cddc61d.jpg)
+![HOMEPAGE - Apply Event Web-2](https://user-images.githubusercontent.com/52797716/115157003-b73e1a00-a08f-11eb-8585-109c0a1484b1.jpg)
+![HOMEPAGE - Apply Event Web-3](https://user-images.githubusercontent.com/52797716/115157000-b60ced00-a08f-11eb-8fcb-93029558a824.jpg)
+![HOMEPAGE - Apply Event Web-4](https://user-images.githubusercontent.com/52797716/115156997-b4432980-a08f-11eb-8845-98eb27fe4d5f.jpg)
+![HOMEPAGE - Apply Event Web-5](https://user-images.githubusercontent.com/52797716/115156995-b2796600-a08f-11eb-9544-18ab78702512.jpg)
+![HOMEPAGE - Apply Event Web-6](https://user-images.githubusercontent.com/52797716/115156989-b1483900-a08f-11eb-9468-11b181b2b9a1.jpg)
+![HOMEPAGE - Apply Event Web-7](https://user-images.githubusercontent.com/52797716/115156983-af7e7580-a08f-11eb-92de-0e843405447a.jpg)
+![HOMEPAGE - Apply Event Web-8](https://user-images.githubusercontent.com/52797716/115156981-adb4b200-a08f-11eb-99bc-c5f50c460d6a.jpg)
+![HOMEPAGE - Apply Event Web-9](https://user-images.githubusercontent.com/52797716/115156980-ad1c1b80-a08f-11eb-9e71-5ed798b0cf55.jpg)
+![HOMEPAGE - Apply Event Web-10](https://user-images.githubusercontent.com/52797716/115156979-abeaee80-a08f-11eb-93c5-9e4217bf069c.jpg)
+
+### Android
+![HOMEPAGE - Apply Event Android-1](https://user-images.githubusercontent.com/52797716/115156977-aab9c180-a08f-11eb-8575-d4cbdf52e815.jpg)
+![HOMEPAGE - Apply Event Android-2](https://user-images.githubusercontent.com/52797716/115156976-a8effe00-a08f-11eb-9b17-e3781885feb5.jpg)
+![HOMEPAGE - Apply Event Android-3](https://user-images.githubusercontent.com/52797716/115156974-a68da400-a08f-11eb-95a3-15d7614a5759.jpg)
+![HOMEPAGE - Apply Event Android-4](https://user-images.githubusercontent.com/52797716/115156971-a42b4a00-a08f-11eb-822e-216995119cba.jpg)
+![HOMEPAGE - Apply Event Android-5](https://user-images.githubusercontent.com/52797716/115157018-c0c78200-a08f-11eb-8209-8cc608d6f3ec.jpg)
+![HOMEPAGE - Apply Event Android-6](https://user-images.githubusercontent.com/52797716/115157014-befdbe80-a08f-11eb-94aa-966639ab294f.jpg)
+![HOMEPAGE - Apply Event Android-7](https://user-images.githubusercontent.com/52797716/115157012-bd33fb00-a08f-11eb-9273-1195d78dc542.jpg)
+![HOMEPAGE - Apply Event Android-8](https://user-images.githubusercontent.com/52797716/115157010-bb6a3780-a08f-11eb-9717-531fa4d549e2.jpg)
+![HOMEPAGE - Apply Event Android-9](https://user-images.githubusercontent.com/52797716/115157007-ba390a80-a08f-11eb-8c4f-ab29c072ce82.jpg)
+![HOMEPAGE - Apply Event Android-10](https://user-images.githubusercontent.com/52797716/115157005-b907dd80-a08f-11eb-8162-b3882f8e364c.jpg)
+
