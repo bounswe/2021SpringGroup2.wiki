@@ -12,3 +12,10 @@
 * Taking the notes for our meetings following the new template(30 minutes)(Documentation)
 * Helping coming up with questions for customers regarding our new project and documenting them(20 minutes)(Documentation)
 * Asking our TA essential questions about our project(30 minutes)(Communication)
+## 13-20 April
+* Taking meeting notes (15 minutes)(Documentation)
+* Creating Issues for the mockup scenarios we will create(10 minutes)(Organization)
+* Asking customer questions to our TA and getting advice regarding our repository(1 hour 30 minutes)(Communication)
+* Writing the Persona, Story, Goals, Preconditions, Acceptance Criteria for Scenario #2(40 minutes)(Documentation)
+* Creating the web mockup template for my team(15 minutes)(Organization)
+* Creating the web mockup for Scenario #2(1 hour)(Documentation)
