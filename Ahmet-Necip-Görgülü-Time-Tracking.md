@@ -16,6 +16,6 @@
 * Taking meeting notes (15 minutes)(Documentation)
 * Creating Issues for the mockup scenarios we will create(10 minutes)(Organization)
 * Asking customer questions to our TA and getting advice regarding our repository(1 hour 30 minutes)(Communication)
-* Writing the Persona, Story, Goals, Preconditions, Acceptance Criteria for Scenario #2(40 minutes)(Documentation)
+* Writing the Persona, Story, Goals, Preconditions, Acceptance Criteria for [Scenario #2](https://github.com/bounswe/2021SpringGroup2/wiki/SCENARIO-%232-:-User-Searches-for-an-Event)(40 minutes)(Documentation)
 * Creating the web mockup template for my team(15 minutes)(Organization)
-* Creating the web mockup for Scenario #2(1 hour)(Documentation)
+* Creating the web mockup for [Scenario #2](https://github.com/bounswe/2021SpringGroup2/wiki/SCENARIO-%232-:-User-Searches-for-an-Event)(1 hour)(Documentation)
