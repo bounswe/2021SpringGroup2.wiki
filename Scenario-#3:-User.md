@@ -15,10 +15,10 @@ Melike is a senior philosophy student at Boğaziçi University. Studying online 
 * Melike wants to apply to an event to be a player.
 * Melike wants to apply to an event to be a spectator.
 ## Acceptance Criteria
-* (** 1.1.5.4. **) All users shall be able to see the event pages that includes event creator, location, participants and badges.  
-* (** 1.1.5.5. **) All users shall be able to see the profile pages of the event participants.
-* (** 1.1.5.7. **) Registered users shall be able to apply to join an event.
-* (** 1.1.6.6. **) All participants shall be informed whether he/she is selected.
+* (**1.1.5.4.**) All users shall be able to see the event pages that includes event creator, location, participants and badges.  
+* (**1.1.5.5.**) All users shall be able to see the profile pages of the event participants.
+* (**1.1.5.7.**) Registered users shall be able to apply to join an event.
+* (**1.1.6.6.**) All participants shall be informed whether he/she is selected.
 * (**2.4.3.**) Users shall be able to choose which of their personal data to be seen publicly.
 * (**1.2.9**) GUI Requirements
 
