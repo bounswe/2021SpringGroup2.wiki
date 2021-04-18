@@ -19,3 +19,5 @@ After spending a couple of weeks with online games, Eren realized that his lifes
 * (**1.1.6.4.**)  Event creators shall be able to manage location and type of sports events.
 * (**1.1.6.5.**) Event creators shall be able to select participants.
 * (**1.2.9**)  GUI Requirements
+
+![mainpage](https://user-images.githubusercontent.com/56365449/115159403-3e40c180-a093-11eb-902a-ec0e4b4a3c28.PNG)
