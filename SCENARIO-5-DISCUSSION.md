@@ -18,3 +18,46 @@ Online education made him really bored and he wants to join activities which he 
 * (**1.1.5.11.**) Registered users shall be able to ask questions and discuss on the discussion section of an event.
 * (**1.2.10.1.**) System should provide another forum-like page which is a platform that users can write and share their thoughts. Also they can read texts that other users create.
 * (**1.2.9**) GUI Requirements
+
+## Scenario with Mockups
+* Zülfikar is on the event's page and he wants to ask a question.
+* Zülfikar opens the discussion page by clicking the discussion button.
+* Zülfikar clicks the text field and writes there.
+* Zülfikar clicks the send button.
+* The message is posted. 
+
+### Web Mockup
+
+1. Event Page
+
+![1web](https://user-images.githubusercontent.com/56451575/115163142-1e6bc680-a0b0-11eb-9334-bc795e65c537.PNG)
+
+2. Discussion Page
+
+![2web](https://user-images.githubusercontent.com/56451575/115163146-1f045d00-a0b0-11eb-9ba5-c2e0983aa11c.PNG)
+
+3. Sending Message
+
+![3web](https://user-images.githubusercontent.com/56451575/115163147-1f9cf380-a0b0-11eb-992b-5a2ff7651ca6.PNG)
+
+4. Discussion Page (Message is sent.)
+
+![4web](https://user-images.githubusercontent.com/56451575/115163150-1f9cf380-a0b0-11eb-9bfd-a21c3ad16827.PNG)
+
+### Android Mockup
+
+1. Event Page
+
+![1mob](https://user-images.githubusercontent.com/56451575/115163151-20358a00-a0b0-11eb-96f6-e89a8029acb5.PNG)
+
+2. Discussion Page
+
+![2mob](https://user-images.githubusercontent.com/56451575/115163152-20358a00-a0b0-11eb-8ea4-e6cb7c3f38c4.PNG)
+
+3. Sending Message
+
+![3mob](https://user-images.githubusercontent.com/56451575/115163153-20ce2080-a0b0-11eb-8d39-850545e6aeee.PNG)
+
+4. Discussion Page (Message is sent.)
+
+![4mob](https://user-images.githubusercontent.com/56451575/115163154-20ce2080-a0b0-11eb-9928-1d1d5eca27aa.PNG)
