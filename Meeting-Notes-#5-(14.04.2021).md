@@ -26,4 +26,5 @@
 | Members | Task | Deadline |
 |--------|----------- |---------|
 |Bengisu Özaydın, Doğukan Akar, Şefika Akman, Ege Can Kaya, Kerem Zaman|Scenario 1|17.04.2021 23:59|
-|Ahmet Necip Görgülü, Berkay Döner, Mehmet Saraçoğlu, Ömer Arslan, İbrahim Kağan Bayat|Scenario 2|17.04.2021 23:59|
+|Ahmet Necip Görgülü|Scenario 2|17.04.2021 23:59|
+||||
