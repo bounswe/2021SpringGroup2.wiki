@@ -25,6 +25,8 @@
 # Task Distribution
 | Members | Task | Deadline |
 |--------|----------- |---------|
-|Bengisu Özaydın, Doğukan Akar, Şefika Akman, Ege Can Kaya, Kerem Zaman|Scenario 1|17.04.2021 23:59|
-|Ahmet Necip Görgülü|Scenario 2|17.04.2021 23:59|
-||||
+|Mehmet Saraçoğlu, İbrahim Kağan Bayat|Scenario 1|19.04.2021 23:59|
+|Ahmet Necip Görgülü|Scenario 2|19.04.2021 23:59|
+|Berkay Döner|Scenario 3|19.04.2021 23:59|
+|Ege Can Kaya|Scenario 4|19.04.2021 23:59|
+|Doğukan Akar, Şefika Akman|Scenario 5|19.04.2021 23:59|
