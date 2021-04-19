@@ -8,7 +8,7 @@
 Melike is an assistant brand manager at a leading company. Working remotely for more than one year, she feels unmotivated and bored. She wants to make some changes in her life by playing sports. Since her job allows her to work with a flexible schedule, Melike wants to play sports during the daytime. However she can't play with any of her friends as they are working at that time. She searches for a website that allows matchmaking with other interested people and encounters our platform. She decides to try our platform to make some new friends to play sports with. She wants to minimize the risk of being infected by avoiding team sports. So, she searches for tennis events nearby. Since she is a tennis newbie, she also wants to watch some tennis matches played by advanced players.
 # Pre-conditions
 * Melike is already registered as a user.
-* Melike has already stated his skills and interests in his profile.
+* Melike has already stated her skills and interests in her profile.
 * Melike has already logged in to the system and searched for tennis events.
 # Goals
 * Melike wants to apply to an event to be a player.
@@ -27,7 +27,7 @@ Melike is an assistant brand manager at a leading company. Working remotely for 
 <img src="https://user-images.githubusercontent.com/52797716/115284882-e3bc6980-a155-11eb-9b32-bc674b274781.png" data-canonical-src="https://user-images.githubusercontent.com/52797716/115284882-e3bc6980-a155-11eb-9b32-bc674b274781.png" width="600" height="auto" /> <br>
 ### She is happy that the event creator is looking for a beginner player like her. But, she wants to learn more about the event creator before she applies, so she clicks on the icon of the event creator to get to her profile page.
 <img src="https://user-images.githubusercontent.com/52797716/115284889-e61ec380-a155-11eb-9ddc-602dbbff1dfd.png" data-canonical-src="https://user-images.githubusercontent.com/52797716/115284889-e61ec380-a155-11eb-9ddc-602dbbff1dfd.png" width="600" height="auto" /> <br>
-### She notices that the event creator has some good badges, therefore she thinks that it would be good idea to apply to her event. She gets back to the event page.
+### She notices that the event creator decided to hide their age so she can't get an idea from there. However, she also notices that the event creator has some good badges, therefore she thinks that it would be good idea to apply to her event. She gets back to the event page. 
 <img src="https://user-images.githubusercontent.com/52797716/115284896-e9b24a80-a155-11eb-93e4-a3e147fa08be.png" data-canonical-src="https://user-images.githubusercontent.com/52797716/115284896-e9b24a80-a155-11eb-93e4-a3e147fa08be.png" width="600" height="auto" /> <br>
 ### Now that she is in the event page and she is interested, she clicks on the player application button to apply. 
 <img src="https://user-images.githubusercontent.com/52797716/115284903-ec14a480-a155-11eb-98c2-4916901d293a.png" data-canonical-src="https://user-images.githubusercontent.com/52797716/115284903-ec14a480-a155-11eb-98c2-4916901d293a.png" width="600" height="auto" /> <br>
