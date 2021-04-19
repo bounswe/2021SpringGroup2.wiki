@@ -18,7 +18,9 @@ Currently unemployed and bored out of his mind, Ali wants to play football while
 * (**1.1.5.1.**) All users shall be able to list all events on the events page.
 * (**1.1.5.2.**) All users shall be able to filter events according to type of sport, location, badges.
 * (**1.2.6.1.1.**) Events shall be filtered by user according to event type.
+* (**1.2.6.1.2.**) Events shall be filtered by user according to appropriate age range.
 * (**1.2.6.1.3.**) Events shall be filtered by user according to location.
+* (**1.2.6.1.4.**) Events shall be filtered by user according to skill levels of attendees.
 * (**1.2.6.1.8.**) Events shall be sorted with respect to time.
 * (**1.2.6.1.9.**) Events shall be sorted with respect to location (e.g. from closer events to far away ones)
 * (**1.2.9**) GUI Requirements
