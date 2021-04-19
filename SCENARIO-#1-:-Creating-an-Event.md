@@ -61,7 +61,9 @@ After spending a couple of weeks with online games, Eren realized that his lifes
 
 ### Android App
 
-1) Eren clicked on create event button.  
+1) Eren clicked on create event button. 
+
+<img src="https://user-images.githubusercontent.com/56487501/115296973-52a0bf00-a164-11eb-8ae8-b87a67975be5.PNG" height="400" width="auto" /> <br>  
 
 2) Eren specified sport type, date, hours and location.
 
