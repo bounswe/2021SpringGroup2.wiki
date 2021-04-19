@@ -54,3 +54,22 @@ Currently unemployed and bored out of his mind, Ali wants to play football while
 
 
 ### Android Mockup
+1. HOMEPAGE
+
+![android1](https://user-images.githubusercontent.com/56501804/115226967-85bd6100-a118-11eb-9a69-7a0779b0c6be.png)
+
+2.Filtering
+
+![android2](https://user-images.githubusercontent.com/56501804/115226989-8d7d0580-a118-11eb-9bd6-90b9ee376379.png)
+
+
+3. Selecting the area
+
+
+![android3](https://user-images.githubusercontent.com/56501804/115227001-9241b980-a118-11eb-9258-5cf2ba0b66ca.png)
+
+
+4. Search Results
+
+
+![android4](https://user-images.githubusercontent.com/56501804/115227022-98d03100-a118-11eb-83e8-27a81f67c2d8.png)
