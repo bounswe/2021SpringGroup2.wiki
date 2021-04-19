@@ -7,4 +7,13 @@
     * Created time tracking wiki page.
     * Created repository research wiki page.
 
+## **Week 2**
+### Task: Meeting with our team (2 hours)
+## **Week 3**
 
+## **Week 4**
+### Task : Meeting with our team (1 hour)
+* Discussed about the scenarios we will set up.
+### Task : Meeting with our customer (1.5 hours)
+* Q&A and reviewed our scenarios.
+### Task : Creating scenarios (1 hour)
