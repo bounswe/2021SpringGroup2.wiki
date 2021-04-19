@@ -35,16 +35,16 @@ First part of the meeting was carried out during the PS hours where we couldn't 
 * **Q:** What personal information will be shared with the event creators?  
 **A:** Event creators might check the profiles of the users. Users may write some comments about their level and interest instead of just selecting from some categories. Personal data will not be visible to other users unless the user makes their info public. Therefore, event creator will only see the information the user decided to make visible.  
 * **Q:** Will the event creators be able to notify the users they have been recommended?   
-**A:** This will not be implemented like a recommender system. Event creators will be visit the profile pages of the applicants to decide who to choose.  
+**A:** This will not be implemented like a recommender system. Event creators will visit the profile pages of the applicants to decide who to choose.  
 * **Q:** Must users share their location? Or is it optional?  
 **A:** It is optional. If the user decides to share it, they will be notified about the events near them.  
 * **Q:** How are the equipment shared?  
-**A:** They are shared through posts. Sellers can link their websites or share the address of their stores. People who post equipment don't even need to be sellers, they might just share some equipment they like.   
+**A:** They are shared through posts. Sellers can link their websites or share the address of their stores. People who post equipment don't even need to be sellers, they might just share some equipment they like.     
 
 ## Conclusions
 * Functionality of the application will be provided by posts only.
 * We should not shape our requirements around the implementation too much.
 ## Actions to be Taken
 * We have to update our requirements according to the feedback we got. Especially, the requirements about equipment and sports fields should be reviewed.
-* It is also a good idea to gather multiple requirements with the same job to a single requirement. For example, requirements "Events shall be sorted according to.." should be merged into a single requirement. 
+* It is also a good idea to gather multiple requirements with similar functionalities to a single requirement. For example, requirements "Events shall be sorted according to.." should be merged into a single requirement. 
 
