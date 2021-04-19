@@ -18,13 +18,13 @@
 
 ## WEEK 2
 
-### Task: Team Meeting (2.5 Hours)
-* We did 2 meeting this week.
-
-### Task: Group Meeting (Total About 4 Hours)
-* We write user requirements.
+### Task: Team Meeting (1 Hour)
+* We discussed about the future assignments.
 
 ## WEEK 3
+
+### Task: Subgroup Meeting (Total About 4 Hours)
+* We determined and wrote user requirements.
 
 ### Task: Team Meeting (1 hour)
 * We have decided scenarios.
