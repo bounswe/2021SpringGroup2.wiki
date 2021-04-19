@@ -14,3 +14,17 @@
 | ------ | ---- |----|
 | Attending group meeting  | Meeting  | 1 hour 30 mins  |
 | Documenting system requirements   | Documentation  | 1 hour 15 mins  |
+
+# Week 3 (7-14 April 2021)
+
+| Task  | Type | Duration
+| ------ | ---- |----|
+| Attending customer meeting | Meeting | 2 hours |
+| Attending group meeting  | Meeting  | 1 hour 30 mins  |
+
+# Week 4 (14-21 April 2021)
+
+| Task  | Type | Duration
+| ------ | ---- |----|
+| Attending group meeting  | Meeting  | 1 hour 30 mins  |
+| Documenting scenario #1 | Documentation | 30 mins |
