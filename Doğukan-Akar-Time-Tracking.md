@@ -23,7 +23,7 @@
 # Week 4 (12.4.2021 - 18.4.2021)
 | Task  | Duration | Type of Work | Summary |
 | ------------- | ------------- | ------------- | ---- |
-| Meeting with the team  | 1 Hours | Organization | Distributed the tasks |
+| Meeting with the team  | 1 Hours | Organization | Reviewed assignment and distributed the tasks |
 | Meeting with the customer  | 80 Minutes | Organization | Reviewed our tasks and asked our questions |
 | Meeting with the team  | 40 Minutes | Organization | Reviewed the feedbacks of customer and reorganized |
 | Creating new issues | 15 Minutes | Organization | Found new scenarios and updated the issues |
