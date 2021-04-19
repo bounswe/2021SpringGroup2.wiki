@@ -69,26 +69,26 @@ After spending a couple of weeks with online games, Eren realized that his lifes
 
 <img src="https://user-images.githubusercontent.com/56487501/115296978-546a8280-a164-11eb-8971-6cfcf0d58d28.PNG" height="400" width="auto" /> <br>  
 
-<img src="https://user-images.githubusercontent.com/56487501/115296973-52a0bf00-a164-11eb-8ae8-b87a67975be5.PNG" height="400" width="auto" /> <br>  
+<img src="https://user-images.githubusercontent.com/56487501/115296982-559baf80-a164-11eb-97e9-31f7840a8818.PNG" height="400" width="auto" /> <br>  
 
 3) Eren specified skills, count, age, gender and role of the players.
 
-<img src="https://user-images.githubusercontent.com/56487501/115296982-559baf80-a164-11eb-97e9-31f7840a8818.PNG" height="400" width="auto" /> <br>  
+<img src="https://user-images.githubusercontent.com/56487501/115296990-56344600-a164-11eb-8dcc-c5dbf7f8c5a7.PNG" height="400" width="auto" /> <br>  
 
-<img src="https://user-images.githubusercontent.com/56487501/115296973-52a0bf00-a164-11eb-8ae8-b87a67975be5.PNG" height="400" width="auto" /> <br>  
+<img src="https://user-images.githubusercontent.com/56487501/115297000-592f3680-a164-11eb-806a-40a973e5b6d8.PNG" height="400" width="auto" /> <br>  
 
 4) Eren described the event and made some comment about it. 
 
-<img src="https://user-images.githubusercontent.com/56487501/115296990-56344600-a164-11eb-8dcc-c5dbf7f8c5a7.PNG" height="400" width="auto" /> <br> 
+<img src="https://user-images.githubusercontent.com/56487501/115297003-5a606380-a164-11eb-9bb7-2f8589aa9053.PNG" height="400" width="auto" /> <br> 
 
-<img src="https://user-images.githubusercontent.com/56487501/115296973-52a0bf00-a164-11eb-8ae8-b87a67975be5.PNG" height="400" width="auto" /> <br>  
+<img src="https://user-images.githubusercontent.com/56487501/115297006-5c2a2700-a164-11eb-9d4e-bc33fa52aed8.PNG" height="400" width="auto" /> <br>  
 
 5) After some time, Eren received some notifications and checked them.
 
-<img src="https://user-images.githubusercontent.com/56487501/115296973-52a0bf00-a164-11eb-8ae8-b87a67975be5.PNG" height="400" width="auto" /> <br>  
+<img src="https://user-images.githubusercontent.com/56487501/115297010-5d5b5400-a164-11eb-88d4-a94c526df8d1.PNG" height="400" width="auto" /> <br>  
 
 6) Eren analysed applicants and approved them if he wants.
 
-<img src="https://user-images.githubusercontent.com/56487501/115296973-52a0bf00-a164-11eb-8ae8-b87a67975be5.PNG" height="400" width="auto" /> <br>  
+<img src="https://user-images.githubusercontent.com/56487501/115297017-5e8c8100-a164-11eb-8e62-5a2d7845c6f9.PNG" height="400" width="auto" /> <br>  
 
 
