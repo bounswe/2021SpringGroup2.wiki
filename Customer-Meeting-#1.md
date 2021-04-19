@@ -6,7 +6,7 @@
 ### Part 2:
 * **Platform:** Zoom
 * **Date:** 07.04.2021
-* **Time:** 16.00-17.30
+* **Time:** 16.00-17.30  
 First part of the meeting was carried out during the PS hours where we couldn't ask all of our questions. Therefore, we also arranged a meeting during the weekend to ask our remaining questions. We decided to combine the notes of these events in the same page because in the second meeting we only asked few questions, we talked about our work, requirements and got some feedback during the rest of the meeting. 
 ## Q&A
 * **Q:** What are the types of users? Are spectators, event creators and sport field owners separate types of users with different rights?  
