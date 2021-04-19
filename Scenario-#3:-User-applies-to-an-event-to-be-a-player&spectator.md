@@ -1,19 +1,19 @@
-## Persona
+# Persona
 * Melike Taşkıran
 * 26 years old
 * Music lover
 * Has one cat and one dog
 * Extrovert
-## Story
+# Story
 Melike is an assistant brand manager at a leading company. Working remotely for more than one year, she feels unmotivated and bored. She wants to make some changes in her life by playing sports. Since her job allows her to work with a flexible schedule, Melike wants to play sports during the daytime. However she can't play with any of her friends as they are working at that time. She searches for a website that allows matchmaking with other interested people and encounters our platform. She decides to try our platform to make some new friends to play sports with. She wants to minimize the risk of being infected by avoiding team sports. So, she searches for tennis events nearby. Since she is a tennis newbie, she also wants to watch some tennis matches played by advanced players.
-## Pre-conditions
+# Pre-conditions
 * Melike is already registered as a user.
 * Melike has already stated his skills and interests in his profile.
 * Melike has already logged in to the system and searched for tennis events.
-## Goals
+# Goals
 * Melike wants to apply to an event to be a player.
 * Melike wants to apply to an event to be a spectator.
-## Acceptance Criteria
+# Acceptance Criteria
 * (**1.1.5.4.**) All users shall be able to see the event pages that includes event creator, location, participants and badges.  
 * (**1.1.5.5.**) All users shall be able to see the profile pages of the event participants.
 * (**1.1.5.7.**) Registered users shall be able to apply to join an event.
@@ -21,32 +21,57 @@ Melike is an assistant brand manager at a leading company. Working remotely for 
 * (**2.4.3.**) Users shall be able to choose which of their personal data to be seen publicly.
 * (**1.2.9**) GUI Requirements
 
+# Scenario with Mockups
+## Web Application
+### She has already searched for the events she is interested in and she is in the search results page. She likes the date and the location of the second event, so she clicks on the event to get to the event page. 
+<img src="https://user-images.githubusercontent.com/52797716/115284882-e3bc6980-a155-11eb-9b32-bc674b274781.png" data-canonical-src="https://user-images.githubusercontent.com/52797716/115284882-e3bc6980-a155-11eb-9b32-bc674b274781.png" width="600" height="auto" /> <br>
+### She is happy that the event creator is looking for a beginner player like her. But, she wants to learn more about the event creator before she applies, so she clicks on the icon of the event creator to get to her profile page.
+<img src="https://user-images.githubusercontent.com/52797716/115284889-e61ec380-a155-11eb-9ddc-602dbbff1dfd.png" data-canonical-src="https://user-images.githubusercontent.com/52797716/115284889-e61ec380-a155-11eb-9ddc-602dbbff1dfd.png" width="600" height="auto" /> <br>
+### She notices that the event creator has some good badges, therefore she thinks that it would be good idea to apply to her event. She gets back to the event page.
+<img src="https://user-images.githubusercontent.com/52797716/115284896-e9b24a80-a155-11eb-93e4-a3e147fa08be.png" data-canonical-src="https://user-images.githubusercontent.com/52797716/115284896-e9b24a80-a155-11eb-93e4-a3e147fa08be.png" width="600" height="auto" /> <br>
+### Now that she is in the event page and she is interested, she clicks on the player application button to apply. 
+<img src="https://user-images.githubusercontent.com/52797716/115284903-ec14a480-a155-11eb-98c2-4916901d293a.png" data-canonical-src="https://user-images.githubusercontent.com/52797716/115284903-ec14a480-a155-11eb-98c2-4916901d293a.png" width="600" height="auto" /> <br>
+### A popup page shows up to inform that she successfully applied to be a player. Also, she is added to the applicants list.
+<img src="https://user-images.githubusercontent.com/52797716/115284916-f171ef00-a155-11eb-9860-54e405384be1.png" data-canonical-src="https://user-images.githubusercontent.com/52797716/115284916-f171ef00-a155-11eb-9860-54e405384be1.png" width="600" height="auto" /> <br>
+### Now, Melike wants to apply to an event to be a spectator and she gets back to the search results. The last event seems reasonable to spectate as it is full. Melike clicks on the event. 
+<img src="https://user-images.githubusercontent.com/52797716/115284934-f636a300-a155-11eb-98be-3ccd487f41db.png" data-canonical-src="https://user-images.githubusercontent.com/52797716/115284934-f636a300-a155-11eb-98be-3ccd487f41db.png" width="600" height="auto" /> <br>
+### Melike reads the description and sees that the event creator is looking for advanced players. So, she thinks this match could be very useful to observe and clicks the spectator application.
+<img src="https://user-images.githubusercontent.com/52797716/115284950-f9319380-a155-11eb-8b8f-c408fa32f72b.png" data-canonical-src="https://user-images.githubusercontent.com/52797716/115284950-f9319380-a155-11eb-8b8f-c408fa32f72b.png" width="600" height="auto" /> <br>
+###  A popup page shows up to inform that she successfully applied to be a spectator.
+<img src="https://user-images.githubusercontent.com/52797716/115284956-fd5db100-a155-11eb-918f-7a31b587a9d1.png" data-canonical-src="https://user-images.githubusercontent.com/52797716/115284956-fd5db100-a155-11eb-918f-7a31b587a9d1.png" width="600" height="auto" /> <br>
+### Some time later, she enters the app again and notices that she received a notification. So, she clicks the notification button.
+<img src="https://user-images.githubusercontent.com/52797716/115284963-ffc00b00-a155-11eb-8640-23725911f48e.png" data-canonical-src="https://user-images.githubusercontent.com/52797716/115284963-ffc00b00-a155-11eb-8640-23725911f48e.png" width="600" height="auto" /> <br>
+### Seeing her player application approved, Melike is now waiting for her tennis match!
+<img src="https://user-images.githubusercontent.com/52797716/115284978-03ec2880-a156-11eb-9c25-55fcf9be1907.png" data-canonical-src="https://user-images.githubusercontent.com/52797716/115284978-03ec2880-a156-11eb-9c25-55fcf9be1907.png" width="600" height="auto" /> <br>
  
+## Android Application
+### She has already searched for the events she is interested in and she is in the search results page. She likes the date and the location of the second event, so she clicks on the event to get to the event page.
+<img src="https://user-images.githubusercontent.com/52797716/115284986-06e71900-a156-11eb-9937-9fa6359543c0.png" data-canonical-src="https://user-images.githubusercontent.com/52797716/115284986-06e71900-a156-11eb-9937-9fa6359543c0.png" width="300" height="auto" /> <br>
+### She is happy that the event creator is looking for a beginner player like her. But, she wants to learn more about the event creator before she applies, so she clicks on the icon of the event creator to get to her profile page.
+<img src="https://user-images.githubusercontent.com/52797716/115285004-0f3f5400-a156-11eb-88ee-33a9aeca7c17.png" data-canonical-src="https://user-images.githubusercontent.com/52797716/115285004-0f3f5400-a156-11eb-88ee-33a9aeca7c17.png" width="300" height="auto" /> <br>
+### She notices that the event creator has some good badges, therefore she thinks that it would be good idea to apply to her event. She gets back to the event page.
+<img src="https://user-images.githubusercontent.com/52797716/115285021-11a1ae00-a156-11eb-8cf3-f1cfb1c1d575.png" data-canonical-src="https://user-images.githubusercontent.com/52797716/115285021-11a1ae00-a156-11eb-8cf3-f1cfb1c1d575.png" width="300" height="auto" /> <br>
+### Now that she is in the event page and she is interested, she clicks on the player application button to apply. 
+<img src="https://user-images.githubusercontent.com/52797716/115285037-149c9e80-a156-11eb-8540-ec2634365c34.png" data-canonical-src="https://user-images.githubusercontent.com/52797716/115285037-149c9e80-a156-11eb-8540-ec2634365c34.png" width="300" height="auto" /> <br>
+### A popup page shows up to inform that she successfully applied to be a player. Also, she is added to the applicants list.
+<img src="https://user-images.githubusercontent.com/52797716/115285049-17978f00-a156-11eb-9b06-44ae1dbf60c1.png" data-canonical-src="https://user-images.githubusercontent.com/52797716/115285049-17978f00-a156-11eb-9b06-44ae1dbf60c1.png" width="300" height="auto" /> <br>
+### Now, Melike wants to apply to an event to be a spectator and she gets back to the search results. The last event seems reasonable to spectate as it is full. Melike clicks on the event. 
+<img src="https://user-images.githubusercontent.com/52797716/115285058-1b2b1600-a156-11eb-92d4-e5437aeb62e5.png" data-canonical-src="https://user-images.githubusercontent.com/52797716/115285058-1b2b1600-a156-11eb-92d4-e5437aeb62e5.png" width="300" height="auto" /> <br>
+### Melike reads the description and sees that the event creator is looking for advanced players. So, she thinks this match could be very useful to observe and clicks the spectator application.
+<img src="https://user-images.githubusercontent.com/52797716/115285072-1f573380-a156-11eb-8aa6-9b530dd6b058.png" data-canonical-src="https://user-images.githubusercontent.com/52797716/115285072-1f573380-a156-11eb-8aa6-9b530dd6b058.png" width="300" height="auto" /> <br>
+###  A popup page shows up to inform that she successfully applied to be a spectator.
+<img src="https://user-images.githubusercontent.com/52797716/115285082-21b98d80-a156-11eb-9091-680223c32cc2.png" data-canonical-src="https://user-images.githubusercontent.com/52797716/115285082-21b98d80-a156-11eb-9091-680223c32cc2.png" width="300" height="auto" /> <br>
+### Some time later, she enters the app again and notices that she received a notification. So, she clicks the notification button.
+<img src="https://user-images.githubusercontent.com/52797716/115285102-25e5ab00-a156-11eb-83c2-51fd0db62b46.png" data-canonical-src="https://user-images.githubusercontent.com/52797716/115285102-25e5ab00-a156-11eb-83c2-51fd0db62b46.png" width="300" height="auto" /> <br>
+### Seeing her player application approved, Melike is now waiting for her tennis match!
+<img src="https://user-images.githubusercontent.com/52797716/115285113-28480500-a156-11eb-89d5-adcd8b18510f.png" data-canonical-src="https://user-images.githubusercontent.com/52797716/115285113-28480500-a156-11eb-89d5-adcd8b18510f.png" width="300" height="auto" /> <br>
 
 
-## Scenario with Mockups
-### Web 
-<img src="https://user-images.githubusercontent.com/52797716/115156964-9d9cd280-a08f-11eb-9a31-47864cddc61d.jpg" data-canonical-src="https://user-images.githubusercontent.com/52797716/115156964-9d9cd280-a08f-11eb-9a31-47864cddc61d.jpg" height="400" width="auto" /> <br> 
-<img src="https://user-images.githubusercontent.com/52797716/115157003-b73e1a00-a08f-11eb-8585-109c0a1484b1.jpg" data-canonical-src="https://user-images.githubusercontent.com/52797716/115157003-b73e1a00-a08f-11eb-8585-109c0a1484b1.jpg" height="400" width="auto" /> <br> 
-<img src="https://user-images.githubusercontent.com/52797716/115157000-b60ced00-a08f-11eb-8fcb-93029558a824.jpg" data-canonical-src="https://user-images.githubusercontent.com/52797716/115157000-b60ced00-a08f-11eb-8fcb-93029558a824.jpg" height="400" width="auto" /> <br> 
-<img src="https://user-images.githubusercontent.com/52797716/115156997-b4432980-a08f-11eb-8845-98eb27fe4d5f.jpg" data-canonical-src="https://user-images.githubusercontent.com/52797716/115156997-b4432980-a08f-11eb-8845-98eb27fe4d5f.jpg" height="400" width="auto" /> <br>
-<img src="https://user-images.githubusercontent.com/52797716/115156995-b2796600-a08f-11eb-9544-18ab78702512.jpg" data-canonical-src="https://user-images.githubusercontent.com/52797716/115156995-b2796600-a08f-11eb-9544-18ab78702512.jpg" height="400" width="auto" /> <br>
-<img src="https://user-images.githubusercontent.com/52797716/115156989-b1483900-a08f-11eb-9468-11b181b2b9a1.jpg" data-canonical-src="https://user-images.githubusercontent.com/52797716/115156989-b1483900-a08f-11eb-9468-11b181b2b9a1.jpg" height="400" width="auto" /> <br> 
-<img src="https://user-images.githubusercontent.com/52797716/115156983-af7e7580-a08f-11eb-92de-0e843405447a.jpg" data-canonical-src="https://user-images.githubusercontent.com/52797716/115156983-af7e7580-a08f-11eb-92de-0e843405447a.jpg" height="400" width="auto" /> <br> 
-<img src="https://user-images.githubusercontent.com/52797716/115156981-adb4b200-a08f-11eb-99bc-c5f50c460d6a.jpg" data-canonical-src="https://user-images.githubusercontent.com/52797716/115156981-adb4b200-a08f-11eb-99bc-c5f50c460d6a.jpg" height="400" width="auto" /> <br> 
-<img src="https://user-images.githubusercontent.com/52797716/115156980-ad1c1b80-a08f-11eb-9e71-5ed798b0cf55.jpg" data-canonical-src="https://user-images.githubusercontent.com/52797716/115156980-ad1c1b80-a08f-11eb-9e71-5ed798b0cf55.jpg" height="400" width="auto" /> <br> 
-<img src="https://user-images.githubusercontent.com/52797716/115156979-abeaee80-a08f-11eb-93c5-9e4217bf069c.jpg" data-canonical-src="https://user-images.githubusercontent.com/52797716/115156979-abeaee80-a08f-11eb-93c5-9e4217bf069c.jpg" height="400" width="auto" /> <br> 
 
-### Android
-<img src="https://user-images.githubusercontent.com/52797716/115156977-aab9c180-a08f-11eb-8575-d4cbdf52e815.jpg" data-canonical-src="https://user-images.githubusercontent.com/52797716/115156977-aab9c180-a08f-11eb-8575-d4cbdf52e815.jpg" height="600" width="auto" /> <br> 
-<img src="https://user-images.githubusercontent.com/52797716/115156976-a8effe00-a08f-11eb-9b17-e3781885feb5.jpg" data-canonical-src="https://user-images.githubusercontent.com/52797716/115156976-a8effe00-a08f-11eb-9b17-e3781885feb5.jpg" height="600" width="auto" /> <br> 
-<img src="https://user-images.githubusercontent.com/52797716/115156974-a68da400-a08f-11eb-95a3-15d7614a5759.jpg" data-canonical-src="https://user-images.githubusercontent.com/52797716/115156974-a68da400-a08f-11eb-95a3-15d7614a5759.jpg" height="600" width="auto" /> <br> 
-<img src="https://user-images.githubusercontent.com/52797716/115156971-a42b4a00-a08f-11eb-822e-216995119cba.jpg" data-canonical-src="https://user-images.githubusercontent.com/52797716/115156971-a42b4a00-a08f-11eb-822e-216995119cba.jpg" height="600" width="auto" /> <br>
-<img src="https://user-images.githubusercontent.com/52797716/115157018-c0c78200-a08f-11eb-8209-8cc608d6f3ec.jpg" data-canonical-src="https://user-images.githubusercontent.com/52797716/115157018-c0c78200-a08f-11eb-8209-8cc608d6f3ec.jpg" height="600" width="auto" /> <br>
-<img src="https://user-images.githubusercontent.com/52797716/115157014-befdbe80-a08f-11eb-94aa-966639ab294f.jpg" data-canonical-src="https://user-images.githubusercontent.com/52797716/115157014-befdbe80-a08f-11eb-94aa-966639ab294f.jpg" height="600" width="auto" /> <br> 
-<img src="https://user-images.githubusercontent.com/52797716/115157012-bd33fb00-a08f-11eb-9273-1195d78dc542.jpg" data-canonical-src="https://user-images.githubusercontent.com/52797716/115157012-bd33fb00-a08f-11eb-9273-1195d78dc542.jpg" height="600" width="auto" /> <br> 
-<img src="https://user-images.githubusercontent.com/52797716/115157010-bb6a3780-a08f-11eb-9717-531fa4d549e2.jpg" data-canonical-src="https://user-images.githubusercontent.com/52797716/115157010-bb6a3780-a08f-11eb-9717-531fa4d549e2.jpg" height="600" width="auto" /> <br> 
-<img src="https://user-images.githubusercontent.com/52797716/115157007-ba390a80-a08f-11eb-8c4f-ab29c072ce82.jpg" data-canonical-src="https://user-images.githubusercontent.com/52797716/115157007-ba390a80-a08f-11eb-8c4f-ab29c072ce82.jpg" height="600" width="auto" /> <br> 
-<img src="https://user-images.githubusercontent.com/52797716/115157005-b907dd80-a08f-11eb-8162-b3882f8e364c.jpg" data-canonical-src="https://user-images.githubusercontent.com/52797716/115157005-b907dd80-a08f-11eb-8162-b3882f8e364c.jpg" height="600" width="auto" /> <br> 
+
+
+
+
+
 
 
