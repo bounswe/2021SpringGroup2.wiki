@@ -1,7 +1,13 @@
 ## Meeting Details
+### Part 1:
 * **Platform:** Zoom
 * **Date:** 06.04.2021
 * **Time:** 16.00-17.00
+### Part 2:
+* **Platform:** Zoom
+* **Date:** 07.04.2021
+* **Time:** 16.00-17.30
+First part of the meeting was carried out during the PS hours where we couldn't ask all of our questions. Therefore, we also arranged a meeting during the weekend to ask our remaining questions. We decided to combine the notes of these events in the same page because in the second meeting we only asked few questions, we talked about our work, requirements and got some feedback during the rest of the meeting. 
 ## Q&A
 * **Q:** What are the types of users? Are spectators, event creators and sport field owners separate types of users with different rights?  
 **A:** There will be only one type of users. Therefore, they will have the same permissions. All the events will be created and maintained through posts. Also, sport field owners will be able to post about their sport fields.   
@@ -27,3 +33,17 @@
 **A:** For now, only one or two browsers will be enough. Chrome might be a good choice.  
 * **Q:** What personal information will be shared with the event creators?  
 **A:** Event creators might check the profiles of the users. Users may write some comments about their level and interest instead of just selecting from some categories. Personal data will not be visible to other users unless the user makes their info public. Therefore, event creator will only see the information the user decided to make visible.  
+* **Q:** Will the event creators be able to notify the users they have been recommended?   
+**A:** This will not be implemented like a recommender system. Event creators will be visit the profile pages of the applicants to decide who to choose.  
+* **Q:** Must users share their location? Or is it optional?  
+**A:** It is optional. If the user decides to share it, they will be notified about the events near them.  
+* **Q:** How are the equipment shared?  
+**A:** They are shared through posts. Sellers can link their websites or share the address of their stores. People who post equipment don't even need to be sellers, they might just share some equipment they like.   
+
+## Conclusions
+* Functionality of the application will be provided by posts only.
+* We should not shape our requirements around the implementation too much.
+## Actions to be Taken
+* We have to update our requirements according to the feedback we got. Especially, the requirements about equipment and sports fields should be reviewed.
+* It is also a good idea to gather multiple requirements with the same job to a single requirement. For example, requirements "Events shall be sorted according to.." should be merged into a single requirement. 
+
