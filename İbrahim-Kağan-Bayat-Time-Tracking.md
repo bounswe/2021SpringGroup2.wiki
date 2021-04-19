@@ -12,3 +12,14 @@
 * Meeting with all group members in Discord. Discussing the assignment and assigning tasks to group members. (2 hour ) (Meeting)
 * Searching, thinking about system requirements of project in detail. (I am assigned to work on system requirements with my two fiends.). We combined our work in a Google document. Also we decided about questions which will be asked to customers. (2 hour) (Research and documentation)
 * I opened my first issue for my assignment on system requirements research. [My first issue](https://github.com/bounswe/2021SpringGroup2/issues/16)
+
+## Week 3
+* Discord meeting with all team members. (Task: Deciding who will work on which scenario, generally distribution of roles and decision making about TA meeting)   (1hour) (Meeting)
+
+* I examined other mockups and scenarios, so I imagined my scenario and mockup before start to work on that. I examined some example scenarios and mockups. (Task: Making preparations on scenarios and mockups) (30 min) (Research)
+
+* I am assigned myself and one of my friend to scenario 1 (creating a sport event). I created persona, story, pre-conditions, goals, actions and acceptance criteria. In my scenario Eren is a young boy who wants to play football with his friends, but he doesn’t have enough friends, so he decides to create event. He create event because they have already ten players but they need four more players to play a football match. (Task: Creating scenario) (45 min) (Documentation)
+
+* Task: Creating Scenarios and mockups document (30 min) (Documentation)
+
+* Wikipage of our scenario (Scenario1): [Scenario1](https://github.com/bounswe/2021SpringGroup2/wiki/SCENARIO-%231-:-Creating-an-Event)
