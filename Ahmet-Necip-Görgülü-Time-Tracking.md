@@ -19,3 +19,4 @@
 * Writing the Persona, Story, Goals, Preconditions, Acceptance Criteria for [Scenario #2](https://github.com/bounswe/2021SpringGroup2/wiki/SCENARIO-%232-:-User-Searches-for-an-Event)(40 minutes)(Documentation)
 * Creating the web mockup template for my team(15 minutes)(Organization)
 * Creating the web mockup for [Scenario #2](https://github.com/bounswe/2021SpringGroup2/wiki/SCENARIO-%232-:-User-Searches-for-an-Event)(1 hour)(Documentation)
+* Creating the mobile mockup with the help of our group's mobile template(15 minutes)(Documentation) 
