@@ -14,12 +14,12 @@ After spending a couple of weeks with online games, Eren realized that his lifes
 ## Goals
 * Eren wants to create a football event at stadium in his city.
 ## Actions 
-* 1)Eren login to our website.
-* 2)He clicks on "Create event" because he and his friends wants only four football players.
-* 3)Eren specified sport type, date, hours and location of the football event. 
-* 4)Eren specified skills, count, age, gender and role of the players because they don't want many players or every type of players.
-* 5)After some time, Eren has seen some notifications about application to his events on the website.
-* 6)Eren analysed applicants and approved them if he wants until the quota is full and the team are ready.
+* 1) Eren login to our website.
+* 2) He clicks on "Create event" because he and his friends wants only four football players.
+* 3) Eren specified sport type, date, hours and location of the football event. 
+* 4) Eren specified skills, count, age, gender and role of the players because they don't want many players or every type of players.
+* 5) After some time, Eren has seen some notifications about application to his events on the website.
+* 6) Eren analysed applicants and approved them if he wants until the quota is full and the team are ready.
 
 ## Acceptance Criteria
 * (**1.1.6.1.**) Registered users shall be able to create events
