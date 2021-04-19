@@ -24,3 +24,11 @@
 ### Task: Group Meeting (Total About 4 Hours)
 * We write user requirements.
 
+##WEEK 3
+
+### Task: Team Meeting (1 hour)
+* We have decided scenarios.
+
+### Task: Writing About Scenario Discussion and Creating Mockups
+* We wrote persona, story, pre-conditions, goals, acceptance criteria and scenario with mockups parts of scenario.
+* We created mockups both for web and android.
