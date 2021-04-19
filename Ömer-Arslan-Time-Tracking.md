@@ -17,3 +17,7 @@
 ### Task : Meeting with our customer (1.5 hours)
 * Q&A and reviewed our scenarios.
 ### Task : Creating scenarios (1 hour)
+### Task : Reviewing other scenarios (0.5 hours)
+### Task : Completing the assignment (0.5 hours)
+* Summarized the work by describing it.
+* Summarized the effort I made.
