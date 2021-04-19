@@ -22,3 +22,15 @@ Fatih loves watching football and basketball games, both professional and amateu
 * (**1.1.5.10.**) All users shall be able to see the analytics of any player, event creator or sports field.
 * (**1.1.6.5.**) Event creators shall be able to select participants.
 * (**1.2.9**) GUI Requirements
+## Scenario with Mockups
+### Web 
+<img src="https://user-images.githubusercontent.com/43046947/115281402-9fc76580-a151-11eb-8664-c246eb315ccf.jpg" data-canonical-src="https://user-images.githubusercontent.com/43046947/115281402-9fc76580-a151-11eb-8664-c246eb315ccf.jpg" height="400" width="auto" /> <br> 
+<img src="https://user-images.githubusercontent.com/43046947/115281403-a05ffc00-a151-11eb-91cd-8e7fc12ea4df.jpg" data-canonical-src="https://user-images.githubusercontent.com/43046947/115281403-a05ffc00-a151-11eb-91cd-8e7fc12ea4df.jpg" height="400" width="auto" /> <br> 
+<img src="https://user-images.githubusercontent.com/43046947/115281406-a0f89280-a151-11eb-80e3-d49dfe0dcd2f.jpg" data-canonical-src="https://user-images.githubusercontent.com/43046947/115281406-a0f89280-a151-11eb-80e3-d49dfe0dcd2f.jpg" height="400" width="auto" /> <br> 
+<img src="https://user-images.githubusercontent.com/43046947/115281407-a0f89280-a151-11eb-9740-5579606fadbf.jpg" data-canonical-src="https://user-images.githubusercontent.com/43046947/115281407-a0f89280-a151-11eb-9740-5579606fadbf.jpg" height="400" width="auto" /> <br>
+
+### Android
+<img src="https://user-images.githubusercontent.com/43046947/115281390-9dfda200-a151-11eb-921e-4da2247dca77.jpg" data-canonical-src="https://user-images.githubusercontent.com/43046947/115281390-9dfda200-a151-11eb-921e-4da2247dca77.jpg" height="600" width="auto" /> <br> 
+<img src="https://user-images.githubusercontent.com/43046947/115281393-9e963880-a151-11eb-8f38-a481a006caa2.jpg" data-canonical-src="https://user-images.githubusercontent.com/43046947/115281393-9e963880-a151-11eb-8f38-a481a006caa2.jpg" height="600" width="auto" /> <br> 
+<img src="https://user-images.githubusercontent.com/43046947/115281397-9f2ecf00-a151-11eb-96b9-70495d0138e9.jpg" data-canonical-src="https://user-images.githubusercontent.com/43046947/115281397-9f2ecf00-a151-11eb-96b9-70495d0138e9.jpg" height="600" width="auto" /> <br> 
+<img src="https://user-images.githubusercontent.com/43046947/115281400-9fc76580-a151-11eb-920c-0cb2982b344a.jpg" data-canonical-src="https://user-images.githubusercontent.com/43046947/115281400-9fc76580-a151-11eb-920c-0cb2982b344a.jpg" height="600" width="auto" /> <br>
