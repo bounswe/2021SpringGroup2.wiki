@@ -30,15 +30,15 @@ After spending a couple of weeks with online games, Eren realized that his lifes
 
 ## Scenario with Mockups
 ### Web 
-1)Eren clicked on create event button.  
+1) Eren clicked on create event button.  
 
 <img src="https://user-images.githubusercontent.com/56365449/115162608-d6937200-a0a4-11eb-9595-f63882f0f3e0.PNG" data-canonical-src="https://user-images.githubusercontent.com/52797716/115156964-9d9cd280-a08f-11eb-9a31-47864cddc61d.jpg" height="400" width="auto" /> <br> 
 
-2)Eren specified sport type, date, hours and location.  
+2) Eren specified sport type, date, hours and location.  
 
 <img src="https://user-images.githubusercontent.com/56365449/115162613-de531680-a0a4-11eb-9f0b-bd2d65509ba1.PNG" data-canonical-src="https://user-images.githubusercontent.com/52797716/115156964-9d9cd280-a08f-11eb-9a31-47864cddc61d.jpg" height="400" width="auto" /> <br> 
 
-3)Eren specified skills, count, age, gender and role of the players.
+3) Eren specified skills, count, age, gender and role of the players.
 
 
 <img src="https://user-images.githubusercontent.com/56365449/115162616-e27f3400-a0a4-11eb-8b66-6ce79d4ab05e.PNG" data-canonical-src="https://user-images.githubusercontent.com/52797716/115156964-9d9cd280-a08f-11eb-9a31-47864cddc61d.jpg" height="400" width="auto" /> <br> 
@@ -59,11 +59,18 @@ After spending a couple of weeks with online games, Eren realized that his lifes
 
 <img src="https://user-images.githubusercontent.com/56365449/115162629-ead76f00-a0a4-11eb-95d1-96c9852be1f3.PNG" data-canonical-src="https://user-images.githubusercontent.com/52797716/115156964-9d9cd280-a08f-11eb-9a31-47864cddc61d.jpg" height="400" width="auto" /> <br> 
 
+### Android App
 
+1) Eren clicked on create event button.  
 
+2) Eren specified sport type, date, hours and location.
 
+3) Eren specified skills, count, age, gender and role of the players.
 
+4) Eren described the event and made some comment about it. 
 
+5) After some time, Eren received some notifications and checked them.
 
+6) Eren analysed applicants and approved them if he wants.
 
 
