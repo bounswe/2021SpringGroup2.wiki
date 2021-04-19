@@ -1,12 +1,11 @@
 ## Persona
 * Melike Taşkıran
-* 20 years old
-* Student
-* Anime lover
-* Has two cats
+* 26 years old
+* Music lover
+* Has one cat and one dog
 * Extrovert
 ## Story
-Melike is a senior philosophy student at Boğaziçi University. Studying online for more than one year, she feels unmotivated and bored. She wants to make some changes in her life by playing sports. Since all of her friends are at their home in other cities, Melike can't play sports with them. She searches for a website that allows matchmaking with other interested people and encounters our platform. She decides to try our platform to make some new friends to play sports with. She wants to minimize the risk of being infected by avoiding team sports. So, she searches for tennis events nearby. Since she is a tennis newbie, she also wants to watch some tennis matches played by advanced players.
+Melike is an assistant brand manager at a leading company. Working remotely for more than one year, she feels unmotivated and bored. She wants to make some changes in her life by playing sports. Since her job allows her to work with a flexible schedule, Melike wants to play sports during the daytime. However she can't play with any of her friends as they are working at that time. She searches for a website that allows matchmaking with other interested people and encounters our platform. She decides to try our platform to make some new friends to play sports with. She wants to minimize the risk of being infected by avoiding team sports. So, she searches for tennis events nearby. Since she is a tennis newbie, she also wants to watch some tennis matches played by advanced players.
 ## Pre-conditions
 * Melike is already registered as a user.
 * Melike has already stated his skills and interests in his profile.
