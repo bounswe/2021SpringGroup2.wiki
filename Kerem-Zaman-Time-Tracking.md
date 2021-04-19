@@ -28,3 +28,4 @@
 | ------ | ---- |----|
 | Attending group meeting  | Meeting  | 1 hour 30 mins  |
 | Documenting scenario #1 | Documentation | 30 mins |
+| Review of scenario #1 | Documentation | 1 hour |
