@@ -1,4 +1,4 @@
-## WEEK 1
+## WEEK 1 (22.03.2021 - 28.03.2021)
 
 ### Task: Team Meeting (2 Hours)
 * We started to organize our Wikipage and then we shared tasks.
@@ -16,19 +16,31 @@
 * We added personal photographs.
 * We fixed some labels according related groups, added and deleted some also.
 
-## WEEK 2
+## WEEK 2 (29.03.2021 - 04.04.2021)
 
 ### Task: Team Meeting (1 Hour)
 * We discussed about the future assignments.
 
-## WEEK 3
+### Task: Team Meeting (2 Hours)
+* We discussed about our project.
+
+## WEEK 3 (05.04.2021 - 11.04.2021)
 
 ### Task: Subgroup Meeting (Total About 4 Hours)
+* We took a look at other projects' user requirements.
 * We determined and wrote user requirements.
 
 ### Task: Team Meeting (1 hour)
-* We have decided scenarios.
+* We took a look what we have done.
 
-### Task: Writing About Scenario Discussion and Creating Mockups
+## WEEK 4 (12.04.2021 - 18.04.2021)
+
+### Task: Team Meeting (1 hour)
+* We have decided scenarios and issues.
+
+### Task: Rewiewing Other Scenarios (1 Hour)
+* We took a look scenarios of other projects to get an idea.
+
+### Task: Writing About Scenario Discussion and Creating Mockups (About 3-4 Hours)
 * We wrote persona, story, pre-conditions, goals, acceptance criteria and scenario with mockups parts of scenario.
 * We created mockups both for web and android.
