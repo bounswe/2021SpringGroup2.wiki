@@ -36,20 +36,21 @@ Currently unemployed and bored out of his mind, Ali wants to play football while
 ### Web Mockup
 1. HOMEPAGE
 
-![homepage](https://user-images.githubusercontent.com/56501804/115138889-892ceb80-a037-11eb-90ea-004b41a938b5.png)
+![homepage](https://user-images.githubusercontent.com/56501804/115226750-44c54c80-a118-11eb-91ac-b1b27c793f8b.png)
 
 2.Filtering
 
-![filter](https://user-images.githubusercontent.com/56501804/115138903-9ea21580-a037-11eb-85d7-57c2ca761cad.png)
+![filter](https://user-images.githubusercontent.com/56501804/115226806-50187800-a118-11eb-9478-53b566b4ca90.png)
 
 
 3. Selecting the area
 
-![map2](https://user-images.githubusercontent.com/56501804/115138921-c3968880-a037-11eb-8580-19fe25c5fe3e.png)
+![map](https://user-images.githubusercontent.com/56501804/115226825-573f8600-a118-11eb-9a46-d9473caa3093.png)
 
 4. Search Results
 
 
-![map](https://user-images.githubusercontent.com/56501804/115138932-d14c0e00-a037-11eb-8c4c-f343b72b140b.png)
+![searchresults](https://user-images.githubusercontent.com/56501804/115226870-645c7500-a118-11eb-987f-f2b13405c294.png)
+
 
 ### Android Mockup
