@@ -65,7 +65,7 @@ I also opened and closed some issues and modified the labels of the issues. Howe
 
 ### Task: Formulating a Scenario & Designing Mockups  
 **Duration:** 8 Hours  
-**Type of Work:** Documentation&Design
+**Type of Work:** Documentation&Design  
 **Details:** I was responsible for creating a scenario where the user applies to events both as a player and a spectator. I created the persona, story, pre-conditions, accepted criteria and two separate mockups for Web and Android applications. This task took a lot of time since I only used the search results page as a template, I designed the event page, profile page, notification page for both Web and Android by scratch. I also had to revise my mockups several times as due to some minor errors.
 
 ### Task: Writing Customer Notes
