@@ -1,3 +1,4 @@
+My weeks are separated according to the homework deadlines, not the actual dates.  
 ## Week 1
 During the first week, we mostly spent our time learning Git and setting up Wiki pages. 
 ### Task: Git Study&Research  
@@ -49,4 +50,29 @@ I also opened and closed some issues and modified the labels of the issues. Howe
 **Duration:** 1.5 Hours  
 **Type of Work:** Documentation  
 **Details:** I reviewed the requirements the other team members have written. I also made some modifications on the requirements I wrote earlier according to the feedback team members gave. I also changed the format of the requirements page, I added some nested collapsible headers to improve readability.
+
+## Week 3
+
+### Task: Attending the Team Meeting  
+**Duration:** 1 Hour  
+**Type of Work:** Meeting  
+**Details:** I have attended the team meeting we organized this week. It was relatively short as some team members had an exam next day.
+
+### Task: Attending the Customer Meeting  
+**Duration:** Around 1.5 Hours  
+**Type of Work:** Meeting  
+**Details:** I have attended the customer meeting we arranged during the weekend. I had also taken the notes of our previous meeting in the PS, I also took the notes of this meeting as well.
+
+### Task: Formulating a Scenario & Designing Mockups  
+**Duration:** 8 Hours  
+**Type of Work:** Documentation&Design
+**Details:** I was responsible for creating a scenario where the user applies to events both as a player and a spectator. I created the persona, story, pre-conditions, accepted criteria and two separate mockups for Web and Android applications. This task took a lot of time since I only used the search results page as a template, I designed the event page, profile page, notification page for both Web and Android by scratch. I also had to revise my mockups several times as due to some minor errors.
+
+### Task: Writing Customer Notes
+**Duration:** 40 Minutes  
+**Type of Work:** Documentation  
+**Details:** I wrote up the notes I had taken during customer meetings. I provided the answers in a Q&A format and also added some conclusions and actions.
+
+
+
 
