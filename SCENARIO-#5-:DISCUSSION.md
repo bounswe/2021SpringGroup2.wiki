@@ -30,7 +30,7 @@ Online education made him really bored and he wants to join activities which he 
 
 1. Event Page
 
-![1web](https://user-images.githubusercontent.com/56451575/115163142-1e6bc680-a0b0-11eb-9334-bc795e65c537.PNG)
+![Screenshot from 2021-04-19 23-18-33](https://user-images.githubusercontent.com/36790615/115298101-b1b30380-a165-11eb-9582-3140f37efbb8.png)
 
 2. Discussion Page
 
@@ -48,7 +48,7 @@ Online education made him really bored and he wants to join activities which he 
 
 1. Event Page
 
-![1mob](https://user-images.githubusercontent.com/56451575/115163151-20358a00-a0b0-11eb-96f6-e89a8029acb5.PNG)
+![Screenshot from 2021-04-19 23-18-16](https://user-images.githubusercontent.com/36790615/115298105-b24b9a00-a165-11eb-8aaf-93ac1f418f1a.png)
 
 2. Discussion Page
 
