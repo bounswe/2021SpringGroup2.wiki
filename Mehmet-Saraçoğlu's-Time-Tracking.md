@@ -92,4 +92,21 @@ Type of Work:
 
 Work: Discussed about the events, determined the questions to ask to our TA and organized by talking our other group members.
 
+## Week 4
+
+**Task: Discussion with my group members.**
+
+Duration: 2 Hours
+
+Type of Work: Organization
+
+Work: Discussed about the events, determined the questions to ask to our TA and organized by talking our other group members. Determined the scenarios and mockups.
+
+**Task: Creating scenarios, selecting one of them and filling the necessary info**
+
+Duration: 3 Hours
+
+Type of Work:
+
+Work: Creating and editing the wiki page, doing the my part of work which is designing android application interface of our scenario 1.
 
