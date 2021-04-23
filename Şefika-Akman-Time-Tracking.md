@@ -44,3 +44,9 @@
 ### Task: Writing About Scenario Discussion and Creating Mockups (About 3-4 Hours)
 * We wrote persona, story, pre-conditions, goals, acceptance criteria and scenario with mockups parts of scenario.
 * We created mockups both for web and android.
+
+## WEEK 5
+
+### Task: Team Meeting (2 Hours)
+* We reviewed what we should do.
+* To create class diagram, we decided 11 entities and assigned one of them each people, also assigned all people for one entity.
