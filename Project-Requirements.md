@@ -76,9 +76,9 @@
 </b></summary>
 <ul>
 
-  **1.1.4.1.** Guests shall be able to view events list.<br>
-  **1.1.4.2.** Guests shall be able to view event pages.<br>
-  **1.1.4.3.** Guests shall not be able to participate any event.
+  **1.1.4.1.** Guests shall be able to view events list and event pages.<br>
+  **1.1.4.2.** Guests shall not be able to participate in any event.
+  
 
 </ul>
 
@@ -97,7 +97,7 @@
   **1.1.5.4.** All users shall be able to see the event pages that includes event creator, location, participants and badges.<br>
   **1.1.5.5.** All users shall be able to see the profile pages of the event participants.<br>
   **1.1.5.6.** All users shall be able to see sports field pages of the event.<br>
-  **1.1.5.7.** Registered users shall be able to apply to join an event.<br>
+  **1.1.5.7.** Registered users shall be able to apply to join an event. <br>
   **1.1.5.8.** Registered users shall be able to give badges to players.<br>
   **1.1.5.9.** Registered users shall be able to tag customizable badges with semantic tags from Wikidata.<br>
   **1.1.5.10.** All users shall be able to see the analytics of any player, event creator or sports field.<br>
@@ -220,16 +220,9 @@ event time, skills of participants, age of participants.
 
 <ul>
 
-**1.2.6.1.1.** Events shall be filtered by user according to event type.  
-**1.2.6.1.2.** Events shall be filtered by user according to appropriate age range.  
-**1.2.6.1.3.** Events shall be filtered by user according to location.  
-**1.2.6.1.4.** Events shall be filtered by user according to skill levels of attendees.  
-**1.2.6.1.5.** Events shall be filtered by user according to current ratings of events.  
-**1.2.6.1.6.** Events shall be filtered by user according to full or searching for player.  
-**1.2.6.1.7.** Events shall be sorted with respect to name.  
-**1.2.6.1.8.** Events shall be sorted with respect to time.  
-**1.2.6.1.9.** Events shall be sorted with respect to location (e.g. from closer events to far away ones)  
-**1.2.6.1.10.** Events with needed users registered shall be signed as full, so other people can filter them.  
+**1.2.6.1.1.** Events shall be filtered by user according to event type, appropriate age range, location, skill levels of attendees, current ratings of events and full or searching for player.  
+**1.2.6.1.2.** Events shall be sorted with respect to name, time and location (e.g. from closer events to far away ones).  
+**1.2.6.1.3.** Events with needed users registered shall be signed as full, so other people can filter them.  
 
 </ul>
 
@@ -241,16 +234,8 @@ event time, skills of participants, age of participants.
 
 <ul>
 
-**1.2.6.2.1.** Users shall be filtered with their ages.  
-**1.2.6.2.2.** Users shall be filtered with their skills.  
-**1.2.6.2.3.** Users shall be filtered with their interested sports.  
-**1.2.6.2.4.** Users shall be filtered with their ratings.  
-**1.2.6.2.5.** Users shall be filtered with their locations.  
-**1.2.6.2.6.** Users shall be sorted with their names.  
-**1.2.6.2.7.** Users shall be sorted with their ages.  
-**1.2.6.2.8.** Users shall be sorted with their locations ( from close to far away).  
-**1.2.6.2.9.** Users shall be sorted with their ratings.  
-
+**1.2.6.2.1.** Users shall be filtered according to their ages, skills, interested sports and ratings.  
+**1.2.6.2.2.** Users shall be sorted with respect to their names, ages and ratings .  
 </ul>
 
 </details>
@@ -267,10 +252,7 @@ event time, skills of participants, age of participants.
 
 **1.2.7.1.** System shall recommend some websites to the users for their requirement needs.  
 **1.2.7.2.** System should allow users to rate sport equipment websites.  
-**1.2.7.3.** System shall allow filtering and sorting these equipment websites according to the name of the website.  
-**1.2.7.4.** System shall allow filtering and sorting these equipment websites according to name of sport.  
-**1.2.7.5.** System shall allow filtering and sorting these equipment websites according to user ratings.  
-
+**1.2.7.3.** System shall allow filtering and sorting these equipment websites according to the name of the website, name of the sport and user ratings.  
 </ul>
 
 </details>
