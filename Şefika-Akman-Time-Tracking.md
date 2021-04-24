@@ -50,3 +50,6 @@
 ### Task: Team Meeting (2 Hours)
 * We reviewed what we should do.
 * To create class diagram, we decided 11 entities and assigned one of them each people, also assigned all people for one entity.
+
+### Task: Working on Class Diagram (1 Hour)
+* Creating parameters and functions for "event Search" part.
