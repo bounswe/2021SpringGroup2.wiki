@@ -31,4 +31,14 @@
 | Reviewing other scenario and mockups | 30 Minutes | Research |  |
 | Writing scenario and creating mockups | 3 Hours | Documentation | Scenario #4, with Şefika Akman |
 
-
+# Week 5 (19.4.2021 - 25.4.2021)
+| Task  | Duration | Type of Work | Summary |
+| ------------- | ------------- | ------------- | ---- |
+| Attended ps | 60 Minutes | Review | Reviewed this weeks assignments |
+| Meeting with the customer  | 20 Minutes | Review | Reviewed our previous assignment |
+| Meeting with the team | 90 Minutes | Organization | Reviewed assignment and distributed the tasks |
+| Reviewing other class diagrams | 30 Minutes | Reseach |  |
+| Creating template for our class diagram | 10 Minutes | Organization | Created a template on miro |
+| Filling the class diagram for some classes | 30 Minutes | Documentation | Filled my part of the class diagram |
+| Meeting with the customer  | 60 Minutes | Review, Organization | Reviewed our class diagrams, asked questions |
+| Meeting with the team | 30 Minutes | Organization | Reviewed about costumer meeting, distributed tasks for sequence diagrams |
