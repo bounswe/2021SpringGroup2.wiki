@@ -1,7 +1,7 @@
 # Meeting Details
 * Platform : Discord
-* Date : 014.04.2021
-* Time : 21.00-21.40
+* Date : 21.04.2021
+* Time : 21.00-22.30
 
 # Attendees
 * Doğukan Akar
