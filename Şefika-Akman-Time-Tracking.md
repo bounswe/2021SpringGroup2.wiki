@@ -53,3 +53,7 @@
 
 ### Task: Working on Class Diagram (1 Hour)
 * Creating parameters and functions for "event Search" part.
+
+### Task: Customer Meeting and Team Meeting (2 Hours)
+* We asked TA our questions.
+* After meeting with TA, we continued with a teammeeting and shared tasks to do.
