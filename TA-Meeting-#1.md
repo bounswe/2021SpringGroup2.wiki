@@ -4,6 +4,7 @@
 * **Time :** 18.00 - 19.00
 
 # Attendees
+* Emre Bilgili (TA)
 * Doğukan Akar
 * Şefika Akman
 * Ömer Arslan
