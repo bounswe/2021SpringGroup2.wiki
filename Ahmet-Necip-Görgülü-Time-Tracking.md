@@ -20,3 +20,10 @@
 * Creating the web mockup template for my team(15 minutes)(Organization)
 * Creating the web mockup for [Scenario #2](https://github.com/bounswe/2021SpringGroup2/wiki/SCENARIO-%232-:-User-Searches-for-an-Event)(1 hour)(Documentation)
 * Creating the mobile mockup with the help of our group's mobile template(15 minutes)(Documentation) 
+## 20-27 April
+* Taking meeting notes (15 minutes)(Documentation)
+* Working on class diagram (Mainly on Registered User and Event_Post classes)(30 minutes)(Documentation)
+* Tidying up the requirements with similar functionalities(20 minutes)(Organization)
+* Attending to TA meeting, asking questions and getting feedback.(1 hour)(Communication)
+* Creating the sequence diagram for the scenario "User joins an event as a player."(1 hour)(Documentation)
+* Creating issues for the class diagram and sequence diagrams.(10 minutes)(Documentation)
