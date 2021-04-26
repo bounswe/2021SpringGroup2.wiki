@@ -1,7 +1,7 @@
 # Meeting Details
 * Platform : Zoom
 * Date : 24.04.2021
-* Time : 18:00-19:30
+* Time : 19.00-20.00
 
 # Attendees
 * Doğukan Akar
