@@ -27,4 +27,13 @@
 * [Customer Meeting Notes](https://github.com/bounswe/2021SpringGroup2/wiki/Customer-Meeting-%231)
 * [Scenarios and Mockups](https://github.com/bounswe/2021SpringGroup2/wiki/Scenarios-and-Mockups)
 
-
+# Meeting Notes
+## Team Meetings
+* [Meeting Notes #1 (28.03.2021)](https://github.com/bounswe/2021SpringGroup2/wiki/Meeting-Notes-%231-(28.03.2021))
+* [Meeting Notes #2 (30.03.2021)](https://github.com/bounswe/2021SpringGroup2/wiki/Meeting-Notes-%232-(30.03.2021))
+* [Meeting Notes #3 (03.04.2021)](https://github.com/bounswe/2021SpringGroup2/wiki/Meeting-Notes-%233-(03.04.2021))
+* [Meeting Notes #4 (07.04.2021)](https://github.com/bounswe/2021SpringGroup2/wiki/Meeting-Notes-%234-(07.04.2021))
+* [Meeting Notes #5 (14.04.2021)](https://github.com/bounswe/2021SpringGroup2/wiki/Meeting-Notes-%235-(14.04.2021))
+* [Meeting Notes #6 (21.04.2021)](https://github.com/bounswe/2021SpringGroup2/wiki/Meeting-Notes-%236-(21.04.2021))
+## TA Meetings
+* [TA Meeting Notes #1 (24.04.2021)](https://github.com/bounswe/2021SpringGroup2/wiki/Meeting-Notes-%237---TA-meeting-(24.04.2021))
