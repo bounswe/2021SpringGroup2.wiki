@@ -195,14 +195,12 @@
 
 <ul>
 
-**1.2.5.1.** System shall notify users for any related event happening around.  
-**1.2.5.2.** System should recommend sports events to the users according to their interests.  
-**1.2.5.3.** System shall send emails and push notifications when a registered event approaches.  
-**1.2.5.4.** System shall allow only event creators to create events.  
-**1.2.5.5.** System shall allow event creators to specify needed number of player, location of event,
+**1.2.5.1.** System should recommend sports events to the users according to their interests.  
+**1.2.5.2.** System shall send emails and push notifications when a registered event approaches.  
+**1.2.5.3.** System shall allow only event creators to create events.  
+**1.2.5.4.** System shall allow event creators to specify needed number of player, location of event,
 event time, skills of participants, age of participants.  
-**1.2.5.6.** Users shall be notified if some people withdraw from an event after the event is signed as full. (Both registered users and users signed as want to attend but can’t register because of capacity)  
-**1.2.5.7** Events with needed users registered shall be signed as full, so other people can filter them.  
+**1.2.5.5** Events with needed users registered shall be signed as full, so other people can filter them.  
 
 </ul>
 
@@ -297,6 +295,37 @@ event time, skills of participants, age of participants.
 
 **1.2.10.1.** System should provide another forum-like page which is a platform that users can write and share their thoughts. Also they can read texts that other users create.  
 **1.2.10.2.** System should redirect the users to the other websites if necessary by clicking links.  
+
+</ul>
+
+</details>
+
+
+<details>
+  <summary><b>1.2.11 Notifications</b>
+</summary>
+
+<ul>
+
+**1.2.11.1.** System shall notify users when their player/spectator applications are approved/rejected.  
+**1.2.11.2.**  System shall notify users for any related event happening around if they share their locations.   
+**1.2.11.3.** Users shall be notified if some people withdraw from an event after the event is signed as full. (Both registered users and users signed as want to attend but can’t register because of capacity)  
+**1.2.11.4.** Users shall be notified if the event they applied/selected to be a player/spectator is delayed/cancelled.  
+**1.2.11.5.** Users shall be notified when a user follows them.  
+**1.2.11.6.** Users shall be notified when a user comments on the discussion page of an event they created.  
+
+</ul>
+
+</details>
+
+<details>
+  <summary><b>1.2.12 Badges</b>
+</summary>
+
+<ul>
+
+**1.2.12.1.** There shall be badges that are given by the system after some milestones, that are given by the event creators at the end of the event and that are given by the users.   
+**1.2.12.2.** There should be badges that indicates bad behavior.  
 
 </ul>
 
