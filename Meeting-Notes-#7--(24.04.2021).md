@@ -4,7 +4,6 @@
 * Time : 18:00-19:30
 
 # Attendees
-* Emre Bilgili (TA)
 * Doğukan Akar
 * Şefika Akman
 * Ömer Arslan
@@ -16,17 +15,11 @@
 * Mehmet Saraçoğlu
 * Kerem Zaman
 # Agenda
-* Asking our TA about our class diagram and getting suggestions.
-* After getting suggestions, deciding on sequence diagrams we need to create.
+* After getting suggestions from TA, deciding on sequence diagrams we need to create.
 * Distributing the work among us.
 # Meeting Notes
-* Showed our class diagram to our TA.
-* Turns out we have the right idea but can improve it a little bit.
 * Decided on sequence diagrams we need to create. We decided on 9 but it can change.
 * Distributed the work among us.
-# Actions to be Taken
-* We need to properly document the parameters needed for functions in class diagram.
-* We need to show up to PS so we can get feedback for our diagrams.
 
 # Task Distribution
 | Members | Task | Deadline |
