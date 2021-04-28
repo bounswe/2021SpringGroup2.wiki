@@ -232,8 +232,8 @@ event time, skills of participants, age of participants.
 
 <ul>
 
-**1.2.6.2.1.** Users shall be filtered according to their ages, skills, interested sports and ratings.  
-**1.2.6.2.2.** Users shall be sorted with respect to their names, ages and ratings .  
+**1.2.6.2.1.** Users shall be filtered according to their ages, skills and interested sports.  
+**1.2.6.2.2.** Users shall be sorted with respect to their names and ages.  
 </ul>
 
 </details>
@@ -250,7 +250,7 @@ event time, skills of participants, age of participants.
 
 **1.2.7.1.** System shall recommend some websites to the users for their requirement needs.  
 **1.2.7.2.** System should allow users to rate sport equipment websites.  
-**1.2.7.3.** System shall allow filtering and sorting these equipment websites according to the name of the website, name of the sport and user ratings.  
+**1.2.7.3.** System shall allow filtering and sorting these equipment websites according to the name of the website and name of the sport.
 </ul>
 
 </details>
