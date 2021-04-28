@@ -25,6 +25,7 @@
 * [Questions for Customers](https://github.com/bounswe/2021SpringGroup2/wiki/Questions-for-Customers)
 * [Customer Meeting Notes](https://github.com/bounswe/2021SpringGroup2/wiki/Customer-Meeting-%231)
 * [Scenarios and Mockups](https://github.com/bounswe/2021SpringGroup2/wiki/Scenarios-and-Mockups)
+* [Diagrams](https://github.com/bounswe/2021SpringGroup2/wiki/Diagrams)
 
 # Team Meetings
 * [Meeting Notes #1 (28.03.2021)](https://github.com/bounswe/2021SpringGroup2/wiki/Meeting-Notes-%231-(28.03.2021))
