@@ -32,4 +32,5 @@
 | 5 | Week 4 | 14.04.2021 | [📝](https://github.com/bounswe/2021SpringGroup2/wiki/Meeting-Notes-%235-(14.04.2021)) |
 | 6 | Week 5 | 21.04.2021 | [📝](https://github.com/bounswe/2021SpringGroup2/wiki/Meeting-Notes-%236-(21.04.2021)) |
 | 7 | Week 5 | 24.04.2021 | [📝](https://github.com/bounswe/2021SpringGroup2/wiki/Meeting-Notes-%237--(24.04.2021)) |
+| 8 | Week 6 | 29.04.2021 | [📝](https://github.com/bounswe/2021SpringGroup2/wiki/Meeting-Notes-%238-(29.04.2021)) |
 
