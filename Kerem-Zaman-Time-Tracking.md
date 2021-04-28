@@ -38,4 +38,4 @@
 | Working on Post class in class diagram | Documentation | 15 mins |
 | Attending TA meeting | Documentation | 1 hour |
 | Attending PS | Meeting | 45 mins |
-| Creating sequence diagrams for user search and equipment search | 1 hour |
+| Creating sequence diagrams for user search and equipment search | Documentation | 1 hour |
