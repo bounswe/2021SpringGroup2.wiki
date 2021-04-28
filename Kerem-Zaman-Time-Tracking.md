@@ -29,3 +29,13 @@
 | Attending group meeting  | Meeting  | 1 hour 30 mins  |
 | Documenting scenario #1 | Documentation | 30 mins |
 | Review of scenario #1 | Documentation | 1 hour |
+
+# Week 5 (21-28 April 2021)
+
+| Task  | Type | Duration
+| ------ | ---- |----|
+| Attending group meeting  | Meeting  | 2 hours  |
+| Working on Post class in class diagram | Documentation | 15 mins |
+| Attending TA meeting | Documentation | 1 hour |
+| Attending PS | Meeting | 45 mins |
+| Creating sequence diagrams for user search and equipment search | 1 hour |
