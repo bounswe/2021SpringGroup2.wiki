@@ -26,3 +26,5 @@
 * Working on assigned work on the class diagram (Equipment_Post and Post classes)(30 minutes)(Documentation)
 * Scheduled TA meeting about the validity of our diagrams (1 hour)(Communication)
 * Creating 3 sequence diagrams concerning notifications: 'user fetches notifications and reads one', 'user removes a notification by engaging with its content' and 'notification is sent by the action of a user' (1 hour)(Documentation)
+* Communicating with the TA on prepared sequence diagram during PS session (45 minutes)(Communication)
+
