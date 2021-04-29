@@ -115,9 +115,9 @@
 
   **1.1.6.1.** Registered users shall be able to create events.<br>
   **1.1.6.2.** Event creators shall be able to select the type of sports events, manage location and type of sports events.<br>
-  **1.1.6.5.** Event creators shall be able to select players among the applicants.<br>
-  **1.1.6.6.** All participants shall be informed whether he/she is selected.<br>
-  **1.1.6.7.** Event creators shall report game results.<br>
+  **1.1.6.3.** Event creators shall be able to select players among the applicants.<br>
+  **1.1.6.4.** All participants shall be informed whether he/she is selected.<br>
+  **1.1.6.5.** Event creators shall report game results.<br>
 
 </ul>
 
