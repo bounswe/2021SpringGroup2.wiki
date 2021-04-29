@@ -10,6 +10,7 @@
 * **Game:** A sports event that participants are competing each other. (e.g., football)
 * **Event Creator:** A user who created an event. 
 * **Participant:** User who participates in an event.
+* **Applicant:** User who applies for an event.
 * **Badge System:** The badge system is used for specifying events and members.
 * **Profile:** A page that includes user information.
 * **Player:** A registered user who participated in a game.
@@ -33,7 +34,7 @@
 <ul>
 
 **1.1.1.1.** Users shall register to be a registered user.<br>
-**1.1.1.2.** Users shall specify their email, password and user name while registering.<br>
+**1.1.1.2.** Users shall specify their email, password and username while registering.<br>
 **1.1.1.3.** Users shall accept the terms and conditions document to register.<br>
 **1.1.1.4.** Users shall fill personal information form while registering.<br>
 **1.1.1.5.** Users should select their interests and skills to get suggestions from the system.
@@ -49,7 +50,7 @@
 </b></summary>
 <ul>
 
-  **1.1.2.1.** Registered users shall enter their email or user name and password to sign in.
+  **1.1.2.1.** Registered users shall enter their email or username and password to sign in.
 
 </ul>
 
@@ -64,7 +65,7 @@
 
   **1.1.3.1.** Registered users shall have a personal profile page.<br>
   **1.1.3.2.** Registered users should edit their profile page according to their interests and skills.<br>
-  **1.1.3.3.** Registered users should be able to edit their profile page and password.
+  **1.1.3.3.** Registered users shall be able to edit their profile page and password.
 
 </ul>
 
@@ -92,16 +93,14 @@
 <ul>
 
   **1.1.5.1.** All users shall be able to list all events on the events page.<br>
-  **1.1.5.2.** All users shall be able to filter events according to type of sport, location, badges.<br>
+  **1.1.5.2.** All users shall be able to filter events according to type of sport, location.<br>
   **1.1.5.3.** Registered users shall be able to see the list of events filtered by his/her interests and skills.<br>
-  **1.1.5.4.** All users shall be able to see the event pages that includes event creator, location, participants and badges.<br>
-  **1.1.5.5.** All users shall be able to see the profile pages of the event participants.<br>
-  **1.1.5.6.** All users shall be able to see sports field pages of the event.<br>
-  **1.1.5.7.** Registered users shall be able to apply to join an event. <br>
-  **1.1.5.8.** Registered users shall be able to give badges to players.<br>
-  **1.1.5.9.** Registered users shall be able to tag customizable badges with semantic tags from Wikidata.<br>
-  **1.1.5.10.** All users shall be able to see the analytics of any player, event creator or sports field.<br>
-  **1.1.5.11.** Registered users shall be able to ask questions and discuss on the discussion section of an event.<br>
+  **1.1.5.4.** All users shall be able to see the event pages that includes event creator, location, sports field, applicants, participants and spectators.<br>
+  **1.1.5.5.** All users shall be able to see the profile pages of the event creator, applicants, participants and spectators.<br>
+  **1.1.5.6.** Registered users shall be able to apply to join an event. <br>
+  **1.1.5.7.** Registered users shall be able to give badges to players.<br>
+  **1.1.5.8.** All users shall be able to see the analytics of any player, event creator or sports field.<br>
+  **1.1.5.9.** Registered users shall be able to ask and answer questions on the discussion of an event.<br>
 
 </ul>
 
@@ -115,10 +114,8 @@
 <ul>
 
   **1.1.6.1.** Registered users shall be able to create events.<br>
-  **1.1.6.2.** Event creators shall be able to select the type of sports events.<br>
-  **1.1.6.3.** Event creators shall be able to specify events in terms of its characteristics.<br>
-  **1.1.6.4.** Event creators shall be able to manage location and type of sports events.<br>
-  **1.1.6.5.** Event creators shall be able to select participants.<br>
+  **1.1.6.2.** Event creators shall be able to select the type of sports events, manage location and type of sports events.<br>
+  **1.1.6.5.** Event creators shall be able to select players among the applicants.<br>
   **1.1.6.6.** All participants shall be informed whether he/she is selected.<br>
   **1.1.6.7.** Event creators shall report game results.<br>
 
