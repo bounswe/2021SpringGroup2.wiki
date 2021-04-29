@@ -57,3 +57,10 @@
 ### Task: Customer Meeting and Team Meeting (2 Hours)
 * We asked TA our questions.
 * After meeting with TA, we continued with a teammeeting and shared tasks to do.
+
+### Task: Team Meeting (1.5 Hours)
+* We reviewed and fixed class diagram and sequence diagrams.
+* We set up the next team meeting.
+
+### Task: Fixing User Requirements
+
