@@ -16,4 +16,7 @@
 ![seq3](https://user-images.githubusercontent.com/43046947/116746869-cfa22300-aa05-11eb-9f58-8e11aefbbdb3.jpg)
 ### A user finds an event and applies to it
 ![sequnce](https://user-images.githubusercontent.com/56501804/116747734-09bff480-aa07-11eb-9c44-2afbe59d5620.png)
+### A user finds an event and applies to it as spectator
+![sequencediagramspectatorjoin](https://user-images.githubusercontent.com/56365449/116747938-ef821880-a9fe-11eb-9ee9-8835db204e37.PNG)
+
 
