@@ -31,6 +31,6 @@
 ## 28 April - 5 May
 * Group meeting on TA feedback and use-case diagrams (1 hour and 45 minutes)(Communication)
 * Slight touch-up on previously prepared sequence diagrams (15 minutes)(Documentation)
-* Contributed to the use-case diagram, added the guest user section (35 minutes)(Documentation)
+* Contributed to the use-case diagram, added the guest user section (45 minutes)(Documentation)
 
 
