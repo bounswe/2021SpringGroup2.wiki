@@ -8,3 +8,9 @@
 ![HOMEPAGE - Frame 10](https://user-images.githubusercontent.com/52797716/116737978-88626500-a9fa-11eb-9f5d-03c562f5210b.jpg)
 ### Blocking a user
 ![HOMEPAGE - Frame 9](https://user-images.githubusercontent.com/52797716/116737985-89939200-a9fa-11eb-9d09-d0eee11e7172.jpg)
+### Fetching notifications and reading one
+![seq1](https://user-images.githubusercontent.com/43046947/116746859-cca73280-aa05-11eb-8f26-61a9a28137c8.jpg)
+### A notification is sent as a result of a user action
+![seq2](https://user-images.githubusercontent.com/43046947/116746865-ce70f600-aa05-11eb-88f4-3b0441c11275.jpg)
+### A notification is removed when a user engages with the content of that notification
+![seq3](https://user-images.githubusercontent.com/43046947/116746869-cfa22300-aa05-11eb-9f58-8e11aefbbdb3.jpg)
