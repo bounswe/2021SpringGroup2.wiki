@@ -43,3 +43,4 @@
 
 # TA Meetings
 * [TA Meeting Notes #1 (24.04.2021)](https://github.com/bounswe/2021SpringGroup2/wiki/TA-Meeting-%231)
+* [TA Meeting Notes #2 (27.04.2021)](https://github.com/bounswe/2021SpringGroup2/wiki/TA-Meeting-%232)
