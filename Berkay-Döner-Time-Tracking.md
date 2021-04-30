@@ -80,7 +80,7 @@ I also opened and closed some issues and modified the labels of the issues. Howe
 **Details:** I have attended all the team meetings we organized this week and the last week. During first two meetings, I helped constructing our class diagram. In the last meeting, we constructed the use case diagram together. I listed the main functionalities that can be used by different actors and helped with the overall structure of the diagram.
 
 ### Task: Attending the Customer Meeting  
-**Duration:** 2 Hour  
+**Duration:** 2 Hours
 **Type of Work:** Meeting  
 **Details:** I have attended the customer meeting we arranged during the weekend and also during the PS. I took notes of the meetings, asked questions and presented my work. The first meeting was mostly about our class diagram and the second meeting was about sequence diagrams.
 
@@ -95,18 +95,18 @@ I also opened and closed some issues and modified the labels of the issues. Howe
 **Details:** I was responsible for creating the notification related classes. I prepared the Notification Handler, Notification and User/Event classes. Then, I helped with the overall structure of the diagram. I have fixed the arrow types, provided the cardinality requirements and contributed heavily on the UserProfile, Following/Blocking, Badge, Privacy Option classes. I reviewed all classes except the search related classes and added some fields/methods.
 
 ### Task: Designing the Use Case Diagram
-**Duration:** 1 Hour
-**Type of Work:** Documentation&Design  
-**Details:** We created most of the Use Case Diagram together in the meetings. Apart from that, I fixed the syntax of the arrows(<<extend>>/<<include>> labels) and changed the overall structure of the diagram to make it more readable. I also added several cases that we did not add in the meeting.
+**Duration:** 1 Hour  
+**Type of Work:** Documentation&Design   
+**Details:** We created most of the Use Case Diagram together in the meetings. Apart from that, I fixed the syntax of the arrow labels and changed the overall structure of the diagram to make it more readable. I also added several cases that we did not add in the meeting.
 
-### Task: Sequence Diagrams
-**Duration:** 2.5 Hours
+### Task: Sequence Diagrams  
+**Duration:** 2.5 Hours  
 **Type of Work:** Documentation&Design  
 **Details:** I firstly made research about the format of the sequence diagrams. I then created 5 sequence diagrams: User posts a comment on the discussion page, user answers a discussion comment, user gives a badge to another user, user follows a user and user blocks a user. Some of the diagrams were similar so it was not that hard. The part that took me the most time was the case when a new object is created in the diagram. I could not find many examples of that on the slides so I checked some websites.
 
-###Task: Editing Requirements
-**Duration:** 1 Hours
-**Type of Work:** Documentation
+### Task: Editing Requirements  
+**Duration:** 1 Hours  
+**Type of Work:** Documentation  
 **Details:** At the beginning of the design stage, we noticed that some of our requirements were incomplete and some of them were incorrect. Therefore, I decided to update them. I went over the requirements, listed the requirements that should be modified/deleted/added. I added the listed requirements and shared the requirements that should be modified/deleted with my team members. They also went over the list and corrected their requirements.
 
 
