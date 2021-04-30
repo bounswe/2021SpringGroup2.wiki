@@ -25,3 +25,6 @@
 
 ### A user searches for an equipment
 ![seachingequipment](https://user-images.githubusercontent.com/8274752/116750279-e0a16300-aa0a-11eb-85db-577ec88a2a46.jpg)
+
+### A user registers
+![Registering- sequence](https://user-images.githubusercontent.com/56451575/116751329-87d2ca00-aa0c-11eb-91cc-133b1917a31c.jpg)
