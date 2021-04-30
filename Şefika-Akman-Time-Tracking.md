@@ -45,22 +45,33 @@
 * We wrote persona, story, pre-conditions, goals, acceptance criteria and scenario with mockups parts of scenario.
 * We created mockups both for web and android.
 
-## WEEK 5
+## WEEK 5 (19.04.2021 - 25.04.2021)
 
-### Task: Team Meeting (2 Hours)
+### Task: Team Meeting (1.5 Hours)
 * We reviewed what we should do.
 * To create class diagram, we decided 11 entities and assigned one of them each people, also assigned all people for one entity.
-
-### Task: Working on Class Diagram (1 Hour)
-* Creating parameters and functions for "event Search" part.
 
 ### Task: Customer Meeting and Team Meeting (2 Hours)
 * We asked TA our questions.
 * After meeting with TA, we continued with a teammeeting and shared tasks to do.
 
+### Task: Creating Draft for The Class Diagram
+* I created some part of the class diagram as a draft.
+
+### Task: Team Meeting (0.5 hour)
+*Reviewing and decided to assign sequence diagrams among the members.
+
+## WEEK 6 (26.04.2021 - 02.05.2021)
+
+### Task: Working on Class Diagram (1 Hour)
+* Creating parameters and functions for "event Search" part.
+
 ### Task: Team Meeting (1.5 Hours)
 * We reviewed and fixed class diagram and sequence diagrams.
 * We set up the next team meeting.
 
-### Task: Fixing User Requirements
+### Task: Fixing User Requirements and Parameters of Functions on Class Diagram
+* We added need things and deleted not required sentences.
 
+### Task: Team Meeting (2 Hours)
+* We checked what we have done and orginize use cases.
