@@ -20,4 +20,8 @@
 ### A user finds an event and applies to it as spectator
 ![sequencediagramspectatorjoin](https://user-images.githubusercontent.com/56365449/116747938-ef821880-a9fe-11eb-9ee9-8835db204e37.PNG)
 
+### A user searches for a user
+![seachinguser](https://user-images.githubusercontent.com/8274752/116750193-c23b6780-aa0a-11eb-9faf-bc898fde3784.jpg)
 
+### A user searches for an equipment
+![seachingequipment](https://user-images.githubusercontent.com/8274752/116750279-e0a16300-aa0a-11eb-85db-577ec88a2a46.jpg)
