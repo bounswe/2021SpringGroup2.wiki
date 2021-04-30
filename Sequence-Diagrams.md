@@ -28,3 +28,6 @@
 
 ### A user registers
 ![Registering- sequence](https://user-images.githubusercontent.com/56451575/116751329-87d2ca00-aa0c-11eb-91cc-133b1917a31c.jpg)
+
+### A user creates an event
+![CreatingEvent](https://user-images.githubusercontent.com/56451575/116751507-cec0bf80-aa0c-11eb-8919-6d6701d744f1.jpg)
