@@ -65,7 +65,13 @@
 
   **1.1.3.1.** Registered users shall have a personal profile page.<br>
   **1.1.3.2.** Registered users should edit their profile page according to their interests and skills.<br>
-  **1.1.3.3.** Registered users shall be able to edit their profile page and password.
+  **1.1.3.3.** Registered users shall be able to edit their profile page and password.  
+  **1.1.3.4.** Registered users shall be able to delete their accounts.   
+  **1.1.3.5.** Registered users shall be able to block other users.  
+  **1.1.3.6.** Registered users shall not be able to view the profile pages of users who blocked them.  
+  **1.1.3.7.** Registered users shall be able to follow other users to be notified about the events they create.   
+  **1.1.3.8.** Registered users shall be able to list the users they blocked, they follow and those who follow them.   
+
 
 </ul>
 
