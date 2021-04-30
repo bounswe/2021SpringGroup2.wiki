@@ -1,5 +1,10 @@
+### Posting a comment on discussion page
 ![HOMEPAGE - Frame 13](https://user-images.githubusercontent.com/52797716/116737963-84cede00-a9fa-11eb-8b8c-802055beadbb.jpg)
+### Answering a comment on discussion page
 ![HOMEPAGE - Frame 12](https://user-images.githubusercontent.com/52797716/116737971-86000b00-a9fa-11eb-889f-71231863d140.jpg)
+### Giving a badge to another user
 ![HOMEPAGE - Frame 11](https://user-images.githubusercontent.com/52797716/116737974-87313800-a9fa-11eb-9b10-1cd32abfc94c.jpg)
+### Following a user
 ![HOMEPAGE - Frame 10](https://user-images.githubusercontent.com/52797716/116737978-88626500-a9fa-11eb-9f5d-03c562f5210b.jpg)
+### Blocking a user
 ![HOMEPAGE - Frame 9](https://user-images.githubusercontent.com/52797716/116737985-89939200-a9fa-11eb-9d09-d0eee11e7172.jpg)
