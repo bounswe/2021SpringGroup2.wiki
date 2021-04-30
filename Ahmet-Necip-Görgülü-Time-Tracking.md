@@ -27,3 +27,9 @@
 * Attending to TA meeting, asking questions and getting feedback.(1 hour)(Communication)
 * Creating the sequence diagram for the scenario "User joins an event as a player."(1 hour)(Documentation)
 * Creating issues for the class diagram and sequence diagrams.(10 minutes)(Documentation)
+## 27 April - 4 May
+* Taking meeting notes (30 minutes)(Documentation)
+* Attending to TA meeting, asking questions and getting feedback.(1 hour)(Communication)
+* Creating issues for creating Use Case Diagram and fixing existing issues on class diagram(10 minutes)(Documentation)
+* Working on Use Case Diagram (2 hours)(Documentation)
+* Screen snipping parts of class and use case diagrams and putting them together in mspaint(1 hour)(Enhancement)
