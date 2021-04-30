@@ -28,3 +28,8 @@
 * Creating 3 sequence diagrams concerning notifications: 'user fetches notifications and reads one', 'user removes a notification by engaging with its content' and 'notification is sent by the action of a user' (1 hour)(Documentation)
 * Communicating with the TA on prepared sequence diagram during PS session (45 minutes)(Communication)
 
+## 28 April - 5 May
+* Group meeting on TA feedback and use-case diagrams (1 hour and 45 minutes)(Communication)
+* Slight touch-up on previously prepared sequence diagrams (15 minutes)(Documentation)
+
+
