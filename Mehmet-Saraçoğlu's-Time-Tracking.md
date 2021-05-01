@@ -110,3 +110,31 @@ Type of Work:
 
 Work: Creating and editing the wiki page, doing the my part of work which is designing android application interface of our scenario 1.
 
+## Week 5
+
+**Task: Discussion with my group members.**
+
+Duration: 4 Hours
+
+Type of Work: Organization
+
+Work: Discussed about the events, determined the questions to ask to our TA and organized by talking our other group members. Decided what to do, and distributed the work load among all members.
+
+**Task: Creating a part of class diagrams, use case diagrams, and sequence diagrams.**
+
+Duration: 4 Hours
+
+Type of Work:
+
+Work: Filling the Search_Handler class of the Class Diagram, creating the sequence diagram of creating an equipment post, and planning what to do in use case diagrams, then filling it.
+
+**Task: Commenting the issues**
+
+Duration: 5 minutes
+
+Type of Work: Organization
+
+Work: I commented the issues about our work, and reported what I have done so far.
+
+
+
