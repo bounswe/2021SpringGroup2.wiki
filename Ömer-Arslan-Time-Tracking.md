@@ -21,3 +21,20 @@
 ### Task : Completing the assignment (0.5 hours)
 * Summarized the work by describing it.
 * Summarized the effort I made.
+
+## **Week 5**
+### Task : Customer Meeting (1 hour)
+* Reviewing last week's effort.
+### Task : Creating equipment search class diagram (0.5 hours)
+### Task : Meeting with our team (1.5 hours)
+* Examined each other's class diagrams.
+* Discussed about creating sequence diagram.
+### Task : Creating sequence diagram for event creator selects from appointees. (1 hour)
+### Task : Editing requirements according to Customer Meetings
+* "User rating" parts of the requirements under "sport equipment
+recommendation(1.2.7.3)" and "searching (1.2.6.2.1),(1.2.6.2.2)" titles have been
+deleted.(0.25 hours)
+### Meeting with our team (1.5 hours)
+* Discussed about creating use case diagrams.
+
+
