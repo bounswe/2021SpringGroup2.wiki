@@ -85,3 +85,5 @@ Issues created:
      * Updating use-case diagrams.
 * (_1.5 hr_ | communication)
    * Meeting with TA about our progress.
+* (_0.5 hr_ | documentation)
+   * Contributed to changes in the class and use case diagrams (commented these changes under corresponding issues).
