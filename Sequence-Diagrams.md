@@ -31,3 +31,9 @@
 
 ### A user creates an event
 ![CreatingEvent](https://user-images.githubusercontent.com/56451575/116751507-cec0bf80-aa0c-11eb-8919-6d6701d744f1.jpg)
+
+### A user creates an equipment post
+
+![CreatingEquipmentPost](https://user-images.githubusercontent.com/56487501/116783851-bc409780-aa99-11eb-9f08-6b264039ac06.png)
+
+
