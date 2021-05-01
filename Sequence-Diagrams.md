@@ -18,7 +18,7 @@
 ![HOMEPAGE - Frame 6](https://user-images.githubusercontent.com/56501804/116748660-6e2f8380-aa08-11eb-99b2-f11a3bc545a5.jpg)
 
 ### A user finds an event and applies to it as spectator
-![sequencediagramspectatorjoin](https://user-images.githubusercontent.com/56365449/116747938-ef821880-a9fe-11eb-9ee9-8835db204e37.PNG)
+![spectatorsequence](https://user-images.githubusercontent.com/56365449/116788716-7bea1500-aaab-11eb-8d40-77cb1a98966b.PNG)
 
 ### A user searches for a user
 ![seachinguser](https://user-images.githubusercontent.com/8274752/116750193-c23b6780-aa0a-11eb-9faf-bc898fde3784.jpg)
