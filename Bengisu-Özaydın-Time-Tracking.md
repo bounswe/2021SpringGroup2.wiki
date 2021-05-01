@@ -42,4 +42,10 @@ Issues created:
 Issues created:
 1. [Issue](https://github.com/bounswe/2021SpringGroup2/issues/18)
 
+*** 
 
+### Week 3
+* ( _1.0 hr_ | team )
+   *  Participating in team Discord meeting. 
+      * Deciding on mockup scenarios.
+      * Assigning roles to team members.
