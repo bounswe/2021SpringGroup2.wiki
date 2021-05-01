@@ -49,3 +49,15 @@ Issues created:
    *  Participating in team Discord meeting. 
       * Deciding on mockup scenarios.
       * Assigning roles to team members.
+
+*** 
+
+### Week 4
+* (_2.0 hr_ | team)
+   * Participating in team Discord meeting.
+     * Deciding on classes, sequence and use-case diagrams.
+     * Assigning roles to team members.
+* (_0.5 hr_ | documentation)
+   * Working on class diagram (user search). 
+* (_1.0 hr_ | communication)
+   * Meeting with TA about diagrams.
