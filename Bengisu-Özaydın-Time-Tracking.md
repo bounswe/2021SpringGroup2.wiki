@@ -61,3 +61,27 @@ Issues created:
    * Working on class diagram (user search). 
 * (_1.0 hr_ | communication)
    * Meeting with TA about diagrams.
+
+*** 
+
+### Week 5
+* (_2.0 hr_ | team)
+   * Participating in team Discord meeting.
+     * Deciding on classes, sequence and use-case diagrams.
+     * Assigning roles to team members.
+* (_0.5 hr_ | documentation)
+   * Working on class diagram (user search). 
+* (_1.0 hr_ | communication)
+   * Meeting with TA about diagrams.
+
+***
+
+### Week 6
+* (_1.5 hr_ | team)
+   * Participating in team Discord meeting.
+     * Reviewing and updating class and sequence diagrams.
+* (_1.5 hr_ | team)
+   * Participating in team Discord meeting.
+     * Updating use-case diagrams.
+* (_1.5 hr_ | communication)
+   * Meeting with TA about our progress.
