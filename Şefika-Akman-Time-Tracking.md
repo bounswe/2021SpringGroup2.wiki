@@ -75,3 +75,6 @@
 
 ### Task: Team Meeting (2 Hours)
 * We checked what we have done and orginize use cases.
+
+### Task: Customer Meeting (1 Hour)
+* We had a meeting with TA, reviewed what we have done for now, sequence diagrams, class diagram and use case diagram. Asked questions to TA and got feedback.
