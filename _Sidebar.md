@@ -37,8 +37,8 @@
 * [Meeting Notes #5 (14.04.2021)](https://github.com/bounswe/2021SpringGroup2/wiki/Meeting-Notes-%235-(14.04.2021))
 * [Meeting Notes #6 (21.04.2021)](https://github.com/bounswe/2021SpringGroup2/wiki/Meeting-Notes-%236-(21.04.2021))
 * [Meeting Notes #7 (24.04.2021)](https://github.com/bounswe/2021SpringGroup2/wiki/Meeting-Notes-%237--(24.04.2021))
-* [Meeting Notes #8 (29.04.2021)](https://github.com/bounswe/2021SpringGroup2/wiki/Meeting-Notes-%238-(28.04.2021))
-
+* [Meeting Notes #8 (28.04.2021)](https://github.com/bounswe/2021SpringGroup2/wiki/Meeting-Notes-%238-(28.04.2021))
+* [Meeting Notes #8 (29.04.2021)](https://github.com/bounswe/2021SpringGroup2/wiki/Meeting-Notes-%239-(29.04.2021))
 
 
 # TA Meetings
