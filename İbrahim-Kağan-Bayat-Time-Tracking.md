@@ -13,7 +13,7 @@
 * Searching, thinking about system requirements of project in detail. (I am assigned to work on system requirements with my two fiends.). We combined our work in a Google document. Also we decided about questions which will be asked to customers. (2 hour) (Research and documentation)
 * I opened my first issue for my assignment on system requirements research. [My first issue](https://github.com/bounswe/2021SpringGroup2/issues/16)
 
-## Week 3
+## Week 3 (06.04-19.04)
 * Discord meeting with all team members. (Task: Deciding who will work on which scenario, generally distribution of roles and decision making about TA meeting)   (1hour) (Meeting)
 
 * I examined other mockups and scenarios, so I imagined my scenario and mockup before start to work on that. I examined some example scenarios and mockups. (Task: Making preparations on scenarios and mockups) (30 min) (Research)
@@ -23,3 +23,20 @@
 * Task: Creating Scenarios and mockups document (30 min) (Documentation)
 
 * Wikipage of our scenario (Scenario1): [Scenario1](https://github.com/bounswe/2021SpringGroup2/wiki/SCENARIO-%231-:-Creating-an-Event)
+
+## Week 4 (19.04-30.04)
+
+* 21 April. Discord meeting with all team members. (Task: Deciding who will work on which class diagram, decision making about TA meeting) (1.5 hour (Meeting)
+
+* Task: I am assigned to write ”Discussion Comment” class with functions and parameters. To write that I worked on Software Design pdf from lecture. (1.5 hour) ( Study, Documenting)
+
+* 24 April. Meeting with TA. We asked some questions related to class diagrams.(1 hour) (Meeting)
+
+* We split the work on squence diagrams, each member drew a sequence diagram. I am assigned to draw a sequence diagram for joining events
+as spectator . (20 minute) (Design)
+
+* 27 April. Zoom meeting with TA at ps hours. We asked some questions related to confusions on diagrams.(1 hour) (Meeting)
+
+* 28 April. Discord meeting with all team members. We worked on class diagrams and sequence diagrams after all. We rearranged and reorganized class and sequence diagrams. We started the work on use case diagram. (1.5 hour) (Meeting, Design)
+
+* 29 April. Discord meeting with all team members. We worked on use case diagrams and made progress all together. ( 2 hour) (Meeting, Design)
