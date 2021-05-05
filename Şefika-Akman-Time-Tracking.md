@@ -78,3 +78,9 @@
 
 ### Task: Customer Meeting (1 Hour)
 * We had a meeting with TA, reviewed what we have done for now, sequence diagrams, class diagram and use case diagram. Asked questions to TA and got feedback.
+
+## WEEK 6
+
+### Task: Team Meeting (1.5 Hour) 
+* We shared work about milestone.
+* My part is "evaluation of tools and processes that you have used to manage your team project" and also fixing little things in wiki.
