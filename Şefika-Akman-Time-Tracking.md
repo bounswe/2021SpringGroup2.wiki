@@ -1,4 +1,4 @@
-## WEEK 1 (22.03.2021 - 28.03.2021)
+## _WEEK 1 (22.03.2021 - 28.03.2021)_
 
 ### Task: Team Meeting (2 Hours)
 * We started to organize our Wikipage and then we shared tasks.
@@ -16,7 +16,7 @@
 * We added personal photographs.
 * We fixed some labels according related groups, added and deleted some also.
 
-## WEEK 2 (29.03.2021 - 04.04.2021)
+## _WEEK 2 (29.03.2021 - 04.04.2021)_
 
 ### Task: Team Meeting (1 Hour)
 * We discussed about the future assignments.
@@ -24,7 +24,7 @@
 ### Task: Team Meeting (2 Hours)
 * We discussed about our project.
 
-## WEEK 3 (05.04.2021 - 11.04.2021)
+## _WEEK 3 (05.04.2021 - 11.04.2021)_
 
 ### Task: Subgroup Meeting (Total About 4 Hours)
 * We took a look at other projects' user requirements.
@@ -33,7 +33,7 @@
 ### Task: Team Meeting (1 hour)
 * We took a look what we have done.
 
-## WEEK 4 (12.04.2021 - 18.04.2021)
+## _WEEK 4 (12.04.2021 - 18.04.2021)_
 
 ### Task: Team Meeting (1 hour)
 * We have decided scenarios and issues.
@@ -45,7 +45,7 @@
 * We wrote persona, story, pre-conditions, goals, acceptance criteria and scenario with mockups parts of scenario.
 * We created mockups both for web and android.
 
-## WEEK 5 (19.04.2021 - 25.04.2021)
+## _WEEK 5 (19.04.2021 - 25.04.2021)_
 
 ### Task: Team Meeting (1.5 Hours)
 * We reviewed what we should do.
@@ -61,7 +61,7 @@
 ### Task: Team Meeting (0.5 hour)
 *Reviewing and decided to assign sequence diagrams among the members.
 
-## WEEK 6 (26.04.2021 - 02.05.2021)
+## _WEEK 6 (26.04.2021 - 02.05.2021)_
 
 ### Task: Working on Class Diagram (1 Hour)
 * Creating parameters and functions for "event Search" part.
@@ -79,7 +79,7 @@
 ### Task: Customer Meeting (1 Hour)
 * We had a meeting with TA, reviewed what we have done for now, sequence diagrams, class diagram and use case diagram. Asked questions to TA and got feedback.
 
-## WEEK 6
+## _WEEK 7_
 
 ### Task: Team Meeting (1.5 Hour) 
 * We shared work about milestone.
