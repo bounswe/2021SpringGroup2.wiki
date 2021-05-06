@@ -8,6 +8,7 @@
 * **Skills:** Skills of a user. 
 * **Event:** A post in the app that is created by users and corresponding to a sports event in real life.
 * **Game:** A sports event that participants are competing each other. (e.g., football)
+* **Post Creator:** A user who created an event or equipment post.
 * **Event Creator:** A user who created an event. 
 * **Participant:** User who participates in an event.
 * **Applicant:** User who applies for an event.
@@ -18,6 +19,7 @@
 * **Event Page:** A page that corresponds to an event and shows details of the event.
 * **Sports Field Page:** A page that corresponds to sports field and shows details of the sports field.
 * **Analytics:** Activity about sports according to age, region and season.
+
 
 
 ## 1. Functional Requirements
@@ -71,6 +73,8 @@
   **1.1.3.6.** Registered users shall not be able to view the profile pages of users who blocked them.  
   **1.1.3.7.** Registered users shall be able to follow other users to be notified about the events they create.   
   **1.1.3.8.** Registered users shall be able to list the users they blocked, they follow and those who follow them.   
+  **1.1.3.9.** Registered users shall be able to ask and answer questions on the discussion of any post.<br>
+  **1.1.3.10.** Registered users shall be able to give badges to post creator.<br>
 
 
 </ul>
@@ -101,12 +105,12 @@
   **1.1.5.1.** All users shall be able to list all events on the events page.<br>
   **1.1.5.2.** All users shall be able to filter events according to type of sport, location.<br>
   **1.1.5.3.** Registered users shall be able to see the list of events filtered by his/her interests and skills.<br>
-  **1.1.5.4.** All users shall be able to see the event pages that includes event creator, location, sports field, applicants, participants and spectators.<br>
+  **1.1.5.4.** All users shall be able to see the event pages that include event creator, location, sports field, applicants, participants and spectators.<br>
   **1.1.5.5.** All users shall be able to see the profile pages of the event creator, applicants, participants and spectators.<br>
   **1.1.5.6.** Registered users shall be able to apply to join an event. <br>
   **1.1.5.7.** Registered users shall be able to give badges to players.<br>
   **1.1.5.8.** All users shall be able to see the analytics of any player, event creator or sports field.<br>
-  **1.1.5.9.** Registered users shall be able to ask and answer questions on the discussion of an event.<br>
+
 
 </ul>
 
@@ -115,15 +119,35 @@
 <details>
 
 <summary><b>
-1.1.6. Manage Events
+1.1.6. View Equipment Posts
 </b></summary>
 <ul>
 
-  **1.1.6.1.** Registered users shall be able to create events.<br>
-  **1.1.6.2.** Event creators shall be able to select the type of sports events, manage location and type of sports events.<br>
-  **1.1.6.3.** Event creators shall be able to select players among the applicants.<br>
-  **1.1.6.4.** All participants shall be informed whether he/she is selected.<br>
-  **1.1.6.5.** Event creators shall report game results.<br>
+  **1.1.6.1.** All users shall be able to list all equipment posts on the events page.<br>
+  **1.1.6.2.** All users shall be able to filter equipment posts according to type of sport, location.<br>
+  **1.1.6.3.** All users shall be able to see the equipment post pages that include post creator, location, title and content.<br>
+  **1.1.6.4.** All users shall be able to see the profile page of the post creator.<br>
+  **1.1.6.5.** All users shall be able to see the analytics of post creator.<br>
+
+
+</ul>
+
+</details>
+
+<details>
+
+<summary><b>
+1.1.7. Manage Posts
+</b></summary>
+<ul>
+
+  **1.1.7.1.** Registered users shall be able to create event and equipment posts.<br>
+  **1.1.7.2.** Event creators shall be able to select the type of sports events, manage location and type of sports events.<br>
+  **1.1.7.3.** Event creators shall be able to select players among the applicants.<br>
+  **1.1.7.4.** All participants shall be informed whether he/she is selected.<br>
+  **1.1.7.5.** Event creators shall report game results.<br>
+  **1.1.7.6.** Equipment post creators shall be able to edit title and content of their posts.<br>
+
 
 </ul>
 
@@ -425,80 +449,6 @@ event time, skills of participants, age of participants.
 </details>
 
 </ul>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
