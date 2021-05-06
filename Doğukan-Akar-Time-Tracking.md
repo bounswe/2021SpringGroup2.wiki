@@ -51,3 +51,9 @@
 | Meeting with the team | 90 Minutes | Organization | Reviewed sequence and class diagrams, updated some |
 | Reviewing other use case diagrams | 30 Minutes | Research |  |
 | Meeting with the team | 90 Minutes | Organization, Documentation | Updated diagrams and created use case diagram. |
+| Meeting with the TA | 60 Minutes | Review, Documentation | We reviewed and got some feedback from customer. |
+
+# Week 7 (3.5.2021 - 9.5.2021)
+| Task  | Duration | Type of Work | Summary |
+| ------------- | ------------- | ------------- | ---- |
+| Meeting with the team | 90 Minutes | Organization | We discussed about the first milestone report and distributed the tasks among team. |
