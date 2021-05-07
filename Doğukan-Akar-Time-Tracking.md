@@ -57,3 +57,7 @@
 | Task  | Duration | Type of Work | Summary |
 | ------------- | ------------- | ------------- | ---- |
 | Meeting with the team | 90 Minutes | Organization | We discussed about the first milestone report and distributed the tasks among team. |
+| Lining up items in the miro board | 30 Minutes | Documentation | It helped to collect deliverables for milestone report. |
+| Evaluation of tools and processes | 50 Minutes | Documentation | It is one part of the first milestone report. |
+
+
