@@ -18,7 +18,7 @@
 
 * I examined other mockups and scenarios, so I imagined my scenario and mockup before start to work on that. I examined some example scenarios and mockups. (Task: Making preparations on scenarios and mockups) (30 min) (Research)
 
-* I am assigned myself and one of my friend to scenario 1 (creating a sport event). I created persona, story, pre-conditions, goals, actions and acceptance criteria. In my scenario Eren is a young boy who wants to play football with his friends, but he doesn’t have enough friends, so he decides to create event. He create event because they have already ten players but they need four more players to play a football match. (Task: Creating scenario) (45 min) (Documentation)
+* I am assigned myself and one of my friend to scenario 1 (creating a sport event). I created persona, story, pre-conditions, goals, actions and acceptance criteria. I also created web mockup for this scenario. In my scenario Eren is a young boy who wants to play football with his friends, but he doesn’t have enough friends, so he decides to create event. He create event because they have already ten players but they need four more players to play a football match. (Task: Creating scenario) (45 min) (Documentation)
 
 * Task: Creating Scenarios and mockups document (30 min) (Documentation)
 
