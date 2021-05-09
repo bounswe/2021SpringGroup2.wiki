@@ -30,34 +30,41 @@ Online education made him really bored and he wants to join activities which he 
 
 1. Event Page
 
-![Screenshot from 2021-04-19 23-18-33](https://user-images.githubusercontent.com/36790615/115298101-b1b30380-a165-11eb-9582-3140f37efbb8.png)
+
+![HOMEPAGE - Copy of Apply Event Web-2](https://user-images.githubusercontent.com/36790615/117580919-d6661f80-b102-11eb-97c8-75b56368bc0b.jpg)
+
 
 2. Discussion Page
 
-![2web](https://user-images.githubusercontent.com/56451575/115163146-1f045d00-a0b0-11eb-9ba5-c2e0983aa11c.PNG)
+
+![HOMEPAGE - Copy of Apply Event Web-2 (1)](https://user-images.githubusercontent.com/36790615/117580917-d5cd8900-b102-11eb-8933-68a03e53b96e.jpg)
 
 3. Sending Message
 
-![3web](https://user-images.githubusercontent.com/56451575/115163147-1f9cf380-a0b0-11eb-992b-5a2ff7651ca6.PNG)
+
+![HOMEPAGE - Copy of Apply Event Web-2 (2)](https://user-images.githubusercontent.com/36790615/117580916-d5cd8900-b102-11eb-97ec-c4700ba7518d.jpg)
 
 4. Discussion Page (Message is sent.)
 
-![4web](https://user-images.githubusercontent.com/56451575/115163150-1f9cf380-a0b0-11eb-9bfd-a21c3ad16827.PNG)
+
+![HOMEPAGE - Copy of Apply Event Web-2 (3)](https://user-images.githubusercontent.com/36790615/117580912-d534f280-b102-11eb-9af2-4b4253714ad4.jpg)
 
 ### Android Mockup
 
 1. Event Page
 
-![Screenshot from 2021-04-19 23-18-16](https://user-images.githubusercontent.com/36790615/115298105-b24b9a00-a165-11eb-8aaf-93ac1f418f1a.png)
+
+![HOMEPAGE - Copy of Apply Event Android-2](https://user-images.githubusercontent.com/36790615/117580910-d49c5c00-b102-11eb-8ecf-b76f2f78204b.jpg)
 
 2. Discussion Page
 
-![2mob](https://user-images.githubusercontent.com/56451575/115163152-20358a00-a0b0-11eb-8ea4-e6cb7c3f38c4.PNG)
+
+![HOMEPAGE - Copy of Apply Event Android-2 (1)](https://user-images.githubusercontent.com/36790615/117580908-d403c580-b102-11eb-811d-55a4420c54f1.jpg)
 
 3. Sending Message
 
-![3mob](https://user-images.githubusercontent.com/56451575/115163153-20ce2080-a0b0-11eb-8d39-850545e6aeee.PNG)
+![HOMEPAGE - Copy of Apply Event Android-2 (2)](https://user-images.githubusercontent.com/36790615/117580907-d36b2f00-b102-11eb-92b7-7d0c0c57216e.jpg)
 
 4. Discussion Page (Message is sent.)
 
-![4mob](https://user-images.githubusercontent.com/56451575/115163154-20ce2080-a0b0-11eb-9928-1d1d5eca27aa.PNG)
+![HOMEPAGE - Copy of Apply Event Android-2 (3)](https://user-images.githubusercontent.com/36790615/117580900-d108d500-b102-11eb-95d4-e906316ee026.jpg)
