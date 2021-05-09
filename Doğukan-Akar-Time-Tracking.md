@@ -29,7 +29,7 @@
 | Creating new issues | 15 Minutes | Organization | Found new scenarios and updated the issues |
 | Assigning issues | 5 Minutes | Organization |  |
 | Reviewing other scenario and mockups | 30 Minutes | Research |  |
-| Writing scenario and creating mockups | 3 Hours | Documentation | Scenario #4, with Şefika Akman |
+| Writing scenario and creating mockups | 3 Hours | Documentation | Scenario #5, with Şefika Akman |
 
 # Week 5 (19.4.2021 - 25.4.2021)
 | Task  | Duration | Type of Work | Summary |
