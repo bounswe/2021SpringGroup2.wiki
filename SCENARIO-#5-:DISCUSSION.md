@@ -14,8 +14,8 @@ Online education made him really bored and he wants to join activities which he 
 ## Goals
 * Zülfikar wants to ask the event creator if he can borrow a tennis racket.
 ## Acceptance Criteria
-* (**1.1.5.4.**) All users shall be able to see the event pages that includes event creator, location, participants and badges.
-* (**1.1.5.11.**) Registered users shall be able to ask questions and discuss on the discussion section of an event.
+* (**1.1.5.4.**) All users shall be able to see the event pages that include event creator, location, sports field, applicants, participants and spectators.
+* (**1.1.3.9.**) Registered users shall be able to ask and answer questions on the discussion of any post.
 * (**1.2.10.1.**) System should provide another forum-like page which is a platform that users can write and share their thoughts. Also they can read texts that other users create.
 * (**1.2.9**) GUI Requirements
 
