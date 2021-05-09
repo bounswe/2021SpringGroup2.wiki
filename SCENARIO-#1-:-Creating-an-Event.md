@@ -22,10 +22,9 @@ After spending a couple of weeks with online games, Eren realized that his lifes
 * 6) Eren analysed applicants and approved them if he wants until the quota is full and the team are ready.
 
 ## Acceptance Criteria
-* (**1.1.6.1.**) Registered users shall be able to create events
-* (**1.1.6.2.**) Event creators shall be able to select the type of sports events.
-* (**1.1.6.4.**)  Event creators shall be able to manage location and type of sports events.
-* (**1.1.6.5.**) Event creators shall be able to select participants.
+* (**1.2.5.3.**) System shall allow only event creators to create events.
+* (**1.2.5.4.**) System shall allow event creators to specify needed number of player, location of event, event time, skills of participants, age of participants.
+* (**1.1.5.5.**)  Events with needed users registered shall be signed as full, so other people can filter them.
 * (**1.2.9**)  GUI Requirements
 
 ## Scenario with Mockups
