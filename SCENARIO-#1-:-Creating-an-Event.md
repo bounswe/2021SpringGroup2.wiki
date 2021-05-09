@@ -63,7 +63,7 @@ After spending a couple of weeks with online games, Eren realized that his lifes
 
 1) Eren clicked on create event button. 
 
-<img src="https://user-images.githubusercontent.com/56487501/115296973-52a0bf00-a164-11eb-8ae8-b87a67975be5.PNG" height="400" width="auto" /> <br>  
+<img src="https://user-images.githubusercontent.com/56365449/117580058-415d2980-b0f6-11eb-95a5-7f6b99e8776c.PNG" height="400" width="auto" /> <br>  
 
 2) Eren specified sport type, date, hours and location.
 
@@ -82,7 +82,7 @@ After spending a couple of weeks with online games, Eren realized that his lifes
 
 5) After some time, Eren received some notifications and checked them.
 
-<img src="https://user-images.githubusercontent.com/56487501/115297010-5d5b5400-a164-11eb-88d4-a94c526df8d1.PNG" height="400" width="auto" /> <br>  
+<img src="https://user-images.githubusercontent.com/56365449/117580072-4f12af00-b0f6-11eb-9e78-1ea2fa18ca04.PNG" height="400" width="auto" /> <br>  
 
 6) Eren analysed applicants and approved them if he wants.
 
