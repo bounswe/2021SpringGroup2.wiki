@@ -39,3 +39,12 @@
 | Attending TA meeting | Documentation | 1 hour |
 | Attending PS | Meeting | 45 mins |
 | Creating sequence diagrams for user search and equipment search | Documentation | 1 hour |
+
+# Week 6 (28 April - 5 May 2021)
+
+| Task  | Type | Duration
+| ------ | ---- |----|
+| Attending group meeting  | Meeting  | 2 hours  |
+| Adding functionalities related with search to use-case diagram | Documentation | 15 mins |
+| Editing class diagram to change names of overloaded functions in search classes and changing userID field in various classes to have correct data type | Documentation | 25 mins |
+| Attending TA meeting | Documentation | 1 hour |
