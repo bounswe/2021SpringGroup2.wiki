@@ -107,7 +107,24 @@ I also opened and closed some issues and modified the labels of the issues. Howe
 ### Task: Editing Requirements  
 **Duration:** 1 Hours  
 **Type of Work:** Documentation  
-**Details:** At the beginning of the design stage, we noticed that some of our requirements were incomplete and some of them were incorrect. Therefore, I decided to update them. I went over the requirements, listed the requirements that should be modified/deleted/added. I added the listed requirements and shared the requirements that should be modified/deleted with my team members. They also went over the list and corrected their requirements.
+**Details:** At the beginning of the design stage, we noticed that some of our requirements were incomplete and some of them were incorrect. Therefore, I decided to update them. I went over the requirements, listed the requirements that should be modified/deleted/added. I added the listed requirements and shared the requirements that should be modified/deleted with my team members. They also went over the list and corrected their requirements.  
+## Week 5
+
+### Task: Listing Future Work for the Project Plan  
+**Duration:** 2 Hours  
+**Type of Work:** Documentation   
+**Details:** I listed the possible implementation steps for the future which took me some time. I separated the work to backend&frontend&android parts. I also provided some predecessor&successor relationships. I also shared the resource allocation, which was the same as the RAM.  
+
+### Task: Creating RAM    
+**Duration:** 4 Hours    
+**Type of Work:** Documentation   
+**Details:** I first listed all the work we have done thus far, then I listed the possible work steps I documented for the project plan. For the CMPE451 part, I did the assignments myself by considering the backend&frontend&android team formations. My teammates filled their parts for the CMPE352 part after I shared the table with them. I finally did an overall review of the table.
+
+### Task: Editing Mockups&Sequence Diagrams  
+**Duration:** 1 Hour  
+**Type of Work:** Enhancement  
+**Details:** Last week I got some feedback from our TA about my sequence diagrams. I modified my diagrams according to the feedback. I also modified some of my mockups, I added previous page buttons.  
+
 
 
 
