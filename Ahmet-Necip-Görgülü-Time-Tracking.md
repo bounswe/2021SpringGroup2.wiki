@@ -33,3 +33,11 @@
 * Creating issues for creating Use Case Diagram and fixing existing issues on class diagram(10 minutes)(Documentation)
 * Working on Use Case Diagram (2 hours)(Documentation)
 * Screen snipping parts of class and use case diagrams and putting them together in mspaint(1 hour)(Enhancement)
+## 4-11 May
+* Taking meeting notes (30 minutes)(Documentation)
+* Attending to TA meeting, asking questions and getting feedback.(1 hour)(Communication)
+* Re-labeling the arrows in our Use Case Diagram according to the feedback we got.(20 minutes)(Enhancement)
+* Researching other repositories before starting to write the Executive Summary.(30 minutes)(Research)
+* Writing the Executive Summary(1 hour 30 minutes)(Documentation)
+* Documenting the work done by myself into the Milestone Report.(15 minutes)(Documentation)
+* Uploading the Milestone Report to our repository and moodle.(15 minutes)(Communication)
