@@ -58,6 +58,8 @@
 | ------------- | ------------- | ------------- | ---- |
 | Meeting with the team | 90 Minutes | Organization | We discussed about the first milestone report and distributed the tasks among team. |
 | Lining up items in the miro board | 30 Minutes | Documentation | It helped to collect deliverables for milestone report. |
-| Evaluation of tools and processes | 50 Minutes | Documentation | It is one part of the first milestone report. |
+| Evaluation of tools and processes | 120 Minutes | Documentation | It is one part of the first milestone report. |
+| Creating a docx file for milestone report | 60 Minutes | Documentation | Created the doc with all parts. Filled some parts of it. |
+| Filling the milestone report with the team | 120 Minutes | Documentation | As all team we meet up on discord and completed the milestone report. |
 
 
