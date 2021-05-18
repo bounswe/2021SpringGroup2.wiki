@@ -41,4 +41,4 @@
 * Writing the Executive Summary(1 hour 30 minutes)(Documentation)
 * Documenting the work done by myself into the Milestone Report.(15 minutes)(Documentation)
 * Uploading the Milestone Report to our repository and moodle.(15 minutes)(Communication)
-##10-17 May (SPRING BREAK)
+## 10-17 May (SPRING BREAK)
