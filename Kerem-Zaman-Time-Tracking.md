@@ -47,4 +47,25 @@
 | Attending group meeting  | Meeting  | 2 hours  |
 | Adding functionalities related with search to use-case diagram | Documentation | 15 mins |
 | Editing class diagram to change names of overloaded functions in search classes and changing userID field in various classes to have correct data type | Documentation | 25 mins |
-| Attending TA meeting | Documentation | 1 hour |
+| Attending TA meeting | Meeting| 1 hour |
+
+# Week 6 (5 - 9 May 2021)
+
+| Task  | Type | Duration
+| ------ | ---- |----|
+| Attending TA meeting  | Meeting  | 1 hour  |
+| Writing summary of my work to Milestone report | Documentation | 25 mins |
+| Filling in RAM for my part| Documentation | 15 mins |
+| Adding review for Project Libre to Milestone report | 10 mins |
+| Passing Project Plan for 451 to Project Libre plan | Documentation | 1 hour |
+
+# Week 7 (10 - 17 May 2021)
+** SPRING BREAK **
+
+# Week 8 (17 - 24 May 2021)
+
+| Task  | Type | Duration
+| ------ | ---- |----|
+| Attending group meeting  | Meeting  | 1 hour 30 mins  |
+| Opening new issus for practice-app | Documentation | 10 mins |
+| Creating general project structure, adding examples for Flask app and unit tests, dockerizing application | Coding | 1 hour 45 mins |
