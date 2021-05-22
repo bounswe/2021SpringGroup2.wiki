@@ -56,11 +56,11 @@
 | Attending TA meeting  | Meeting  | 1 hour  |
 | Writing summary of my work to Milestone report | Documentation | 25 mins |
 | Filling in RAM for my part| Documentation | 15 mins |
-| Adding review for Project Libre to Milestone report | 10 mins |
+| Adding review for Project Libre to Milestone report | Documentation | 10 mins |
 | Passing Project Plan for 451 to Project Libre plan | Documentation | 1 hour |
 
 # Week 7 (10 - 17 May 2021)
-** SPRING BREAK **
+### **SPRING BREAK**
 
 # Week 8 (17 - 24 May 2021)
 
