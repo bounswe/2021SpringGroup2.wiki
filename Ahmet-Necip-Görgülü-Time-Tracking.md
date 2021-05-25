@@ -42,3 +42,8 @@
 * Documenting the work done by myself into the Milestone Report.(15 minutes)(Documentation)
 * Uploading the Milestone Report to our repository and moodle.(15 minutes)(Communication)
 ## 10-17 May (SPRING BREAK)
+## 17-24 May
+* Taking meeting notes (30 minutes)(Documentation)
+* Attending to PS meeting, asking questions and getting feedback.(1 hour)(Communication)
+* Researching and learning about Flask in order to write code for my API method(2 hours)(Research)
+* Working on my code (1 hour)(Implementation)
