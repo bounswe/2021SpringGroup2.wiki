@@ -28,13 +28,15 @@
 # Task Distribution
 | Members | Task | Deadline |
 |--------|----------- |---------|
-|Ahmet Necip Görgülü |/api/v1.0/spectators/<int:event_id> GET|29.05.2021 18.00|
-|Ahmet Necip Görgülü | /api/v1.0/events POST|29.05.2021 18.00|
-|Ahmet Necip Görgülü | /api/v1.0/events GET|29.05.2021 18.00|
-|Ahmet Necip Görgülü |/api/v1.0/equipments POST|29.05.2021 18.00|
-|Ahmet Necip Görgülü | /api/v1.0/equipments GET|29.05.2021 18.00|
+|Doğukan Akar |/api/v1.0/spectators/<int:event_id> GET|29.05.2021 18.00|
+|Bengisu Özaydın | /api/v1.0/events POST|29.05.2021 18.00|
+|Berkay Döner | /api/v1.0/events GET|29.05.2021 18.00|
+|Ömer Arslan |/api/v1.0/equipments POST|29.05.2021 18.00|
+|Ömer Arslan | /api/v1.0/equipments GET|29.05.2021 18.00|
 |Ahmet Necip Görgülü | /api/v1.0/equipments/<int:equipment_id> GET|29.05.2021 18.00|
-|Ahmet Necip Görgülü |/api/v1.0/events/<int:event_id> GET|29.05.2021 18.00|
-|Ahmet Necip Görgülü |/api/v1.0/players/<int:event_id> POST|29.05.2021 18.00|
-|Ahmet Necip Görgülü | /api/v1.0/spectators/<int:event_id> POST|29.05.2021 18.00|
-|Ahmet Necip Görgülü | /api/v1.0/players/<int:event_id> GET|29.05.2021 18.00|
+|Kerem Zaman |/api/v1.0/events/<int:event_id> GET|29.05.2021 18.00|
+|Ege Can Kaya |/api/v1.0/players/<int:event_id> POST|29.05.2021 18.00|
+|İbrahim Kağan Bayat | /api/v1.0/spectators/<int:event_id> POST|29.05.2021 18.00|
+|Doğukan Akar, Bengisu Özaydın | Creating the UI |29.05.2021 18.00|
+|Ege Can Kaya | Creating backend tables |29.05.2021 18.00|
+|Kerem Zaman| Dockerizing and AWS |29.05.2021 18.00|
