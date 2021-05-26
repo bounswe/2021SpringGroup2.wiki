@@ -138,5 +138,27 @@ Work: I commented the issues about our work, and reported what I have done so fa
 
 ## Week 6
 
+**Task: Discussion with my group members.**
 
+Duration: 2 Hours
+
+Type of Work: Organization
+
+Work: Discussed about the what to do to make the diagrams better. Decided how to merge these and finding and correcting the errors.
+
+**Task: Reviewing the class, use case, and sequence diagrams**
+
+Duration: 2 Hours
+
+Type of Work: Documentation
+
+Work: Reviewed the previous week's jobs and improved these.
+
+**Task: Commenting the issues**
+
+Duration: 5 minutes
+
+Type of Work: Organization
+
+Work: Issues are created and closed.
 
