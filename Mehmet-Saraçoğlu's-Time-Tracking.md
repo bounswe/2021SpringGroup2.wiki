@@ -136,5 +136,7 @@ Type of Work: Organization
 
 Work: I commented the issues about our work, and reported what I have done so far.
 
+## Week 6
+
 
 
