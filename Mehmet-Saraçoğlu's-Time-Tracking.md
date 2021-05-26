@@ -162,3 +162,45 @@ Type of Work: Organization
 
 Work: Issues are created and closed.
 
+## Week 7
+
+**Task: Discussion with my group members.**
+
+Duration: 2 Hours
+
+Type of Work: Organization
+
+Work: Discussed about the milestone report and distribution of tasks.
+
+**Task: Creating project plan of the past events**
+
+Duration: 4 Hours
+
+Type of Work: Documentation
+
+Work: Created the project plan of past events using "ProjectLibre".
+
+**Task: Merging the project plan of future events**
+
+Duration: 1 Hour
+
+Type of Work: Documentation
+
+Work: Merging the all project plan into a single file.
+
+**Task: Helping teammates to write Deliverables**
+
+Duration: 1 Hour
+
+Type of Work: Documentation
+
+Work: A template of deliverables are created.
+
+**Task: Reviewing the milestone reports**
+
+Duration: 1 Hour
+
+Type of Work: Research
+
+Work: Analyzing the milestone report examples, and deciding what to write.
+
