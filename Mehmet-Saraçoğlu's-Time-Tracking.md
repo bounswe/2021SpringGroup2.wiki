@@ -4,7 +4,7 @@
 
 Duration: 10 minutes
 
-Type of Work:
+Type of Work: Organization
 
 Work: Creating the group's own discord server channel.
 
@@ -12,7 +12,7 @@ Work: Creating the group's own discord server channel.
 
 Duration: 30 minutes
 
-Type of Work:
+Type of Work: Organization
 
 Work: My personal wiki page and links to the main wiki page were created. Enough amount of information about me has been added.
 
@@ -20,7 +20,7 @@ Work: My personal wiki page and links to the main wiki page were created. Enough
 
 Duration: 50 minutes
 
-Type of Work:
+Type of Work: Research
 
 Work: I found nice and well ordered GitHub repositories and shared their link in the wiki page with detailed description.
 
@@ -28,7 +28,7 @@ Work: I found nice and well ordered GitHub repositories and shared their link in
 
 Duration: 5 minutes
 
-Type of Work:
+Type of Work: Organization
 
 Work: I created issues about the our page and problems encountered.
 
@@ -36,7 +36,7 @@ Work: I created issues about the our page and problems encountered.
 
 Duration: 2 Hours
 
-Type of Work:
+Type of Work: Organization
 
 Work: Discussed about the events, projects, work distribution and so on. Everything about what to do or not to do were determined. Future plans and future expectations discussed.
 
@@ -46,7 +46,7 @@ Work: Discussed about the events, projects, work distribution and so on. Everyth
 
 Duration: 1 Hour
 
-Type of Work:
+Type of Work: Organization
 
 Work: Discussed about the events, and determined what will anyone do after the discussion. Future plans are discussed.
 
@@ -54,7 +54,7 @@ Work: Discussed about the events, and determined what will anyone do after the d
 
 Duration: 10 minutes
 
-Type of Work:
+Type of Work: Organization
 
 Work: New channels were added and Discord group were improved.
 
@@ -64,7 +64,7 @@ Work: New channels were added and Discord group were improved.
 
 Duration: 2 Hours
 
-Type of Work:
+Type of Work: Organization
 
 Work: System requirements of our project were determined with my own subgroup. Decided what to write to the wiki page. 
 
@@ -80,7 +80,7 @@ Work: New issue topics were created and after finding the solution it was closed
 
 Duration: 1.5 Hour
 
-Type of Work:
+Type of Work: Research
 
 Work: Collected the scatted texts around the Discord chat, ordered those and added these into the proper locations.
 
@@ -88,7 +88,7 @@ Work: Collected the scatted texts around the Discord chat, ordered those and add
 
 Duration: 1 Hour
 
-Type of Work:
+Type of Work: Organization
 
 Work: Discussed about the events, determined the questions to ask to our TA and organized by talking our other group members.
 
@@ -106,7 +106,7 @@ Work: Discussed about the events, determined the questions to ask to our TA and 
 
 Duration: 3 Hours
 
-Type of Work:
+Type of Work: Documentation
 
 Work: Creating and editing the wiki page, doing the my part of work which is designing android application interface of our scenario 1.
 
@@ -124,7 +124,7 @@ Work: Discussed about the events, determined the questions to ask to our TA and 
 
 Duration: 4 Hours
 
-Type of Work:
+Type of Work: Documentation
 
 Work: Filling the Search_Handler class of the Class Diagram, creating the sequence diagram of creating an equipment post, and planning what to do in use case diagrams, then filling it.
 
