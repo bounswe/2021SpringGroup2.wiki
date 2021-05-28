@@ -62,4 +62,20 @@
 | Creating a docx file for milestone report | 60 Minutes | Documentation | Created the doc with all parts. Filled some parts of it. |
 | Filling the milestone report with the team | 150 Minutes | Documentation | As all team we meet up on discord and completed the milestone report. |
 
+# Week 8 (10.5.2021 - 16.5.2021)
+Spring Break
 
+# Week 9 (17.5.2021 - 23.5.2021)
+| Task  | Duration | Type of Work | Summary |
+| ------------- | ------------- | ------------- | ---- |
+| Meeting with the team | 90 Minutes | Organization | We discussed about the API implementation homework. We found APIs to implements and distributed them among team. |
+| Creating get_spectators function | 30 Minutes | Implementation | I created my API function that returns spectators of an event. |
+| Creating Front End Project | 30 Minutes | Implementation | I created a react project for our front end, I implemented navigation among pages. |
+| Creating Events Page | 50 Minutes | Implementation | I created the first page for the frontend, it uses dummy data instead of API. |
+
+# Week 10 (17.5.2021 - 23.5.2021)
+| Task  | Duration | Type of Work | Summary |
+| ------------- | ------------- | ------------- | ---- |
+| Attending PS | 30 Minutes | Research, Review | In the PS students asked about the project, discussed what we did for project. |
+| Meeting with the team | 120 Minutes | Organization | We reviewed and revisioned our previous plan. We found new APIs to use and we created some more APIs. |
+| Creating get_sport_types function | 40 Minutes | Implementation | I created my API function that returns list of sport types and their info. |
