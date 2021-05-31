@@ -67,5 +67,15 @@
 | Task  | Type | Duration
 | ------ | ---- |----|
 | Attending group meeting  | Meeting  | 1 hour 30 mins  |
-| Opening new issus for practice-app | Documentation | 10 mins |
+| Opening new issues for practice-app | Documentation | 10 mins |
 | Creating general project structure, adding examples for Flask app and unit tests, dockerizing application | Coding | 1 hour 45 mins |
+
+# Week 9 (24 - 31 May 2021)
+
+| Task  | Type | Duration
+| ------ | ---- |----|
+| Attending group meetings  | Meeting  | 3 hour 30 mins  |
+| Attending TA meeting | Meeting | 1 hour |
+| Opening new issues for practice-app and reporting status in active issues | Documentation | 10 mins |
+| Writing the API endpoint to get events by ID using covid19 API and GeoNames API | Coding | 2 hours |
+| Dockerizing postgresql | Coding | 40 mins |
