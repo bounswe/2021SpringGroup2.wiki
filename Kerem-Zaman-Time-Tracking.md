@@ -79,3 +79,10 @@
 | Opening new issues for practice-app and reporting status in active issues | Documentation | 10 mins |
 | Writing the API endpoint to get events by ID using covid19 API and GeoNames API | Coding | 2 hours |
 | Dockerizing postgresql | Coding | 40 mins |
+
+# Week 10 (31 May - 6 Jun 2021)
+
+| Task  | Type | Duration
+| ------ | ---- |----|
+| Attending TA meeting | Meeting | 1 hour |
+| Fix docker problems related with database | Coding | 1 hour 30 mins |
