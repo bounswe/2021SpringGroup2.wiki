@@ -73,7 +73,7 @@ Spring Break
 | Creating Front End Project | 30 Minutes | Implementation | I created a react project for our front end, I implemented navigation among pages. |
 | Creating Events Page | 50 Minutes | Implementation | I created the first page for the frontend, it uses dummy data instead of API. |
 
-# Week 10 (14.5.2021 - 30.5.2021)
+# Week 10 (24.5.2021 - 30.5.2021)
 | Task  | Duration | Type of Work | Summary |
 | ------------- | ------------- | ------------- | ---- |
 | Attending PS | 30 Minutes | Research, Review | In the PS students asked about the project, discussed what we did for project. |
