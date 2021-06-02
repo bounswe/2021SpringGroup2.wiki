@@ -40,3 +40,23 @@ as spectator . (20 minute) (Design)
 * 28 April. Discord meeting with all team members. We worked on class diagrams and sequence diagrams after all. We rearranged and reorganized class and sequence diagrams. We started the work on use case diagram. (1.5 hour) (Meeting, Design)
 
 * 29 April. Discord meeting with all team members. We worked on use case diagrams and made progress all together. ( 2 hour) (Meeting, Design)
+
+## Week 5 (30.04-9.05)
+
+* 1 May : Zoom meeting with the TA. (2 hour, Meeting)
+
+* 5 May : Discord meeting with team members (2 hour, Meeting)
+
+* 8 May : Zoom meeting with TA . (2 hour , Meeting).
+
+* Future project plan for this semester. (2 hour, Documentation)
+
+* Reviewing diagrams, requirements and scenarios (1 hour , review)
+
+* Preparing the milestone report. Filling the milestone report (1,5 hour, Documentation)
+
+* Reviewing requirements, diagrams, scenarios
+
+* 9 May : Discord meeting with all team members to complete milestone report. (3 hour, Meeting)
+
+
