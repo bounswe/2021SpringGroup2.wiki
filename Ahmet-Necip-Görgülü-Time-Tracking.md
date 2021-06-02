@@ -47,3 +47,8 @@
 * Attending to PS meeting, asking questions and getting feedback.(1 hour)(Communication)
 * Researching and learning about Flask in order to write code for my API method(2 hours)(Research)
 * Working on my code (1 hour)(Implementation)
+## 24-31 May
+* Taking meeting notes (30 minutes)(Documentation)
+* Researching 3rd party APIs I can use in my code(4 hours)(Research)
+* Implementing a functionality with the 3rd party API I found (1 hour 30 minutes)(Implementation)
+* Commiting my code to our development branch (30 minutes)(Organization)
