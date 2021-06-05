@@ -87,3 +87,50 @@ Issues created:
    * Meeting with TA about our progress.
 * (_0.5 hr_ | documentation)
    * Contributed to changes in the class and use case diagrams (commented these changes under corresponding issues).
+
+***
+
+### Week 7
+* (_1.5 hr_ | team)
+   * Participating in team Discord meeting.
+     * Discussing the first milestone report.
+     * Assigning roles to team members.
+* (_1.5 hr_ | documentation, review)
+   * Changing the class and use case diagrams using search action. Updating "searching equipment", "searching user" and event searching sequence diagrams regarding these changes.
+* (_0.3 hr_ | documentation, review)
+   * Re-labeling arrows in use case diagrams regarding search action. [Issue](https://github.com/bounswe/2021SpringGroup2/issues/33)
+* (_0.5 hr_ | documentation, review)
+   * Reviewing and updating sequence diagrams for consistency. [Issue 1](https://github.com/bounswe/2021SpringGroup2/issues/34), [Issue 2](https://github.com/bounswe/2021SpringGroup2/issues/40), [Issue 3](https://github.com/bounswe/2021SpringGroup2/issues/41)
+* (_1.5 hr_ | documentation)
+   * Merging screenshots of class and use case diagrams in Miro board and adding these to milestone report.
+* (_0.5 hr_ | documentation)
+   * Filling up responsibility assignment matrix for the milestone report.
+* (_2.5 hr_ | documentation)
+   * Meeting with team on Discord and completing the milestone report.
+
+Issues created:
+1. [Issue](https://github.com/bounswe/2021SpringGroup2/issues/36)
+
+***
+
+### Week 8
+
+Spring Break
+
+***
+
+### Week 9
+* (_1.5 hr_ | team, research)
+   * Participating in team Discord meeting.
+     * Discussing the API implementation assignment and researching APIs.
+     * Assigning roles to team members.
+* (_0.5 hr_ | implementation)
+   * Creating post_event API.
+* (_3.0 hr_ | research)
+   * Polishing React skills to be useful in the front-end of the app.
+
+Issues created:
+1. [Issue](https://github.com/bounswe/2021SpringGroup2/issues/59)
+
+***
+
