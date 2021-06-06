@@ -58,3 +58,5 @@
 * Reviewing the basics of JavaScript (20 minutes)
 * Writing a random user generator API on randomapi.com (30 minutes)
 * Integrating the randomapi API to the apply_as_player method (20 minutes)
+
+## 31 May - 7 June
