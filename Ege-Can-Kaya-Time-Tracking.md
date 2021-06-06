@@ -33,4 +33,28 @@
 * Slight touch-up on previously prepared sequence diagrams (15 minutes)(Documentation)
 * Contributed to the use-case diagram, added the guest user section (45 minutes)(Documentation)
 
+## 5 May - 9 May
+* Creating the project plan for the time leading up to the end of CMPE451 (30 minutes)(Documentation)
+* Filling out my portions of the RAM (10 minutes)(Documentation)
+* Adding my scenario (scenario #4) to the milestone report (15 minutes)(Documentation)
+* Documenting my work for the milestone report (20 minutes)(Documentation)
+* Attending the TA meeting (1 hour)(Communication)
+* Updating the project plan according to TA feedback (15 minutes)(Documentation)
 
+## 10 May - 17 May
+* Spring break
+* Light review and preparation for backend development using previous work done on Spring Boot
+
+## 17 May - 24 May
+* Researching Flask (1 hour)
+* Setting up and initializing PostgreSQL and required tables (45 minutes)
+* Creating a user list as a placeholder until we get the database running
+* Implementing the first draft of the apply_as_player API method (45 minutes)
+
+## 24 May - 31 May
+* Researching Docker (1 hour)
+* Integrating SQLAlchemy into the project and creating the User table (35 minutes)
+* Improving the apply_as_player method to use the database instead of lists (30 minutes)
+* Reviewing the basics of JavaScript (20 minutes)
+* Writing a random user generator API on randomapi.com (30 minutes)
+* Integrating the randomapi API to the apply_as_player method (20 minutes)
