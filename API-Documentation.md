@@ -53,7 +53,7 @@ GET /api/v1.0/equipment/\<equipmentId>/
 * Parameters
     | Parameter | Description | Parameter Type | Data Type | 
     | :---: | :---: | :---: | :---: |
-    | equiopmentId | Id of an equipment | Path | Integer |
+    | equipmentId | Id of an equipment | Path | Integer |
 * Response Messages
   * 200: Successful
   * 404: Not found
