@@ -98,7 +98,7 @@
     | Parameter | Description | Parameter Type | Data Type | 
     | :---: | :---: | :---: | :---: |
     | event_id | Id of an event post | Path | Integer |
-    | user_id | Id of an applying user | Path | Integer |
+    | user_id | Id of an applying user | Body | Integer |
 * Response Messages
   * 201: Created
   * 404: Not found
