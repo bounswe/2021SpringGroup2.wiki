@@ -4,6 +4,7 @@
     * [Follow User](#Follow-User)
 * [Event API](#Event)
     * [Get Event](#Get-Event)
+    * [Get Event by ID](#Get-Event-by-ID)
 * [Spectator API](#Spectator)
     * [Get Spectator](#Get-Spectator)
 * [Player API](#Player)
@@ -109,6 +110,45 @@
   * 200: Search is successful
   * 404: Address could not be converted into coordinates
   * 400: Search parameters are incorrect, due to either missing parameters or type mismatch.
+
+
+## Get Event by ID
+`GET /api/v1.0/events/<int:event_id>`
+* Definition: It returns all the event information, current number of daily coronavirus cases in the country of event owner and additional warning remarking risk status according to increase in number of daily cases for 3 days in a row.
+* Example Response Value
+    ```
+    {
+   "covid_risk_status":false,
+   "current_cases":5287980,
+   "event":{
+      "content":"Deneme event",
+      "creationDate":"2021-06-07 00:00:00",
+      "eventAgeGroup":"None",
+      "eventDate":"2021-06-17",
+      "eventHours":"01:30:00",
+      "eventLatitude":"41.00744154814176",
+      "eventLongitude":"28.978475262044675",
+      "eventPlayerCapacity":"12",
+      "eventPlayers":"None",
+      "eventSkillLevel":"Beginner",
+      "eventSpectatorCapacity":5,
+      "eventSpectators":"None",
+      "eventSport":"football",
+      "location":"Etiler",
+      "ownerID":"1",
+      "postID":"1",
+      "title":"Deneme"
+   }
+    ```
+* Parameters
+    | Parameter | Description | Parameter Type | Data Type | 
+    | :---: | :---: | :---: | :---: |
+    | event_id | ID of the event of which the details requested | Query | Integer |
+
+* Response Messages
+  * 200: Sucessful
+  * 404: Requested event not found
+
 # Spectator
 ## Post Spectator
 `POST /api/v1.0/events/<int:event_id>/spectators`
