@@ -28,6 +28,35 @@ GET /api/v1.0/events/\<int:event_id\>/spectators
 # Comment 
 # Answer
 # Equipment
+## Get Equipment
+
+GET /api/v1.0/equipment/\<equipmentId>/
+
+* Definition: It gets the equipmentId of an equipment as parameter and returns the equipment's attributes.
+
+* Example Response Value
+    ```
+    
+       {
+  "equipments": {
+    "content": "I have a pair of shoes in good condition that i want to sell.", 
+    "equipment type": "Shoes", 
+    "equipmentId": 2, 
+    "link": "letgo.com/245323", 
+    "ownerId": 1, 
+    "title": "Tennis rackets for sale!", 
+    "website name": "letgo"
+  }
+}
+    
+    ```
+* Parameters
+    | Parameter | Description | Parameter Type | Data Type | 
+    | :---: | :---: | :---: | :---: |
+    | equiopmentId | Id of an equipment | Path | Integer |
+* Response Messages
+  * 200: Successful
+  * 404: Not found
 # Follow 
 # Block
 # Notification
