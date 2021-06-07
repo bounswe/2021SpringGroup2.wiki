@@ -75,7 +75,7 @@
 | Task  | Type | Duration
 | ------ | ---- |----|
 | Attending group meetings  | Meeting  | 3 hour 30 mins  |
-| Attending TA meeting | Meeting | 1 hour |
+| Attending PS meeting | Meeting | 1 hour |
 | Opening new issues for practice-app and reporting status in active issues | Documentation | 10 mins |
 | Writing the API endpoint to get events by ID using covid19 API and GeoNames API | Coding | 2 hours |
 | Dockerizing postgresql | Coding | 40 mins |
@@ -84,5 +84,24 @@
 
 | Task  | Type | Duration
 | ------ | ---- |----|
-| Attending TA meeting | Meeting | 1 hour |
-| Fix docker problems related with database | Coding | 1 hour 30 mins |
+| Attending PS meeting | Meeting | 1 hour |
+| Fixing docker problems related with database | Coding | 1 hour 30 mins |
+| Attending group meetings | Meeting | 2 hours |
+| Attending TA meeting | Meeting | 2 hours |
+| Changing API endpoint for getting events by ID to use database | Coding | 50 mins |
+| Writing API for following a user | Coding | 45 mins |
+| Creating `following` database, fixing some errors in table creation code and getting database ready on docker | 2 hours 30 mins |
+
+
+# Week 11 (6 - 13 Jun 2021)
+
+| Task  | Type | Duration
+| ------ | ---- |----|
+| Attending group meeting | Meeting | 1 hour |
+| Splitting API code to multiple files and managing them in a main file | Coding | 45 mins |
+| Fixing some errors in API endpoint for getting event by ID | Coding | 30 mins |
+| Fixing some errors in API endpoint for following a user | Coding | 30 mins |
+| Reporting my status at issues | Documentation | 10 mins |
+| Writing my part in API documentation | Documentation | 10 mins |
+
+
