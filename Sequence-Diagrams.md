@@ -35,4 +35,7 @@
 
 ![CreatingEquipmentPost](https://user-images.githubusercontent.com/24585987/117585617-0b32a080-b11c-11eb-9208-0ccc079245c0.png)
 
+### An event creator selects from appointees.
+![SelectingFromAppointees](https://user-images.githubusercontent.com/56558430/121050531-5397b980-c7c1-11eb-86bf-2df705ddda0e.png)
+
 
