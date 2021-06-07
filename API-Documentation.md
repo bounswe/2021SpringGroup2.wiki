@@ -28,7 +28,6 @@
     {
         "followerId": [6, 9, 20, 23, 30, 74, 77, 128] 
     }
-```
    
 * Parameters
     | Parameter | Description | Parameter Type | Data Type | 
