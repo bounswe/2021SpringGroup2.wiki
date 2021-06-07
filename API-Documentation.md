@@ -30,7 +30,7 @@
 # Equipment
 ## Get Equipment
 
-``GET /api/v1.0/equipment/\<equipmentId>/
+`GET /api/v1.0/equipment/\<equipmentId>/`
 
 * Definition: It gets the equipmentId of an equipment as parameter and returns the equipment's attributes.
 
