@@ -56,7 +56,7 @@
   * 400: Search parameters are incorrect, due to either missing parameters or type mismatch.
 # Spectator
 ## Get Spectator
-`GET /api/v1.0/events/\<int:event_id\>/spectators`
+`GET /api/v1.0/events/<int:event_id>/spectators`
 
 * Definition: It gets the id of an event as request parameter and returns a list of ids of spectators of the event.
 
