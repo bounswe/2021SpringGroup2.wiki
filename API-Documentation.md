@@ -1,7 +1,7 @@
 # Table Of Contents
 * [User API](#User) 
 * [Event API](#Event)
-    * [Get Event](#GetEvent)
+    * [Get Event](#Get Event)
 
 
 
