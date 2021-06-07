@@ -1,5 +1,59 @@
+#Table Of Contents
+* [User API](#User) 
+* [Event API](#Event)
+    * [Get Event](#GetEvent)
+
+
+
 # User
 # Event
+## Get Event
+`GET /api/v1.0/events`
+* Definition: This method implements a search mechanism for events. It takes several filter parameters and returns the list of events that satisfy these filters. All filters are optional except the location filter, which is used to filter the events that are in the given radius of the given location. Location can be either given as an address string, which is converted into coordinates using Geocoding API of Google or it can be calculated from the IP address of the user, which is converted to coordinates using Geolocation API of Google.
+* Example Response Value
+    ```
+    [
+    {
+        "content": "People who are looking for a tennis court can apply this event. Our court is for you if you are seeking for a clean and well-lit court.",
+        "creationDate": "2021-06-05 13:02:37",
+        "eventAgeGroup": "[20, 30]",
+        "eventDate": "2021-06-05",
+        "eventHours": "13:00:00",
+        "eventLatitude": "41.0869173",
+        "eventLongitude": "29.0321301",
+        "eventPlayerCapacity": "3",
+        "eventPlayers": "[1, 2]",
+        "eventSkillLevel": "Beginner",
+        "eventSpectatorCapacity": "10",
+        "eventSpectators": "[1, 2, 3]",
+        "eventSport": "Tennis",
+        "location": "Etiler Tennis Club",
+        "ownerID": "1",
+        "postID": "1",
+        "title": "Tennis Game for Everyone"
+    }
+    ]
+    ```
+* Parameters
+    | Parameter | Description | Parameter Type | Data Type | 
+    | :---: | :---: | :---: | :---: |
+    | ip | Whether or not use IP address to calculate coordinates. Can be either "true" or "false". | Query | String |
+    | address | Address to find events nearby. Not necessary if the ip is "true". | Query | String |
+    | radius | Radius to find nearby events, unit is kilometers. Must be given. | Query | Integer |
+    | empty | Whether or not show the full events. Full events are not displayed if empty is "true", are displayed if "false" | Query | String |
+    | sport | Sport type of searched events. Only the events with the given sport type are displayed. | Query | String |
+    | skillLevel | Skill level of the searched events. It is an enumeration of "Beginner", "Pre-intermediate", "Intermediate", "Advanced" and "Expert". Other values are not accepted. | Query | String |
+    | search | Keyword to be searched in the title and description of the events. Only those events that contains the keyword are displayed. | Query | String |
+    | ageGroup | A tuple containing the lower and upper bounds of the age group of events. Both bounds are inclusive. | Query | Integer Tuple |
+    | dateBegin | A datetime object with format "%d/%m/%Y %H:%M:%S". Must be given together with dateEnd to filter the events that will take place between two dates. | Query | Datetime |
+    | dateEnd | A datetime object with format "%d/%m/%Y %H:%M:%S". Must be given together with dateBegin. | Query | Datetime |
+
+
+
+* Response Messages
+  * 200: Search is successful
+  * 404: Address could not be converted into coordinates
+  * 400: Search parameters are incorrect, due to either missing parameters or type mismatch.
 # Spectator
 ## Get Spectator
 `GET /api/v1.0/events/\<int:event_id\>/spectators`
