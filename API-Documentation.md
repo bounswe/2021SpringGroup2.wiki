@@ -1,5 +1,7 @@
 # Table Of Contents
 * [User API](#User) 
+    * [Get Followers](#Get-Followers)
+    * [Follow User](#Follow-User)
 * [Event API](#Event)
     * [Get Event](#Get-Event)
 * [Spectator API](#Spectator)
@@ -36,6 +38,29 @@
 * Response Messages
   * 200: Successful
   * 404: Not found 
+
+## Follow User
+
+`POST /api/v1.0/users/<int:user_id>/followers`
+
+* Definition: It gets the IDs of followed and following users as parameter and adds the new follow relation to the database.
+
+* Example Response Value
+    ```
+    {
+        "follower_id":1,
+        "following_id":1
+    }
+   
+* Parameters
+    | Parameter | Description | Parameter Type | Data Type | 
+    | :---: | :---: | :---: | :---: |
+    | user_id | Id of a user | Path | Integer |
+    | follower_id | Id of new follower | Body | Integer |
+* Response Messages
+  * 201: Created
+  * 404: Not found 
+
 # Event
 ## Get Event
 `GET /api/v1.0/events`
