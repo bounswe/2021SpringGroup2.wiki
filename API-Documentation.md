@@ -2,7 +2,7 @@
 # Event
 # Spectator
 ## Get Spectator
-GET /api/v1.0/events/\<int:event_id\>/spectators
+`GET /api/v1.0/events/\<int:event_id\>/spectators`
 
 * Definition: It gets the id of an event as request parameter and returns a list of ids of spectators of the event.
 
@@ -30,7 +30,7 @@ GET /api/v1.0/events/\<int:event_id\>/spectators
 # Equipment
 ## Get Equipment
 
-GET /api/v1.0/equipment/\<equipmentId>/
+``GET /api/v1.0/equipment/\<equipmentId>/
 
 * Definition: It gets the equipmentId of an equipment as parameter and returns the equipment's attributes.
 
