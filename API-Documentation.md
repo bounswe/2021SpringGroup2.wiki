@@ -1,7 +1,18 @@
 # Table Of Contents
 * [User API](#User) 
 * [Event API](#Event)
-    * [Get Event](#Get Event)
+    * [Get Event](#Get-Event)
+* [Spectator API](#Spectator)
+    * [Get Spectator](#Get-Spectator)
+* [Player API](#Player)
+    * [Apply As Player](#Apply-As-Player)
+* [Comment API](#Comment)
+* [Answer API](#Answer)
+* [Equipment API](#Equipment)
+    * [Get Equipment](#Get-Equipment)
+* [Follow API](#Follow)
+* [Block API](#Block)
+* [Notification API](#Notification)
 
 
 
