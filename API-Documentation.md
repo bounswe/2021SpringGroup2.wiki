@@ -110,6 +110,33 @@
   * 404: Address could not be converted into coordinates
   * 400: Search parameters are incorrect, due to either missing parameters or type mismatch.
 # Spectator
+## Post Spectator
+`POST /api/v1.0/events/<int:event_id>/spectators`
+
+* Definition: This method takes a parameter event id for a user to apply to this event, also this method takes another parameter as body which is the user id  of the spectator. Method checks if there is an event exist with the given parameter. If there is no event with given parameter it returns an error. Functions checks if there is a user with given user id. If user exists, function adds it to the spectator list of the event. If user doesn't exists, a random user will be generated with a third party api and added to both user table and spectator list of the given event.
+
+* Example Response Value
+    ```
+    {
+        "eventId": 48,
+        "eventTitle": "Tennis Game for Everyone",
+        "applicantId": 12,
+        "applicantNickname": "Florina_Marsh",
+        "applicationServerTime": "08/06/2021 00:39:12"
+    }
+    ```
+* Parameters
+    | Parameter | Description | Parameter Type | Data Type | 
+    | :---: | :---: | :---: | :---: |
+    | event_id | Id of an event post | Path | Integer |
+    | user_id | Id of an applying user | Body | Integer |
+* Response Messages
+  * 201: Created
+  * 404: Not found
+
+
+
+
 ## Get Spectator
 `GET /api/v1.0/events/<int:event_id>/spectators`
 
