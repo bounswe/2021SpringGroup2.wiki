@@ -25,7 +25,7 @@
 # User
 ## Get User
 
-*`GET '/api/v1.0/users/'`
+`GET '/api/v1.0/users/'`
 
 * Definition: It returns the users. This is an overrided function that one returns all of the users, and the other returns only the user that has the specified nickname.
 
@@ -39,7 +39,7 @@
   * 201: Created with Success
   * 400: Bad Request
 
-*`GET '/api/v1.0/users/<string: nickname>'`
+`GET '/api/v1.0/users/<string: nickname>'`
 
 * Definition: Returns the user according to the given nickname.
 
