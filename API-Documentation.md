@@ -1,7 +1,5 @@
 # Table Of Contents
 * [User API](#User) 
-    * [Get Followers](#Get-Followers)
-    * [Follow User](#Follow-User)
 * [Event API](#Event)
     * [Get Event](#Get-Event)
     * [Get Event by ID](#Get-Event-by-ID)
@@ -11,83 +9,46 @@
     * [Apply As Player](#Apply-As-Player)
 * [Comment API](#Comment)
 * [Answer API](#Answer)
+    * [Get Answers](#Get-answers)
+    * [Post Answer](#post-answer)
 * [Equipment API](#Equipment)
     * [Get Equipment](#Get-Equipment)
 * [Follow API](#Follow)
+    * [Get Followers](#Get-Followers)
+    * [Follow User](#Follow-User)
 * [Block API](#Block)
 * [Notification API](#Notification)
 
 
 
 # User
-## Get Followers
-
-`GET /api/v1.0/users/<id:user_id>/followers`
-
-* Definition: It gets the ID of a user as parameter and returns the followers of that user.
-
-* Example Response Value
-    ```
-    {
-        "followerId": [6, 9, 20, 23, 30, 74, 77, 128] 
-    }
-   
-* Parameters
-    | Parameter | Description | Parameter Type | Data Type | 
-    | :---: | :---: | :---: | :---: |
-    | user_id | Id of a user | Path | Integer |
-* Response Messages
-  * 200: Successful
-  * 404: Not found 
-
-## Follow User
-
-`POST /api/v1.0/users/<int:user_id>/followers`
-
-* Definition: It gets the IDs of followed and following users as parameter and adds the new follow relation to the database.
-
-* Example Response Value
-    ```
-    {
-        "follower_id":1,
-        "following_id":1
-    }
-   
-* Parameters
-    | Parameter | Description | Parameter Type | Data Type | 
-    | :---: | :---: | :---: | :---: |
-    | user_id | Id of a user | Path | Integer |
-    | follower_id | Id of new follower | Body | Integer |
-* Response Messages
-  * 201: Created
-  * 404: Not found 
 
 # Event
 ## Get Event
 `GET /api/v1.0/events`
 * Definition: This method implements a search mechanism for events. It takes several filter parameters and returns the list of events that satisfy these filters. All filters are optional except the location filter, which is used to filter the events that are in the given radius of the given location. Location can be either given as an address string, which is converted into coordinates using Geocoding API of Google or it can be calculated from the IP address of the user, which is converted to coordinates using Geolocation API of Google.
 * Example Response Value
-    ```
+    ```javascript
     [
-    {
-        "content": "People who are looking for a tennis court can apply this event. Our court is for you if you are seeking for a clean and well-lit court.",
-        "creationDate": "2021-06-05 13:02:37",
-        "eventAgeGroup": "[20, 30]",
-        "eventDate": "2021-06-05",
-        "eventHours": "13:00:00",
-        "eventLatitude": "41.0869173",
-        "eventLongitude": "29.0321301",
-        "eventPlayerCapacity": "3",
-        "eventPlayers": "[1, 2]",
-        "eventSkillLevel": "Beginner",
-        "eventSpectatorCapacity": "10",
-        "eventSpectators": "[1, 2, 3]",
-        "eventSport": "Tennis",
-        "location": "Etiler Tennis Club",
-        "ownerID": "1",
-        "postID": "1",
-        "title": "Tennis Game for Everyone"
-    }
+        {
+            "content": "People who are looking for a tennis court can apply this event. Our court is for you if you are seeking for a clean and well-lit court.",
+            "creationDate": "2021-06-05 13:02:37",
+            "eventAgeGroup": "[20, 30]",
+            "eventDate": "2021-06-05",
+            "eventHours": "13:00:00",
+            "eventLatitude": "41.0869173",
+            "eventLongitude": "29.0321301",
+            "eventPlayerCapacity": "3",
+            "eventPlayers": "[1, 2]",
+            "eventSkillLevel": "Beginner",
+            "eventSpectatorCapacity": "10",
+            "eventSpectators": "[1, 2, 3]",
+            "eventSport": "Tennis",
+            "location": "Etiler Tennis Club",
+            "ownerID": "1",
+            "postID": "1",
+            "title": "Tennis Game for Everyone"
+        }
     ]
     ```
 * Parameters
@@ -116,28 +77,28 @@
 `GET /api/v1.0/events/<int:event_id>`
 * Definition: It returns all the event information, current number of daily coronavirus cases in the country of event owner and additional warning remarking risk status according to increase in number of daily cases for 3 days in a row.
 * Example Response Value
-    ```
+    ```javascript
     {
-   "covid_risk_status":false,
-   "current_cases":5287980,
-   "event":{
-      "content":"Deneme event",
-      "creationDate":"2021-06-07 00:00:00",
-      "eventAgeGroup":"None",
-      "eventDate":"2021-06-17",
-      "eventHours":"01:30:00",
-      "eventLatitude":"41.00744154814176",
-      "eventLongitude":"28.978475262044675",
-      "eventPlayerCapacity":"12",
-      "eventPlayers":"None",
-      "eventSkillLevel":"Beginner",
-      "eventSpectatorCapacity":5,
-      "eventSpectators":"None",
-      "eventSport":"football",
-      "location":"Etiler",
-      "ownerID":"1",
-      "postID":"1",
-      "title":"Deneme"
+        "covid_risk_status":false,
+        "current_cases":5287980,
+        "event":{
+            "content":"Deneme event",
+            "creationDate":"2021-06-07 00:00:00",
+            "eventAgeGroup":"None",
+            "eventDate":"2021-06-17",
+            "eventHours":"01:30:00",
+            "eventLatitude":"41.00744154814176",
+            "eventLongitude":"28.978475262044675",
+            "eventPlayerCapacity":"12",
+            "eventPlayers":"None",
+            "eventSkillLevel":"Beginner",
+            "eventSpectatorCapacity":5,
+            "eventSpectators":"None",
+            "eventSport":"football",
+            "location":"Etiler",
+            "ownerID":"1",
+            "postID":"1",
+            "title":"Deneme"
    }
     ```
 * Parameters
@@ -156,7 +117,7 @@
 * Definition: This method takes a parameter event id for a user to apply to this event, also this method takes another parameter as body which is the user id  of the spectator. Method checks if there is an event exist with the given parameter. If there is no event with given parameter it returns an error. Functions checks if there is a user with given user id. If user exists, function adds it to the spectator list of the event. If user doesn't exists, a random user will be generated with a third party api and added to both user table and spectator list of the given event.
 
 * Example Response Value
-    ```
+    ```javascript
     {
         "eventId": 48,
         "eventTitle": "Tennis Game for Everyone",
@@ -183,7 +144,7 @@
 * Definition: It gets the id of an event as request parameter and returns a list of ids of spectators of the event.
 
 * Example Response Value
-    ```
+    ```javascript
     {
         "event_id": 4520,
         "spectators":[
@@ -248,6 +209,61 @@
   * 404: Not found
 
 # Answer
+## Get Answers
+`GET /api/v1.0/<int:post_id>/comments/<int:comment_id>/answers`
+
+* Definition: It gets a post id and a comment id as path parameters. Firstly it checks if post and comment with given ids are existing in database, aborts 404 error if they are not. It returns a json that includes comment id and a list of answers. Answer contains the answer text, answer id and id of the user who writed the answer.
+
+* Example Response Value
+    ```javascript
+    {
+        "comment_id": 2455,
+        "answers": [
+            {
+                "answer_id": 452,
+                "answer": "Yes, you can",
+                "owner_id":543
+            }
+        ]
+    }
+    ```
+
+    
+   
+* Parameters
+    | Parameter | Description | Parameter Type | Data Type | 
+    | :---: | :---: | :---: | :---: |
+    | post_id | Id of an event post | Path | Integer |
+    | comment_id | Id of the comment of post | Path | Integer |
+* Response Messages
+  * 200: Successful
+  * 404: Not found
+
+## Post Answer
+`POST /api/v1.0/<int:post_id>/comments/<int:comment_id>/answers`
+
+* Definition: It gets a post id and a comment id as path parameters and comment and answer as request body. Firstly it checks if post, comment and user with given ids are existing in database, aborts 404 error if they are not. It posts the answer to the database and it returns a json that includes success status and id of the answer.
+
+* Example Response Value
+    ```javascript
+    {
+        "success": true,
+        "answer_id": 5432
+    }
+    ```
+
+    
+   
+* Parameters
+    | Parameter | Description | Parameter Type | Data Type | 
+    | :---: | :---: | :---: | :---: |
+    | post_id | Id of an event post | Path | Integer |
+    | comment_id | Id of the comment of post | Path | Integer |
+    | owner_id | Id of the user who own the answer | Body | Integer |
+    | answer | Content of the answer | Path | string |
+* Response Messages
+  * 200: Successful
+  * 404: Not found
 # Equipment
 ## Get Equipment
 
@@ -256,18 +272,19 @@
 * Definition: It gets the equipmentId of an equipment as parameter and returns the equipment's attributes.
 
 * Example Response Value
+    ```javascript
+    {
+        "equipments": {
+            "content": "I have a pair of shoes in good condition that i want to sell.", 
+            "equipment type": "Shoes", 
+            "equipmentId": 2, 
+            "link": "letgo.com/245323", 
+            "ownerId": 1, 
+            "title": "Tennis rackets for sale!", 
+            "website name": "letgo"
+        }
+    }
     ```
-    
-       {
-  "equipments": {
-    "content": "I have a pair of shoes in good condition that i want to sell.", 
-    "equipment type": "Shoes", 
-    "equipmentId": 2, 
-    "link": "letgo.com/245323", 
-    "ownerId": 1, 
-    "title": "Tennis rackets for sale!", 
-    "website name": "letgo"
-  }}
 
     
    
@@ -279,5 +296,49 @@
   * 200: Successful
   * 404: Not found
 # Follow
+## Get Followers
+
+`GET /api/v1.0/users/<id:user_id>/followers`
+
+* Definition: It gets the ID of a user as parameter and returns the followers of that user.
+
+* Example Response Value
+    ```javascript
+    {
+        "followerId": [6, 9, 20, 23, 30, 74, 77, 128] 
+    }
+    ```
+   
+* Parameters
+    | Parameter | Description | Parameter Type | Data Type | 
+    | :---: | :---: | :---: | :---: |
+    | user_id | Id of a user | Path | Integer |
+* Response Messages
+  * 200: Successful
+  * 404: Not found 
+
+## Follow User
+
+`POST /api/v1.0/users/<int:user_id>/followers`
+
+* Definition: It gets the IDs of followed and following users as parameter and adds the new follow relation to the database.
+
+* Example Response Value
+    ```javascript
+    {
+        "follower_id":1,
+        "following_id":1
+    }
+    ```
+   
+* Parameters
+    | Parameter | Description | Parameter Type | Data Type | 
+    | :---: | :---: | :---: | :---: |
+    | user_id | Id of a user | Path | Integer |
+    | follower_id | Id of new follower | Body | Integer |
+* Response Messages
+  * 201: Created
+  * 404: Not found 
+
 # Block
 # Notification
