@@ -1,5 +1,6 @@
 # Table Of Contents
-* [User API](#User) 
+* [User API](#User)
+    * [Get User](#Get-User)
 * [Event API](#Event)
     * [Get Event](#Get-Event)
     * [Get Event by ID](#Get-Event-by-ID)
@@ -22,6 +23,40 @@
 
 
 # User
+## Get User
+
+*`GET '/api/v1.0/users/'`
+
+* Definition: It returns the users. This is an overrided function that one returns all of the users, and the other returns only the user that has the specified nickname.
+
+* Example Response Value:
+    ```javascript
+    {
+    }
+    ```
+
+* Response Messages
+  * 201: Created with Success
+  * 400: Bad Request
+
+*`GET '/api/v1.0/users/<string: nickname>'`
+
+* Definition: Returns the user according to the given nickname.
+
+* Example Response Value:
+    ```javascript
+    {
+    }
+    ```
+* Parameters
+    | Parameter | Description | Parameter Type | Data Type | 
+    | :---: | :---: | :---: | :---: |
+    | nickname | Nickname of a user | Query | String |
+
+* Response Messages
+  * 200: Search successfull.
+  * 404: Not found.
+
 
 # Event
 ## Get Event
