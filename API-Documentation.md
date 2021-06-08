@@ -54,7 +54,7 @@
     | nickname | Nickname of a user | Query | String |
 
 * Response Messages
-  * 200: Search successfull.
+  * 200: Search successful.
   * 404: Not found.
 
 
