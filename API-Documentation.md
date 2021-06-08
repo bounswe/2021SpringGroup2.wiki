@@ -317,6 +317,33 @@
   * 200: Successful
   * 404: Not found 
 
+## Post Equipment
+
+`POST '/api/v1.0/equipments'`
+
+* Definition: It creates a new equipment post according to the given information.
+
+* Example Response Value:
+    ```javascript
+    {
+            "content": "I have a pair of shoes in good condition that i want to sell.", 
+            "equipment type": "Shoes", 
+            "equipmentId": 2, 
+            "link": "letgo.com/245323", 
+            "ownerId": 1, 
+            "title": "Tennis rackets for sale!", 
+            "website name": "letgo"
+    }
+    ```
+* Parameters
+    | Parameter | Description | Parameter Type | Data Type | 
+    | :---: | :---: | :---: | :---: |
+    | equipmentId | Id of an equipment | Path | Integer |
+
+* Response Messages
+  * 201: Created with Success
+  * 400: Bad Request
+
 ## Follow User
 
 `POST /api/v1.0/users/<int:user_id>/followers`
