@@ -36,8 +36,8 @@
     ```
 
 * Response Messages
-  * 201: Created with Success
-  * 400: Bad Request
+  * 200: Search successful.
+  * 404: Not found.
 
 `GET '/api/v1.0/users/<string: nickname>'`
 
