@@ -342,3 +342,27 @@
 
 # Block
 # Notification
+## Post Notification
+`POST /api/v1.0/notification`
+* Definition: It checks if the recipientId is valid. If it is not it returns 404. If it is it inserts the new notification into the Notification database table.
+
+* Example Response Value
+```javascript
+     {
+            "ID": 3, 
+            "date": "22.10.2022", 
+            "description": "You have been approved!", 
+            "isRead": False, 
+            "recipientID": 1, 
+            
+        }
+```        
+    
+    
+* Parameters
+    | Parameter | Description | Parameter Type | Data Type | 
+    | :---: | :---: | :---: | :---: |
+
+* Response Messages
+  * 201: Created
+  * 404: Not found 
