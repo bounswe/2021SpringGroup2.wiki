@@ -338,6 +338,38 @@ API Endpoints
   * 201: Created
   * 404: Not found
 
+## Get Players by ID
+`GET /api/v1.0/events/<int:event_id>/players`
+
+* Definition: This function gets an ID of event as request parameter and gets players of that event. 
+
+* Example Response Value
+    ```
+    {
+        "user_id" = 423452658562341
+        "nickname" = "salim"
+        "first_name" = "salih"
+        "last_name" = "akyel"
+        "biography" = "from Izmir"
+        "birth_year" = 1977
+        "avatar" = "yellow"
+        "location" = "Istanbul"
+        "fav_sport_1" = "football"
+        "fav_sport_2" = "voleyball"
+        "fav_sport_3" = "socker"
+        "badge_1" = ""
+        "badge_2" = ""
+        "badge_3" = ""
+        "privacy" = true
+    }
+    ```
+* Parameters
+    | Parameter | Description | Parameter Type | Data Type | 
+    | :---: | :---: | :---: | :---: |
+    | event_id | Id of an event post | Path | Integer |
+* Response Messages
+  * 404: Not found
+
 # Comment 
 ## Get Comment
 `GET /api/v1.0/events/<id:event_id>/comments
