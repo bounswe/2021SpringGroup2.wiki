@@ -79,8 +79,37 @@
 ### Task: Customer Meeting (1 Hour)
 * We had a meeting with TA, reviewed what we have done for now, sequence diagrams, class diagram and use case diagram. Asked questions to TA and got feedback.
 
-## _WEEK 7_
+## _WEEK 7 (03.05.2021 - 09.05.2021)
 
 ### Task: Team Meeting (1.5 Hour) 
 * We shared work about milestone.
 * My part is "evaluation of tools and processes that you have used to manage your team project" and also fixing little things in wiki.
+
+### Task: Putting Miro Board in Order (About half an hour)
+* We edited miro board to make easier preparing milestone report.
+
+### Evaluation of Tools and Processes in Milestone Report (About 1 hour)
+* We explained which tools we use for works of 352. 
+
+### Preparing Milestone Report (About 3.5 hours)
+* We prepared milestone report 1. I contributed tools and processes part and also edited several parts of resport.
+
+## WEEK 8 (10.05.2021 - 16.05.2021)
+* This week is empty because it is spring break.
+
+## WEEK 9 (17.05.2021 - 23.05.2021)
+
+### Task: Team Meeting (1.5 Hour)
+* We talked about API implementation. We found which APIs we should implement and share them.
+
+### Task: Creating get_players Function
+* I have implemented get_players function which returns players of an event.
+
+## WEEK 10 (24.05.2021 - 30.05.2021)
+
+### Task: Creating get_weather Function
+* I have implemented get_weather function which uses an API to get parameters. It returns the weather conditions for an event looking by its location.
+
+### Task: Team Meeting (2 Hours)
+* We reviewed what we have done so far. And we found new APIs because first time we didn't understand that each of us should implement both a get and a post method.
+
