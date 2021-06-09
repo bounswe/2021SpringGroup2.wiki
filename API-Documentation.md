@@ -1,4 +1,3 @@
-# API Documentation
 
 This page is the API documentation of our practice-app 
 in CMPE352. We built an API named practice-app and we build also a web application that uses functions of the API. Frontend application has following pages.
