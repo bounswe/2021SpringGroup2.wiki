@@ -340,7 +340,7 @@ API Endpoints
 
 # Comment 
 ## Get Comment
-`GET /api/v1.0/<int:post_id>/comments`
+`GET /api/v1.0/events/<id:event_id>/comments
 
 * Definition: This method takes a parameter post id and looks to the comment table in the database if there is a comment with the given ID. If there is no comment with the given ID it returns error 404 with an error message **There is no comment with this postid**. If there is a comment with given ID it returns success code with the content of the comment
 
