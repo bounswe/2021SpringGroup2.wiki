@@ -344,7 +344,7 @@ API Endpoints
 * Definition: This function gets an ID of event as request parameter and gets players of that event. 
 
 * Example Response Value
-    ```
+    ```javascript
     {
         "user_id" = 423452658562341
         "nickname" = "salim"
