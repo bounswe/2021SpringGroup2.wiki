@@ -262,6 +262,30 @@ API Endpoints
   * 200: Sucessful
   * 404: Requested event not found
 
+## Get Weather
+'GET /api/v1.0/weather/<string:city>/<int:year>/<int:month>/<int:day>'
+* Definition: It gets data from a third party API by looking city, year, month and day and selects some elements of this data. 
+* Example Response Value
+    ```javascript
+    {
+        "humidity":"",
+        "max_temp": 36, "min_temp": 20,
+        "the_temp": 25,
+        "weather_state_name": "",
+        "wind_speed": 5
+    }
+    ```
+* Parameters
+    | Parameter | Description | Parameter Type | Data Type | 
+    | :---: | :---: | :---: | :---: |
+    | city | city that the weather condition asked | Query | String |
+    | year | year of date | Query | Integer |
+    | month | month of date | Query | Integer |
+    | day | day of date | Query | Integer |
+
+* Response Messages
+  * 500: Internal server error
+
 # Spectator
 ## Post Spectator
 `POST /api/v1.0/events/<int:event_id>/spectators`
