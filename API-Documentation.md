@@ -1,8 +1,128 @@
+# API Documentation
+
+This page is the API documentation of our practice-app 
+in CMPE352. We built an API named practice-app and we build also a web application that uses functions of the API. 
+
+--nerde serve edildigini ekleyecegiz
+
+# Pages of Frontend
+## Events
+
+
+`/events`
+
+Definition: This page is for searching and listing event posts.
+
+API Endpoints
+* `/api/v1.0/events GET`
+
+## Event Page
+
+
+`/event/:id`
+
+Definition: This page is for viewing one event post.
+
+API Endpoints
+* `/api/v1.0/events/<int:event_id> GET` 
+* `/api/v1.0/events/<int:event_id>/players POST` 
+* `/api/v1.0/events/<int:event_id>/spectators POST ` 
+* `/api/v1.0/events/<int:event_id>/players GET` 
+* `/api/v1.0/events/<int:event_id>/spectators GET`
+* `/api/v1.0/events/<int:event_id>/comments POST` 
+* `/api/v1.0/events/<int:event_id>/comments GET` 
+* `/api/v1.0/events/<int:event_id>/comments/<int:comment_id>/answers POST`
+* `/api/v1.0/events/<int:event_id>/comments/<int:comment_id>/answers GET` 
+* `/api/v1.0/weather/<string:city>/<int:year>/<int:month>/<int:day> GET` 
+* `/api/v1.0/users/<int:user_id> GET` 
+
+## Create Event Page
+
+
+`/create-event`
+
+Definition: This page is for creating an event post.
+
+API Endpoints
+* `/api/v1.0/events POST` 
+* `/api/v1.0/sportTypes GET` 
+
+## Equipments
+
+
+`/equipments`
+
+Definition: This page is for searching and listing equipment posts.
+
+API Endpoints
+* `/api/v1.0/equipments GET`
+
+## Equipment Page
+
+
+`/equipment/:id`
+
+Definition: This page is for viewing one equipment post.
+
+API Endpoints
+* `/api/v1.0/equipments/<int:equipment_id> GET` 
+* `/api/v1.0/users/<int:user_id> GET` 
+
+## Create Equipment Page
+
+
+`/create-equipment`
+
+Definition: This page is for creating an equipment post.
+
+API Endpoints
+* `/api/v1.0/equipments POST` 
+
+## Notification Page
+
+`/notifications`
+
+Definition: This page is for creating and viewing notifications.
+
+API Endpoints
+* `/api/v1.0/notifications POST`
+* `/api/v1.0/notifications GET`
+
+## Users Page
+
+`/users`
+
+Definition: This page is for listing users and it has links to following and blocking pages of users.
+
+API Endpoints
+* `/api/v1.0/users GET` 
+
+## Following Page
+
+`/follow/:user_id`
+
+Definition: This page is for viewing list of followers of a user and adding new followers.
+
+API Endpoints
+* `/api/v1.0/users/<id:user_id>/followers POST`
+* `/api/v1.0/users/<id:user_id>/followers GET`
+
+## Blocking Page
+
+`/block/:user_id`
+
+Definition: This page is for viewing list of blocked users of a user and blocking users by user_id.
+
+API Endpoints
+* `/api/v1.0/users/<id:user_id>/blocked-users POST`
+* `/api/v1.0/users/<id:user_id>/blocked-users GET`
+
+
 # Table Of Contents
 * [User API](#User)
     * [Get User](#Get-User)
 * [Event API](#Event)
-    * [Get Event](#Get-Event)
+    * [Get Events](#Get-Event)
     * [Get Event by ID](#Get-Event-by-ID)
 * [Spectator API](#Spectator)
     * [Get Spectator](#Get-Spectator)
@@ -59,7 +179,7 @@
 
 
 # Event
-## Get Event
+## Get Events
 `GET /api/v1.0/events`
 * Definition: This method implements a search mechanism for events. It takes several filter parameters and returns the list of events that satisfy these filters. All filters are optional except the location filter, which is used to filter the events that are in the given radius of the given location. Location can be either given as an address string, which is converted into coordinates using Geocoding API of Google or it can be calculated from the IP address of the user, which is converted to coordinates using Geolocation API of Google.
 * Example Response Value
