@@ -354,10 +354,10 @@ API Endpoints
 * Parameters
     | Parameter | Description | Parameter Type | Data Type | 
     | :---: | :---: | :---: | :---: |
-    | post_id | Id of the post | Path | Integer |
+    | event_id | Id of the event| Path | Integer |
     
 * Response Messages
-  * 201: Created
+  * 200: successful
   * 404: Not found
 
 # Answer
