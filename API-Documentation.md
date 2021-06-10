@@ -144,7 +144,7 @@ API Endpoints
 
 `GET '/api/v1.0/users/'`
 
-* Definition: It returns all the users. 
+* Definition: It returns all the users. Searches through the database and returns all the answers.
 
 * Example Response Value:
     ```javascript
