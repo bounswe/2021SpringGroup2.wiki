@@ -547,7 +547,7 @@ API Endpoints
   * 200: Successful
   * 404: Not found
 # Equipment
-## Get Equipment
+## Get Equipment By Id
 
 `GET /api/v1.0/equipment/<equipmentId>`
 
@@ -574,6 +574,25 @@ API Endpoints
 * Response Messages
   * 200: Successful
   * 404: Not found
+
+## Get Equipment
+
+`GET /api/v1.0/equipments/`
+
+* Definition: It gets a randomly generated equipment from a third party api ([randomapi](https://randomapi.com/api/57yc6ybc?key=EORH-HSZQ-D084-2TU0)) and returns some of the selected equipment attributes.
+
+* Example Response Value
+    ```javascript
+    {
+        "equipmentId": 3,
+        "ownerId": 5,
+        "title": "old racket",
+        "location": "Arizona"
+    }
+    ```
+* Response Messages
+  * 200: Successful
+  * 500: Internal Server Error
 
 ## Post Equipment
 
