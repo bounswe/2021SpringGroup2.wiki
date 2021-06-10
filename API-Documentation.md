@@ -148,24 +148,26 @@ API Endpoints
 
 * Example Response Value:
     ```javascript
-    {
-         "user_id" : 92581736
-         "nickname" = "oduncubaba"
-         "first_name" = "keramettin"
-         "last_name" = "tosuncuklar"
-         "biography" = "Born, living. Not died yet"
-         "birth_year" = "1923"
-         "avatar" = "image.png"
-         "location" = "cave"
-         "fav_sport_1" = "football"
-         "fav_sport_2" = "soccer"
-         "fav_sport_3" = "ayaktopu"
-         "badge_1" = "Woodie"
-         "badge_2" = "best player eu"
-         "badge_3" = "oldest guy in eu"
-         "privacy" = Yes
-         "country" = "not known"
-    }
+    [
+       {
+          "user_id" : 92581736
+          "nickname" = "oduncubaba"
+          "first_name" = "keramettin"
+          "last_name" = "tosuncuklar"
+          "biography" = "Born, living. Not died yet"
+          "birth_year" = "1923"
+          "avatar" = "image.png"
+          "location" = "cave"
+          "fav_sport_1" = "football"
+          "fav_sport_2" = "soccer"
+          "fav_sport_3" = "ayaktopu"
+          "badge_1" = "Woodie"
+          "badge_2" = "best player eu"
+          "badge_3" = "oldest guy in eu"
+          "privacy" = Yes
+          "country" = "not known"
+       }
+    ]
     ```
 
 * Response Messages
