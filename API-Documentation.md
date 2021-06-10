@@ -657,7 +657,7 @@ API Endpoints
             "isRead": False, 
             "recipientID": 1, 
             
-        }
+     }
 ```        
     
     
@@ -682,7 +682,7 @@ API Endpoints
             "isRead": True, 
             "recipientID": 4, 
             
-        }
+     }
 ```        
     
     
