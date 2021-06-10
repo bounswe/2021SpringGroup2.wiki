@@ -301,9 +301,13 @@ API Endpoints
 Since all parameters are query parameters, they are converted to string when request is sent.
 
 * Response Messages
-  * 200: Search is successful
-  * 404: Address could not be converted into coordinates
-  * 400: Search parameters are incorrect, due to either missing parameters or type mismatch.
+  * 200: Search is successful, list of json objects are returned as above.
+  * 404: Address could not be converted into coordinates.
+
+  ```{'error': 'Address was not found.'}```
+  * 400: Search parameters are incorrect, due to either missing parameters or type mismatch. Ex:
+
+  ```{'error': 'Date and time must be in format DD/MM/YYYY HH:MM:SS'}```
 
 ## Get Event by ID
 `GET /api/v1.0/events/<int:event_id>`
@@ -517,8 +521,10 @@ event_id and user_id is checked to ensure that there is a post and a user with g
     | user_id | Id of a user | Body | Integer |
     | comment | Comment String | Body | String |
 * Response Messages
-  * 201: If the comment was posted successfully.
-  * 404: If the either event_id or user_id is invalid.
+  * 201: If the comment was posted successfully, json object is returned as above.
+  * 404: If the either event_id or user_id is invalid. Ex:
+
+   ```{'error': 'There is no post with given ID'}```
 ## Get Comment By ID
 `GET /api/v1.0/events/<int:event_id>/comments/<int:comment_id>`
 * Definition: This method takes event_id and comment_id parameters from the path, and returns the comment associated with these ID's. It applies three checks for the parameters, it checks if the event_id and comment_id are valid ID's associated with some event and comment. Also, it checks if the comment is a comment of the given event. If so, comment is returned as a json object.
@@ -544,8 +550,10 @@ event_id and user_id is checked to ensure that there is a post and a user with g
     | event_id | Id of an event post | Path | Integer |
     | comment_id | Id of the comment of post | Path | Integer |
 * Response Messages
-  * 200: If the comment was fetched successfully.
-  * 404: If event_id or comment_id is invalid, or the comment is not a comment of the given event.
+  * 200: If the comment was fetched successfully, json object is returned as above.
+  * 404: If event_id or comment_id is invalid, or the comment is not a comment of the given event. Ex:
+
+   ```{'error': 'There is no comment with given ID'}```
 # Answer
 ## Get Answers
 `GET /api/v1.0/<int:post_id>/comments/<int:comment_id>/answers`
