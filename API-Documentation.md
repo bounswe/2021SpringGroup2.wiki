@@ -174,7 +174,7 @@ API Endpoints
   * 200: Search successful.
   * 404: Not found.
 
-## Get Users by ID
+## Get User by ID
 
 `GET '/api/v1.0/users/<string: userid>'`
 
