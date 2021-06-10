@@ -173,6 +173,7 @@ API Endpoints
 * Response Messages
   * 200: Search successful.
   * 201: Creation of post successful.
+  * 400: Bad request.
   * 404: Not found.
 
 ## Get User by ID
