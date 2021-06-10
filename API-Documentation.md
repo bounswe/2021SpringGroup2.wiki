@@ -663,6 +663,29 @@ API Endpoints
   * 404: Not found 
 
 # Block
+## Post Block
+
+`POST /api/v1.0/<id:user_id>/blocked-users`
+
+* Definition: It posts the blocked IDs of the user and adds the blocked IDs to the database.
+
+* Example Response Value
+    ```javascript
+    {
+        "blocked_id":2,
+        "blocking_id":1
+    }
+    ```
+   
+* Parameters
+    | Parameter | Description | Parameter Type | Data Type | 
+    | :---: | :---: | :---: | :---: |
+    | user_id | Id of blocked user | Body | Integer |
+* Response Messages
+  * 201: Successful
+  * 404: Not found 
+
+
 # Notification
 ## Post Notification
 `POST /api/v1.0/notification`
