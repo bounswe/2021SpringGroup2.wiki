@@ -668,3 +668,28 @@ API Endpoints
 * Response Messages
   * 201: Created
   * 404: Not found 
+
+## Get Notification
+`GET /api/v1.0/notification`
+* Definition: It gets notifications of a user by looking his/her user_id and return notifications.
+
+* Example Response Value
+```javascript
+     {
+            "ID": 54, 
+            "date": "12.02.2030", 
+            "description": "", 
+            "isRead": True, 
+            "recipientID": 4, 
+            
+        }
+```        
+    
+    
+* Parameters
+    | Parameter | Description | Parameter Type | Data Type | 
+    | :---: | :---: | :---: | :---: |
+    | user_id | Id of a user | Query | Integer |
+
+* Response Messages
+  * 200: Successful
