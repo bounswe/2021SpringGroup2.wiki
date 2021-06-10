@@ -346,6 +346,38 @@ Since all parameters are query parameters, they are converted to string when req
   * 200: Sucessful
   * 404: Requested event not found
 
+## Post Event
+`POST /api/v1.0/events`
+* Definition: It posts an event with necessary information: title, date, time, type of sport and player capacity, and with optional information: content, age group, spectator capacity, players, spectators, skill level and address as coordinates. 
+* Example Response Value
+    ```javascript
+    {
+        "event":{
+            "ownerID":"1",
+            "postID":"1",
+            "content":"Kickbox sparring training",
+            "title":"Group kickbox training",
+            "creationDate":"2021-05-06 00:00:00",
+            "location":"Hisarustu",
+            "eventDate":"2022-01-01",
+            "eventHours":"02:00:00",
+            "eventSport":"Kickbox",
+            "eventAgeGroup":"None",
+            "eventPlayerCapacity":"10",
+            "eventSpectatorCapacity":"5",
+            "eventPlayers":"None",
+            "eventSpectators":"None",
+            "eventSkillLevel":"Intremediate",
+   }
+    ```
+
+* Parameters
+  * None
+
+* Response Messages
+  * 201: Post successful.
+  * 400: Event details not sufficient for proceeding.
+
 ## Get Weather
 'GET /api/v1.0/weather/<string:city>/<int:year>/<int:month>/<int:day>'
 * Definition: It gets data from a third party API by looking city, year, month and day and selects some elements of this data. 
