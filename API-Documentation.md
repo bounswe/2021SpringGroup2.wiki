@@ -121,7 +121,7 @@ API Endpoints
 * [User API](#User)
     * [Get User](#Get-User)
 * [Event API](#Event)
-    * [Get Events](#Get-Event)
+    * [Get Events](#Get-Events)
     * [Get Event by ID](#Get-Event-by-ID)
 * [Spectator API](#Spectator)
     * [Get Spectator](#Get-Spectator)
@@ -255,6 +255,8 @@ API Endpoints
 ## Get Events
 `GET /api/v1.0/events`
 * Definition: This method implements a search mechanism for events. It takes several filter parameters and returns the list of events that satisfy these filters. All filters are optional except the location filter, which is used to filter the events that are in the given radius of the given location. Location can be either given as an address string, which is converted into coordinates using Geocoding API of Google or it can be calculated from the IP address of the user, which is converted to coordinates using Geolocation API of Google.
+* Example GET Request
+```http://127.0.0.1:5000/api/v1.0/events?ip=false&radius=300&empty=true&search=Everyone&ageGroup=20,30&dateBegin=06/06/2021 13:00:00&dateEnd=20/06/2021 15:00:00&skillLevel=Beginner&address=Boğaziçi Üniversitesi&orderby=title&order=desc&sport=Football```
 * Example Response Value
     ```javascript
     [
@@ -287,19 +289,17 @@ API Endpoints
     | radius | Radius to find nearby events, unit is kilometers. Must be given. | Query | Integer |
     | empty | Whether or not show the full events. Full events are not displayed if empty is "true", are displayed if "false" | Query | String |
     | sport | Sport type of searched events. Only the events with the given sport type are displayed. | Query | String |
-    | skillLevel | Skill level of the searched events. It is an enumeration of "Beginner", "Pre-intermediate", "Intermediate", "Advanced" and "Expert". Other values are not accepted. | Query | String |
+    | skillLevel | Skill level of the searched events. It is an enumeration of "Beginner", "Preintermediate", "Intermediate", "Advanced" and "Expert". Other values are not accepted. | Query | String |
     | search | Keyword to be searched in the title and description of the events. Only those events that contains the keyword are displayed. | Query | String |
-    | ageGroup | A tuple containing the lower and upper bounds of the age group of events. Both bounds are inclusive. | Query | Integer Tuple |
-    | dateBegin | A datetime object with format "%d/%m/%Y %H:%M:%S". Must be given together with dateEnd to filter the events that will take place between two dates. | Query | Datetime |
+    | ageGroup | A tuple containing the lower and upper bounds of the age group of events. Both bounds are inclusive. Tuple is given without paranthesis, e.g. 20,30 | Query | Integer Tuple |
+    | dateBegin | A datetime object with format "%d/%m/%Y %H:%M:%S". Must be given together with dateEnd to filter the events that will take place between two dates. Events are filtered with respect to date and time separately. For example, when 06/06/2021 13:00:00 and 20/06/2021 15:00:00 are given as dateBegin and dateEnd, filtered events will take place in between 13:00:00 and 15:00:00, 07/06/2021 12:00:00 would not be returned for this query, even though its date is between the given dates. | Query | Datetime |
     | dateEnd | A datetime object with format "%d/%m/%Y %H:%M:%S". Must be given together with dateBegin. | Query | Datetime |
-
-
+Since all parameters are query parameters, they are converted to string when request is sent.
 
 * Response Messages
   * 200: Search is successful
   * 404: Address could not be converted into coordinates
   * 400: Search parameters are incorrect, due to either missing parameters or type mismatch.
-
 
 ## Get Event by ID
 `GET /api/v1.0/events/<int:event_id>`
