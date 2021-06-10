@@ -113,3 +113,16 @@
 ### Task: Team Meeting (2 Hours)
 * We reviewed what we have done so far. And we found new APIs because first time we didn't understand that each of us should implement both a get and a post method.
 
+## WEEK 11
+
+### Task: Creating post_user Function
+* I have implemented post_user function which posts a user and returns it. It takes user_id as parameter. 
+
+### Task: Creating get_notification Function
+* I have implemented get_notification function which gets notifications of a user looking by its user_id and returns notifications.
+
+### Task: Explaining Frontend Tables in API Documentation Page
+* We (with Doğukan Akar) explained frontend tables in wiki page. 
+
+### Task: Explaining get_players, post_user, get_weather and get_notification APIs in API Documentation Page
+* I have explained these APIs in wiki page. (Definition, Example Response Value, Parameters and Response Messages).
