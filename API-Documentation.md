@@ -413,7 +413,7 @@ API Endpoints
         "last_name" = "akyel"
         "biography" = "from Izmir"
         "birth_year" = 1977
-        "avatar" = "yellow"
+        "avatar" = "yellow.png"
         "location" = "Istanbul"
         "fav_sport_1" = "football"
         "fav_sport_2" = "voleyball"
