@@ -123,6 +123,7 @@ API Endpoints
 * [Event API](#Event)
     * [Get Events](#Get-Events)
     * [Get Event by ID](#Get-Event-by-ID)
+    * [Post Event](#Post-Event)
 * [Spectator API](#Spectator)
     * [Get Spectator](#Get-Spectator)
 * [Player API](#Player)
