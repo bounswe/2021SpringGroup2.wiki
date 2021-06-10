@@ -211,6 +211,42 @@ API Endpoints
   * 200: Search successful.
   * 404: Not found.
 
+## Post User
+
+'POST /api/v1.0/users'
+
+* Definition: This method is for addinf a user. It returns the user.
+
+* Example Response Value:
+    ```javascript
+    {
+          "user_id" : 43525335646,
+          "nickname" = "headscef",
+          "first_name" = "cansu",
+          "last_name" = "suyol",
+          "biography" = "writer",
+          "birth_year" = "1987",
+          "avatar" = "soul.png",
+          "location" = "Bursa",
+          "fav_sport_1" = "football",
+          "fav_sport_2" = "soccer",
+          "fav_sport_3" = "basketball",
+          "badge_1" = "",
+          "badge_2" = "",
+          "badge_3" = "",
+          "privacy" = false
+    }
+    ```
+    ```
+* Parameters
+    | Parameter | Description | Parameter Type | Data Type | 
+    | :---: | :---: | :---: | :---: |
+    | user_id | id of a user | Query | Biginteger |
+
+* Response Messages
+  * 201: Successful.
+  * 400: Not found.
+
 
 # Event
 ## Get Events
