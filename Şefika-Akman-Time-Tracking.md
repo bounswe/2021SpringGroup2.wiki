@@ -79,7 +79,7 @@
 ### Task: Customer Meeting (1 Hour)
 * We had a meeting with TA, reviewed what we have done for now, sequence diagrams, class diagram and use case diagram. Asked questions to TA and got feedback.
 
-## _WEEK 7 (03.05.2021 - 09.05.2021)
+## _WEEK 7 (03.05.2021 - 09.05.2021)_
 
 ### Task: Team Meeting (1.5 Hour) 
 * We shared work about milestone.
@@ -94,10 +94,10 @@
 ### Preparing Milestone Report (About 3.5 hours)
 * We prepared milestone report 1. I contributed tools and processes part and also edited several parts of resport.
 
-## WEEK 8 (10.05.2021 - 16.05.2021)
+## _WEEK 8 (10.05.2021 - 16.05.2021)_
 * This week is empty because it is spring break.
 
-## WEEK 9 (17.05.2021 - 23.05.2021)
+## _WEEK 9 (17.05.2021 - 23.05.2021)_
 
 ### Task: Team Meeting (1.5 Hour)
 * We talked about API implementation. We found which APIs we should implement and share them.
@@ -105,7 +105,7 @@
 ### Task: Creating get_players Function
 * I have implemented get_players function which returns players of an event.
 
-## WEEK 10 (24.05.2021 - 30.05.2021)
+## _WEEK 10 (24.05.2021 - 30.05.2021)_
 
 ### Task: Creating get_weather Function
 * I have implemented get_weather function which uses an API to get parameters. It returns the weather conditions for an event looking by its location.
@@ -113,7 +113,7 @@
 ### Task: Team Meeting (2 Hours)
 * We reviewed what we have done so far. And we found new APIs because first time we didn't understand that each of us should implement both a get and a post method.
 
-## WEEK 11
+## _WEEK 11_
 
 ### Task: Creating post_user Function
 * I have implemented post_user function which posts a user and returns it. It takes user_id as parameter. 
