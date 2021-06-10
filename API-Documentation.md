@@ -140,15 +140,31 @@ API Endpoints
 
 
 # User
-## Get User
+## Get Users
 
 `GET '/api/v1.0/users/'`
 
-* Definition: It returns the users. This is an overrided function that one returns all of the users, and the other returns only the user that has the specified nickname.
+* Definition: It returns all the users. 
 
 * Example Response Value:
     ```javascript
     {
+         "user_id" : 92581736
+         "nickname" = "oduncubaba"
+         "first_name" = "keramettin"
+         "last_name" = "tosuncuklar"
+         "biography" = "Born, living. Not died yet"
+         "birth_year" = "1923"
+         "avatar" = "image.png"
+         "location" = "cave"
+         "fav_sport_1" = "football"
+         "fav_sport_2" = "soccer"
+         "fav_sport_3" = "ayaktopu"
+         "badge_1" = "Woodie"
+         "badge_2" = "best player eu"
+         "badge_3" = "oldest guy in eu"
+         "privacy" = Yes
+         "country" = "not known"
     }
     ```
 
@@ -156,13 +172,31 @@ API Endpoints
   * 200: Search successful.
   * 404: Not found.
 
-`GET '/api/v1.0/users/<string: nickname>'`
+## Get Users by ID
 
-* Definition: Returns the user according to the given nickname.
+`GET '/api/v1.0/users/<string: userid>'`
+
+* Definition: Returns the user according to the given user ID.
 
 * Example Response Value:
     ```javascript
     {
+         "user_id" : 92581736
+         "nickname" = "oduncubaba"
+         "first_name" = "keramettin"
+         "last_name" = "tosuncuklar"
+         "biography" = "Born, living. Not died yet"
+         "birth_year" = "1923"
+         "avatar" = "image.png"
+         "location" = "cave"
+         "fav_sport_1" = "football"
+         "fav_sport_2" = "soccer"
+         "fav_sport_3" = "ayaktopu"
+         "badge_1" = "Woodie"
+         "badge_2" = "best player eu"
+         "badge_3" = "oldest guy in eu"
+         "privacy" = Yes
+         "country" = "not known"
     }
     ```
 * Parameters
