@@ -128,6 +128,9 @@ API Endpoints
 * [Player API](#Player)
     * [Apply As Player](#Apply-As-Player)
 * [Comment API](#Comment)
+    * [Get Comments](#Get-Comments)
+    * [Post Comment](#Post-Comment)
+    * [Get Comment by ID](#Get-Comment-By-ID)
 * [Answer API](#Answer)
     * [Get Answers](#Get-answers)
     * [Post Answer](#post-answer)
@@ -492,7 +495,53 @@ Since all parameters are query parameters, they are converted to string when req
 * Response Messages
   * 200: successful
   * 404: Not found
+## Post Comment
+`POST /api/v1.0/events/<int:event_id>/comments`
+* Definition: This method takes an event_id as a path parameter, user_id and comment as post parameters and adds the given comment to database. First,
+event_id and user_id is checked to ensure that there is a post and a user with given id's. If this check is satisfied, comment is added to database and it is returned as a json object.
+* Example Response Value
+```javascript
+{
+    "comment": "Was a very good match, thanks!",
+    "commentDate": "10/06/2021 17:44:28",
+    "ownerID": "1",
+    "postID": 1
+}
+```
+* Parameters
+    | Parameter | Description | Parameter Type | Data Type | 
+    | :---: | :---: | :---: | :---: |
+    | event_id | Id of an event post | Path | Integer |
+    | user_id | Id of a user | Body | Integer |
+    | comment | Comment String | Body | String |
+* Response Messages
+* 201: If the comment was posted successfully.
+* 404: If the either event_id or user_id is invalid.
+## Get Comment By ID
+`GET /api/v1.0/events/<int:post_id>/comments/<int:comment_id>`
+* Definition: This method takes event_id and comment_id parameters from the path, and returns the comment associated with these ID's. It applies three checks for the parameters, it checks if the event_id and comment_id are valid ID's associated with some event and comment. Also, it checks if the comment is a comment of the given event. If so, comment is returned as a json object.
+* Example GET Request
 
+```javascript
+api/v1.0/events/1/comments/2```
+* Example Response Value
+```javascript
+{
+    "comment": "Was a nice match.",
+    "commentDate": "2021-09-06 22:46:46",
+    "commentID": "2",
+    "ownerID": "1",
+    "postID": "1"
+}
+```
+* Parameters
+    | Parameter | Description | Parameter Type | Data Type | 
+    | :---: | :---: | :---: | :---: |
+    | event_id | Id of an event post | Body | Integer |
+    | comment_id | Id of the comment of post | Body | Integer |
+* Response Messages
+* 200: If the comment was fetched successfully.
+* 404: If event_id or comment_id is invalid, or the comment is not a comment of the given event.
 # Answer
 ## Get Answers
 `GET /api/v1.0/<int:post_id>/comments/<int:comment_id>/answers`
