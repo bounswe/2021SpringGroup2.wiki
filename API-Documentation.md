@@ -141,6 +141,8 @@ API Endpoints
     * [Get Followers](#Get-Followers)
     * [Follow User](#Follow-User)
 * [Block API](#Block)
+    * [Post Block](#Post-Block)
+    * [Get Blocked Users](#Get-Blocked-Users)
 * [Notification API](#Notification)
 
 
@@ -839,6 +841,27 @@ event_id and user_id is checked to ensure that there is a post and a user with g
 * Response Messages
   * 201: Successful
   * 404: Not found 
+
+## Get Blocked Users
+
+`GET /api/v1.0/users/<int:user_id>/blocked-users`
+
+* Definition: Returns the ID's of blocked user by the user having the given ID.
+
+* Example Response Value
+    ```javascript
+    {
+        "blocked_id":2,
+        "blocking_id":1
+    }
+    ```
+   
+* Parameters
+    | Parameter | Description | Parameter Type | Data Type | 
+    | :---: | :---: | :---: | :---: |
+    | user_id | ID of blocking user | Body | Integer |
+* Response Messages
+  * 200: Successful
 
 
 # Notification
