@@ -256,7 +256,8 @@ API Endpoints
 `GET /api/v1.0/events`
 * Definition: This method implements a search mechanism for events. It takes several filter parameters and returns the list of events that satisfy these filters. All filters are optional except the location filter, which is used to filter the events that are in the given radius of the given location. Location can be either given as an address string, which is converted into coordinates using Geocoding API of Google or it can be calculated from the IP address of the user, which is converted to coordinates using Geolocation API of Google.
 * Example GET Request
-```http://127.0.0.1:5000/api/v1.0/events?ip=false&radius=300&empty=true&search=Everyone&ageGroup=20,30&dateBegin=06/06/2021 13:00:00&dateEnd=20/06/2021 15:00:00&skillLevel=Beginner&address=Boğaziçi Üniversitesi&orderby=title&order=desc&sport=Football```
+
+```/api/v1.0/events?ip=false&radius=300&empty=true&search=Everyone&ageGroup=20,30&dateBegin=06/06/2021 13:00:00&dateEnd=20/06/2021 15:00:00&skillLevel=Beginner&address=Boğaziçi Üniversitesi&orderby=title&order=desc&sport=Football```
 * Example Response Value
     ```javascript
     [
