@@ -53,6 +53,8 @@ Definition: This page is for searching and listing equipment posts.
 
 API Endpoints
 * `/api/v1.0/equipments GET`
+* `/api/v1.0/search-equipment-type/<string:equipmentType> GET`
+* `/api/v1.0/search-equipment-location/<string:location> GET`
 
 ## Equipment Page
 
@@ -594,6 +596,63 @@ API Endpoints
   * 200: Successful
   * 500: Internal Server Error
 
+## Equipment Search
+
+`GET /api/v1.0/search-equipment-type/<string:equipmentType>`
+
+* Definition: It searches the equipment that has the specific equipment type and returns that equipment's attributes.
+
+* Example Response Value
+    ```javascript
+    {
+        "equipments": {
+            "content": "I have a pair of shoes in good condition that i want to sell.", 
+            "equipment type": "Shoes", 
+            "equipmentId": 2, 
+            "link": "letgo.com/245323", 
+            "ownerId": 1, 
+            "title": "Tennis rackets for sale!", 
+            "website name": "letgo",
+            "location": "Istanbul"
+
+        }
+    }
+    ```
+* Parameters
+    | Parameter | Description | Parameter Type | Data Type | 
+    | :---: | :---: | :---: | :---: |
+    | equipmentType | Type of an equipment | Body | String |
+* Response Messages
+  * 200: Successful
+  * 404: Not found
+
+`GET /api/v1.0/search-equipment-location/<string:location>`
+
+* Definition: It searches the equipment according to equipment location and returns that equipment's attributes.
+
+* Example Response Value
+    ```javascript
+    {
+        "equipments": {
+            "content": "I have a pair of shoes in good condition that i want to sell.", 
+            "equipment type": "Shoes", 
+            "equipmentId": 2, 
+            "link": "letgo.com/245323", 
+            "ownerId": 1, 
+            "title": "Tennis rackets for sale!", 
+            "website name": "letgo"
+            "location": "Ankara"
+        }
+    }
+    ```
+* Parameters
+    | Parameter | Description | Parameter Type | Data Type | 
+    | :---: | :---: | :---: | :---: |
+    | location | Location of an equipment | Body | String |
+* Response Messages
+  * 200: Successful
+  * 404: Not found
+
 ## Post Equipment
 
 `POST '/api/v1.0/equipments'`
@@ -610,6 +669,7 @@ API Endpoints
             "ownerId": 1, 
             "title": "Tennis rackets for sale!", 
             "website name": "letgo"
+            "location": "Istanbul"
     }
     ```
 
