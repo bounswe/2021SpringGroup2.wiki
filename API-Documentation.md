@@ -475,7 +475,7 @@ Since all parameters are query parameters, they are converted to string when req
   * 404: Not found
 
 # Comment 
-## Get Comment
+## Get Comments
 `GET /api/v1.0/events/<id:event_id>/comments
 
 * Definition: This method takes a parameter post id and looks to the comment table in the database if there is a comment with the given ID. If there is no comment with the given ID it returns error 404 with an error message **There is no comment with this postid**. If there is a comment with given ID it returns success code with the content of the comment
