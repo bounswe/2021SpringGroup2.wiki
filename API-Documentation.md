@@ -425,6 +425,29 @@ Since all parameters are query parameters, they are converted to string when req
 * Response Messages
   * 500: Internal server error
 
+## Get Sport Types
+`GET /api/v1.0/sportTypes`
+
+* Author: [Doğukan Akar](https://github.com/CenekSanzak)
+
+* Definition: It returns a list of sport types with their description, name and icon. It would help user when creating a post. It uses Decathlon's REST API.
+
+* Example Response Value
+    ```javascript
+    [
+
+        {
+            description: "Recreational and touring activity, but also a very… Will you have enough power for the final sprint?", 
+            icon: "https://sports-api-production.s3.amazonaws.com/uploads/sport/icon/282/282.svg", 
+            name: "Road cycling"
+        }
+    ]
+    ```
+
+* Response Messages
+  * 200: Successful
+
+
 # Spectator
 ## Post Spectator
 `POST /api/v1.0/events/<int:event_id>/spectators`
