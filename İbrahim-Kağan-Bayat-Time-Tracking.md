@@ -61,15 +61,15 @@ as spectator . (20 minute) (Design)
 
 ## Week 6 (9.05-12.06) API, Practice-App
 
-* Making research about backend, frontend, flask, docker and watching videos related to these topics. I looked at the example codes given in the Moodle and tried to work my first basic API.  When we start working on this project. I don't know aything about this topics and API. Actually I think that I spent more than 12 hours to learn them. ( More than 12 hours, Research)
+* Making research about git, backend, frontend, flask, docker and watching videos related to these topics. I looked at the example codes given in the Moodle and tried to work my first basic API.  When we start working on this project. I don't know aything about this topics and API. Actually I think that I spent more than 12 hours to learn them. ( More than 12 hours, Research)
 
 * We made many meetings in discord, I think that we are always in discord from 3 June to 10 June, and we will meet again in 11 and 12 june to prepare our group milestone report. (10 hours for meetings, Meeting).
 
 * I prepared my individual milestone report in Latex. It was very hard with a lot of pictures. (8 hours, Documentation)
 
-* Running with the docker and database system, and writing an API with database system was very hard for me. Installing and starting to work on the docker took at least 6 hours for me. (6 hour) (Setup)
+* Running with the docker and database system, and writing an API with database system was very hard for me. Installing and starting to work on the docker, sqlalchemy, flask took at least 6 hours for me. (6 hour) (Setup)
 
-* Writing postspector and getcomments method with database system was my main objective. Because I don't have any experince before, I can easily say that these two function took my at least one day. (24 hour) (Implementation)
+* Writing postspector and getcomments method with database system was my main objective. I had used the third party api [(https://pipl.ir/v1/getPerson)](https://pipl.ir/v1/getPerson). Actually, firstly I searched an API and used [https://openweathermap.org/](https://openweathermap.org/) ,but my friends said that it should be related to post spectator. First I wrote my code without database, I am simply posting spectators to a list. Then I adjusted it to our database system. I used Postman for testing my functions. Because I don't have any experieence before, I can easily say that these two function took my at least one day. (24 hour) (Implementation)
 
 * I made some research on unit tests and watched videos to see example unit tests. I wrote my basic function and unit test for them. Because I wrote unit test for the first time it takes a lot of time for me. (6 hours) ( Implementation, Research)
 
