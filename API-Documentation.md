@@ -642,7 +642,7 @@ event_id and user_id is checked to ensure that there is a post and a user with g
     | post_id | Id of an event post | Path | Integer |
     | comment_id | Id of the comment of post | Path | Integer |
     | owner_id | Id of the user who own the answer | Body | Integer |
-    | answer | Content of the answer | Path | string |
+    | answer | Content of the answer | Body | string |
 * Response Messages
   * 200: Successful
   * 404: Not found
