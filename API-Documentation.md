@@ -641,6 +641,8 @@ event_id and user_id is checked to ensure that there is a post and a user with g
 ## Post Answer
 `POST /api/v1.0/<int:post_id>/comments/<int:comment_id>/answers`
 
+* Author: [Doğukan Akar](https://github.com/CenekSanzak)
+
 * Definition: It gets a post id and a comment id as path parameters and comment and answer as request body. Firstly it checks if post, comment and user with given ids are existing in database, aborts 404 error if they are not. It posts the answer to the database and it returns a json that includes success status and id of the answer.
 
 * Example Response Value
