@@ -125,6 +125,34 @@ I also opened and closed some issues and modified the labels of the issues. Howe
 **Type of Work:** Enhancement  
 **Details:** Last week I got some feedback from our TA about my sequence diagrams. I modified my diagrams according to the feedback. I also modified some of my mockups, I added previous page buttons.  
 
+## API Implementation - Week 1
+### Task: Attending the team meeeting  
+**Duration:** 2 Hours  
+**Type of Work:** Meeting    
+**Details:** I attended the team meeting where we distributed API methods to team members. I shared my ideas about possible API methods and was assigned event get method.
+### Task: Studying Flask&API  
+**Duration:** 4 Hours  
+**Type of Work:** Study    
+**Details:** I studied Flask by watching some Youtube videos and going over our instructor's example codes.  
+### Task:   
+**Duration:** 4 Hours   
+**Type of Work:** Implementation   
+**Details:**  I implemented an initial version of event search method. In this version, there were limited number of filters and I was not using database queries to apply filters. Essential idea of the initial version was to get familiar with the Google Maps API. I also focused on getting nearby events functionality, for which I used a Python version of Haversine distance calculation.
+## API Implementation - Week 2
+### Task: Attending the team meeeting  
+**Duration:** 2 Hours  
+**Type of Work:** Meeting    
+**Details:** I shared my implementation with other team members and got their feedback. Also explained some core concepts I applied in my implementation to
+### Task: Setting up database structure 
+**Duration:** 3 Hours  
+**Type of Work:** Implementation    
+**Details:** After we decided that we are going to use PostgreSQL with the some of the database tables we defined in the class diagram, I installed and set up PostgreSQL in my local system. Then, I implemented the table initialization code for the post and eventpost tables, which uses SQLAlchemy to connect to PostgreSQL server.
+### Task: Improving my API method
+**Duration:** 4 Hours   
+**Type of Work:** Implementation   
+**Details:**  I implemented the more complex version of event search method. I defined several more filters and used SQLAlchemy to use database queries to apply filters. I also started to use Geolocation API in addition to Geocoding API of Google to provide address identification from IP address. Implementation of filters took me a lot of time since I was using complex column types in the eventpost table, which are hard to manipulate using SQLAlchemy, since SQLAlchemy is more useful for simple queries. For example, I had to convert my Haversine distance code to PostgreSQL function, otherwise I couldn't use SQLAlchemy to filter nearby events.
+
+
 
 
 
