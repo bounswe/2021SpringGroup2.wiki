@@ -59,4 +59,19 @@ as spectator . (20 minute) (Design)
 
 * 9 May : Discord meeting with all team members to complete milestone report. (3 hour, Meeting)
 
+## Week 6 (9.05-12.06) API, Practice-App
+
+* Making research about backend, frontend, flask, docker and watching videos related to these topics. I looked at the example codes given in the Moodle and tried to work my first basic API.  When we start working on this project. I don't know aything about this topics and API. Actually I think that I spent more than 12 hours to learn them. ( More than 12 hours, Research)
+
+* We made many meetings in discord, I think that we are always in discord from 3 June to 10 June, and we will meet again in 11 and 12 june to prepare our group milestone report. (10 hours for meetings, Meeting).
+
+* I prepared my individual milestone report in Latex. It was very hard with a lot of pictures. (8 hours, Documentation)
+
+* Running with the docker and database system, and writing an API with database system was very hard for me. Installing and starting to work on the docker took at least 6 hours for me. (6 hour) (Setup)
+
+* Writing postspector and getcomments method with database system was my main objective. Because I don't have any experince before, I can easily say that these two function took my at least one day. (24 hour) (Implementation)
+
+* I made some research on unit tests and watched videos to see example unit tests. I wrote my basic function and unit test for them. Because I wrote unit test for the first time it takes a lot of time for me. (6 hours) ( Implementation, Research)
+
+* Reviewing pull requests and making changes according to given feedbacks to my pull requests. ( 8 hours) (Implementation, code review)
 
