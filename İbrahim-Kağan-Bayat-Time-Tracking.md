@@ -75,3 +75,4 @@ as spectator . (20 minute) (Design)
 
 * Reviewing pull requests and making changes according to given feedbacks to my pull requests. ( 8 hours) (Implementation, code review)
 
+* Clearly I can say that these two weeks are the toughest weeks in my university life. I met with a lot of things for the first time, and I think I learnt many new things while working on this project.
