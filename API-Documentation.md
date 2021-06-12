@@ -146,6 +146,7 @@ API Endpoints
     * [Post Block](#Post-Block)
     * [Get Blocked Users](#Get-Blocked-Users)
 * [Notification API](#Notification)
+    * [Post Notification](#post-notification)
 
 
 
