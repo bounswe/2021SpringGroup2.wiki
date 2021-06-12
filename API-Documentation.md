@@ -460,6 +460,8 @@ Since all parameters are query parameters, they are converted to string when req
 
 * Definition: It gets the id of an event as request parameter and returns a list of ids of spectators of the event.
 
+* Author: [Doğukan Akar](https://github.com/CenekSanzak)
+
 * Example Response Value
     ```javascript
     {
@@ -616,6 +618,8 @@ event_id and user_id is checked to ensure that there is a post and a user with g
 # Answer
 ## Get Answers
 `GET /api/v1.0/<int:post_id>/comments/<int:comment_id>/answers`
+
+* Author: [Doğukan Akar](https://github.com/CenekSanzak)
 
 * Definition: It gets a post id and a comment id as path parameters. Firstly it checks if post and comment with given ids are existing in database, aborts 404 error if they are not. It returns a json that includes comment id and a list of answers. Answer contains the answer text, answer id and id of the user who writed the answer.
 
