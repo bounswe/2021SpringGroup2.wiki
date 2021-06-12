@@ -134,7 +134,7 @@ I also opened and closed some issues and modified the labels of the issues. Howe
 **Duration:** 4 Hours  
 **Type of Work:** Study    
 **Details:** I studied Flask by watching some Youtube videos and going over our instructor's example codes.  
-### Task:   
+### Task: Implementation of get method for events  
 **Duration:** 4 Hours   
 **Type of Work:** Implementation   
 **Details:**  I implemented an initial version of event search method. In this version, there were limited number of filters and I was not using database queries to apply filters. Essential idea of the initial version was to get familiar with the Google Maps API. I also focused on getting nearby events functionality, for which I used a Python version of Haversine distance calculation.
