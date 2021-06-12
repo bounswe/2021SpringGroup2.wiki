@@ -427,6 +427,8 @@ Since all parameters are query parameters, they are converted to string when req
 ## Post Spectator
 `POST /api/v1.0/events/<int:event_id>/spectators`
 
+* Author: [İbrahim Kağan Bayat](https://github.com/ibrahimbayat)
+
 * Definition: This method takes a parameter event id for a user to apply to this event, also this method takes another parameter as body which is the user id  of the spectator. Method checks if there is an event exist with the given parameter. If there is no event with given parameter it returns an error. Functions checks if there is a user with given user id. If user exists, function adds it to the spectator list of the event. If user doesn't exists, a random user will be generated with a third party api and added to both user table and spectator list of the given event.
 
 * Example Response Value
