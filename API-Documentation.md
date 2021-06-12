@@ -376,7 +376,24 @@ Since all parameters are query parameters, they are converted to string when req
     ```
 
 * Parameters
-  * None
+    | Parameter | Description | Parameter Type | Data Type | 
+    | :---: | :---: | :---: | :---: |
+    | ownerID | ID of the owner of event | Body | Integer |
+    | content | ID of the owner of event | Body | String |
+    | title | Title of event | Body | String |
+    | creationDate | Creation date of event post | Body | DateTime |
+    | location | Location of event | Body | String |
+    | eventDate | Date of event | Body | Date |
+    | eventHours | How many hours the event will take | Body | Time |
+    | eventSport | The sport that event is associated with | Body | String |
+    | eventAgeGroup | Target age group of event | Body | Integer Tuple |
+    | eventPlayerCapacity | Player capacity of event | Body | Integer |
+    | eventSpectatorCapacity | Spectator capacity of event | Body | Integer |
+    | eventPlayers | List of player users | Body | Array of Integers |
+    | eventSpectators | List of spectator users | Body | Array of Integers |
+    | eventSkillLevel | Target skill level of event | Body | Enum |
+    | eventLatitude | Latitude of event location coordinates | Body | Float |
+    | eventLongitude | Longitude of event location coordinates | Body | Float |
 
 * Response Messages
   * 201: Post successful.
