@@ -137,6 +137,7 @@ API Endpoints
     * [Get Answers](#Get-answers)
     * [Post Answer](#post-answer)
 * [Equipment API](#Equipment)
+    * [Get Equipment by Id](#get-equipment-by-id)
     * [Get Equipment](#Get-Equipment)
 * [Follow API](#Follow)
     * [Get Followers](#Get-Followers)
