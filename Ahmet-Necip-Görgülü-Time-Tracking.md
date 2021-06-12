@@ -51,4 +51,13 @@
 * Taking meeting notes (30 minutes)(Documentation)
 * Researching 3rd party APIs I can use in my code(4 hours)(Research)
 * Implementing a functionality with the 3rd party API I found (1 hour 30 minutes)(Implementation)
-* Commiting my code to our development branch (30 minutes)(Organization)
+* Committing my code to our development branch (30 minutes)(Organization)
+## 1-7 June
+* Taking meeting notes (30 minutes)(Documentation)
+* Reworking my Get Equipment by Id function so it works with the database(1 hour)(Implementation)
+* Creating my Post Notification function (1 hour 30 minutes)(Implementation)
+* Creating pull requests for my code (30 minutes)(Documentation)
+* Implementing the requested changes from my pull requests. (30 minutes)(Implementation)
+* Writing a unit test for my 'results' helper function.(30 minutes)(Implementation)
+
+
