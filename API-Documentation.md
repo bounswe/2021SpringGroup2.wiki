@@ -669,7 +669,7 @@ event_id and user_id is checked to ensure that there is a post and a user with g
 ## Get Equipment By Id
 
 `GET /api/v1.0/equipment/<equipmentId>`
-
+* Author: [Ahmet Necip Görgülü](https://github.com/bounswe/2021SpringGroup2/wiki/Ahmet-Necip-G%C3%B6rg%C3%BCl%C3%BC)
 * Definition: It gets the equipmentId of an equipment as parameter and returns the equipment's attributes.
 
 * Example Response Value
@@ -887,6 +887,7 @@ event_id and user_id is checked to ensure that there is a post and a user with g
 # Notification
 ## Post Notification
 `POST /api/v1.0/notification`
+* Author: [Ahmet Necip Görgülü](https://github.com/bounswe/2021SpringGroup2/wiki/Ahmet-Necip-G%C3%B6rg%C3%BCl%C3%BC)
 * Definition: It checks if the recipientId is valid. If it is not it returns 404. If it is it inserts the new notification into the Notification database table.
 
 * Example Response Value
