@@ -826,6 +826,8 @@ event_id and user_id is checked to ensure that there is a post and a user with g
 
 `POST '/api/v1.0/equipments'`
 
+Author: [Mehmet Saraçoğlu](https://github.com/bounswe/2021SpringGroup2/wiki/Mehmet-Sara%C3%A7o%C4%9Flu)
+
 * Definition: It creates a new equipment post according to the given information.
 
 * Example Response Value:
@@ -841,6 +843,16 @@ event_id and user_id is checked to ensure that there is a post and a user with g
             "location": "Istanbul"
     }
     ```
+    | Parameter | Description | Parameter Type | Data Type | 
+    | :---: | :---: | :---: | :---: |
+    | content | user ID | Body | String |
+    | equipment_type | Type of the equipment | Body | String |
+    | equipmentId | ID of the equipment | Body | String |
+    | link | link of the website | Body | String |
+    | ownerId | ID of the owner | Body | String |
+    | title | title | Body | String |
+    | website_name | website name of the link | Body | String |
+    | location | location | Body | String |
 
 * Response Messages
   * 201: Created with Success
