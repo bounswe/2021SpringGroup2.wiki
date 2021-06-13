@@ -354,6 +354,9 @@ Since all parameters are query parameters, they are converted to string when req
 
 ## Post Event
 `POST /api/v1.0/events`
+
+* Author: [Bengisu Özaydın](https://github.com/supiket)
+
 * Definition: It posts an event with necessary information: title, date, time, type of sport and player capacity, and with optional information: content, age group, spectator capacity, players, spectators, skill level and address as coordinates. 
 * Example Response Value
     ```javascript
@@ -936,6 +939,8 @@ event_id and user_id is checked to ensure that there is a post and a user with g
 ## Get Blocked Users
 
 `GET /api/v1.0/users/<int:user_id>/blocked-users`
+
+* Author: [Bengisu Özaydın](https://github.com/supiket)
 
 * Definition: Returns the ID's of blocked user by the user having the given ID.
 
