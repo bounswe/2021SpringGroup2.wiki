@@ -251,7 +251,6 @@ API Endpoints
           "privacy" = false
     }
     ```
-    ```
 * Parameters
     | Parameter | Description | Parameter Type | Data Type | 
     | :---: | :---: | :---: | :---: |
