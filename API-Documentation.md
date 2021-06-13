@@ -252,6 +252,9 @@ API Endpoints
 # Event
 ## Get Events
 `GET /api/v1.0/events`
+
+* Author: [Berkay Döner](https://github.com/berkaydoner)
+
 * Definition: This method implements a search mechanism for events. It takes several filter parameters and returns the list of events that satisfy these filters. All filters are optional except the location filter, which is used to filter the events that are in the given radius of the given location. Location can be either given as an address string, which is converted into coordinates using Geocoding API of Google or it can be calculated from the IP address of the user, which is converted to coordinates using Geolocation API of Google.
 * Example GET Request
 
@@ -294,6 +297,8 @@ API Endpoints
     | dateBegin | A datetime object with format "%d/%m/%Y %H:%M:%S". Must be given together with dateEnd to filter the events that will take place between two dates. Events are filtered with respect to date and time separately. For example, when 06/06/2021 13:00:00 and 20/06/2021 15:00:00 are given as dateBegin and dateEnd, filtered events will take place in between 13:00:00 and 15:00:00, 07/06/2021 12:00:00 would not be returned for this query, even though its date is between the given dates. | Query | Datetime |
     | dateEnd | A datetime object with format "%d/%m/%Y %H:%M:%S". Must be given together with dateBegin. | Query | Datetime |
 Since all parameters are query parameters, they are converted to string when request is sent.
+    | orderby | Column name to sort the events. title, content, eventSport, location, eventSkillLevel, eventDate can be used for sorting. | Query | String |
+    | order | Direction of the sorting. Must be "asc" or "desc". "asc" results in ascending order and "desc" results in descending order. | Query | String |
 
 * Response Messages
   * 200: Search is successful, list of json objects are returned as above.
@@ -585,6 +590,9 @@ Since all parameters are query parameters, they are converted to string when req
   * 404: Not found
 ## Post Comment
 `POST /api/v1.0/events/<int:event_id>/comments`
+
+* Author: [Berkay Döner](https://github.com/berkaydoner)
+
 * Definition: This method takes an event_id as a path parameter, user_id and comment as post parameters and adds the given comment to database. First,
 event_id and user_id is checked to ensure that there is a post and a user with given id's. If this check is satisfied, comment is added to database and it is returned as a json object.
 * Example Response Value
@@ -611,6 +619,9 @@ event_id and user_id is checked to ensure that there is a post and a user with g
    ```{'error': 'There is no post with given ID'}```
 ## Get Comment By ID
 `GET /api/v1.0/events/<int:event_id>/comments/<int:comment_id>`
+
+* Author: [Berkay Döner](https://github.com/berkaydoner)
+
 * Definition: This method takes event_id and comment_id parameters from the path, and returns the comment associated with these ID's. It applies three checks for the parameters, it checks if the event_id and comment_id are valid ID's associated with some event and comment. Also, it checks if the comment is a comment of the given event. If so, comment is returned as a json object.
 * Example GET Request
 
