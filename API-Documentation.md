@@ -515,6 +515,7 @@ Since all parameters are query parameters, they are converted to string when req
 # Player
 ## Apply as Player
 `POST /api/v1.0/events/<int:event_id>/players`
+* Author: [Ege Can Kaya](https://github.com/ege-kaya)
 
 * Definition: It gets the ID of an event as request parameter and the ID of an applying user from the request body and adds that user to the list of players for that event. In the case of a non-existing user, a new randomly-generated user is created using a 3rd party API, randomAPI. This randomly-generated user is added to the database table for users and then added to the list of players for the event.
 
@@ -848,6 +849,8 @@ event_id and user_id is checked to ensure that there is a post and a user with g
 ## Get Followers
 
 `GET /api/v1.0/users/<id:user_id>/followers`
+
+* Author: [Ege Can Kaya](https://github.com/ege-kaya)
 
 * Definition: It gets the ID of a user as parameter and returns the followers of that user.
 
