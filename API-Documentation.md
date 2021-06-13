@@ -317,36 +317,39 @@ Since all parameters are query parameters, they are converted to string when req
 
 ## Get Event by ID
 `GET /api/v1.0/events/<int:event_id>`
+
+* Author: [Kerem Zaman](https://github.com/KeremZaman)
+
 * Definition: It returns all the event information, current number of daily coronavirus cases in the country of event owner and additional warning remarking risk status according to increase in number of daily cases for 3 days in a row.
 * Example Response Value
     ```javascript
     {
-        "covid_risk_status":false,
-        "current_cases":5287980,
-        "event":{
-            "content":"Deneme event",
-            "creationDate":"2021-06-07 00:00:00",
-            "eventAgeGroup":"None",
-            "eventDate":"2021-06-17",
-            "eventHours":"01:30:00",
-            "eventLatitude":"41.00744154814176",
-            "eventLongitude":"28.978475262044675",
-            "eventPlayerCapacity":"12",
-            "eventPlayers":"None",
-            "eventSkillLevel":"Beginner",
-            "eventSpectatorCapacity":5,
-            "eventSpectators":"None",
-            "eventSport":"football",
-            "location":"Etiler",
-            "ownerID":"1",
-            "postID":"1",
-            "title":"Deneme"
+   "covid_risk_status":false,
+   "current_cases":188762,
+   "event":{
+      "content":"Very funny event",
+      "creationDate":"2021-06-13 08:54:32.050785",
+      "eventAgeGroup":"[5, 10)",
+      "eventDate":"2021-06-13",
+      "eventHours":"13:00:00",
+      "eventLatitude":"39.95623",
+      "eventLongitude":"32.66393",
+      "eventPlayerCapacity":"2",
+      "eventPlayers":"[]",
+      "eventSkillLevel":"Beginner",
+      "eventSpectatorCapacity":"5",
+      "eventSpectators":"[]",
+      "eventSport":"Tennis",
+      "location":"Etiler",
+      "ownerID":"55",
+      "postID":"1",
+      "title":"Tennis Game for Everyone"
    }
     ```
 * Parameters
     | Parameter | Description | Parameter Type | Data Type | 
     | :---: | :---: | :---: | :---: |
-    | event_id | ID of the event of which the details requested | Query | Integer |
+    | event_id | ID of the event of which the details requested | Path | Integer |
 
 * Response Messages
   * 200: Sucessful
