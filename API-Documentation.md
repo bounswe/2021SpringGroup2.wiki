@@ -982,7 +982,9 @@ event_id and user_id is checked to ensure that there is a post and a user with g
 * Parameters
     | Parameter | Description | Parameter Type | Data Type | 
     | :---: | :---: | :---: | :---: |
-
+    |ID|ID of the notification|body|BigInteger|
+    |description|description of notification|body|String|
+    |recipientId|Id of the recipient|body|BigInteger|
 * Response Messages
   * 201: Created
   * 404: Not found 
