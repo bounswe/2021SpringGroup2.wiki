@@ -939,7 +939,9 @@ event_id and user_id is checked to ensure that there is a post and a user with g
 * Parameters
     | Parameter | Description | Parameter Type | Data Type | 
     | :---: | :---: | :---: | :---: |
-    | user_id | Id of blocked user | Body | Integer |
+    | user_id | Id of blocking user | Path | Integer |
+    | blocked_id | Id of blocked user | Body | Integer |
+    
 * Response Messages
   * 201: Successful
   * 404: Not found 
