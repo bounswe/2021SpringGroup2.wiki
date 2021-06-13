@@ -139,10 +139,14 @@ I also opened and closed some issues and modified the labels of the issues. Howe
 **Type of Work:** Implementation   
 **Details:**  I implemented an initial version of event search method. In this version, there were limited number of filters and I was not using database queries to apply filters. Essential idea of the initial version was to get familiar with the Google Maps API. I also focused on getting nearby events functionality, for which I used a Python version of Haversine distance calculation.
 ## API Implementation - Week 2
-### Task: Attending the team meeeting  
+### Task: Study Rest-API
+**Duration:** 1 Hour  
+**Type of Work:** Study    
+**Details:** I noticed that I did not know some API concepts. I decided to read some resources, particularly [this](https://stackoverflow.blog/2020/03/02/best-practices-for-rest-api-design/) article helped me a lot.
+### Task: Attending the team meeting  
 **Duration:** 2 Hours  
 **Type of Work:** Meeting    
-**Details:** I shared my implementation with other team members and got their feedback. Also explained some core concepts I applied in my implementation to
+**Details:** I shared my implementation with other team members and got their feedback. Also explained some core concepts I applied in my implementation.
 ### Task: Setting up database structure 
 **Duration:** 3 Hours  
 **Type of Work:** Implementation    
@@ -151,9 +155,64 @@ I also opened and closed some issues and modified the labels of the issues. Howe
 **Duration:** 4 Hours   
 **Type of Work:** Implementation   
 **Details:**  I implemented the more complex version of event search method. I defined several more filters and used SQLAlchemy to use database queries to apply filters. I also started to use Geolocation API in addition to Geocoding API of Google to provide address identification from IP address. Implementation of filters took me a lot of time since I was using complex column types in the eventpost table, which are hard to manipulate using SQLAlchemy, since SQLAlchemy is more useful for simple queries. For example, I had to convert my Haversine distance code to PostgreSQL function, otherwise I couldn't use SQLAlchemy to filter nearby events.
-
-
-
+## API Implementation - Week 3
+### Task: Attending the team meeting  
+**Duration:** 3 Hours  
+**Type of Work:** Meeting    
+**Details:** We organized a team meeting where we shared our progress with each other.
+### Task: Attending the TA meeting
+**Duration:** 2 Hours  
+**Type of Work:** Meeting    
+**Details:** We shared our code with our TA, got some feedback and discussed about unit tests. Our TA also told us to focus on documentation as it is very important.
+### Task: Attending the Docker PS session  
+**Duration:** 2 Hours  
+**Type of Work:** Meeting    
+**Details:** I attended the Docker PS meeting organized for the week. This meeting was very helpful to get more familiar with Docker. 
+### Task: API Documentation For Get Events
+**Duration:** 30 Minutes  
+**Type of Work:** Documentation      
+**Details:** After we decided that we were going to provide API documentation in the Github Wiki, I wrote the documentation for the get events method I implemented. I also wanted us to write API documentation using Flasgger; however, some team members were behind the expected progress; therefore, we went with the Wiki documentation only.
+### Task: Implementing the post comment method
+**Duration:** 1.5 Hour  
+**Type of Work:** Implementation    
+**Details:** I implemented the post method for comments. I used database queries from the start. Function itself was very basic compared to the get event search method I implemented earlier. However, post request was a little bit different than a get request, so it took me some time. I also opened up a pull request for the function after my implementation was done.
+### Task: Unit test study 
+**Duration:** 2 Hours  
+**Type of Work:** Study    
+**Details:** I did not understand unit tests in the lecture much. For very basic functionalities, they were very clear. However, I could not figure out how to develop unit tests for functionalities we developed that are linked to the database. I made a research about the topic, I have observed that there were some approaches to use Mock package of Python to mock databases. However, I did not use Mock in my unit tests after I talked to our instructor about the topic.
+## API Implementation - Week 4
+### Task: Attending team meetings  
+**Duration:** 4 Hours    
+**Type of Work:** Meeting  
+**Details:** We organized meetings for the implementation part of the assignment and the group report. In total, they took about 4 hours.  
+### Task: Implementing the get comment by id method  
+**Duration:** 1 Hour    
+**Type of Work:** Implementation      
+**Details:** I implemented the get method for individual comments. Function was basic and I was familiar with get requests by the time. Therefore, it did not take me a lot of time.  
+### Task: Unit test for event search  
+**Duration:** 2.5 Hours    
+**Type of Work:** Implementation  
+**Details:** After we decided that we were going to use a test database in out unit tests. I wrote some unit tests for the event search functionality. I wanted to test all the filters and the sorting option of the method. Therefore, I implemented a extensive unit test class that checks all the functionalities provided by the functions. Luckily, my method passed all the tests.   
+### Task: Unit test for posting comments  
+**Duration:** 1 Hour   
+**Type of Work:** Implementation  
+**Details:** I wrote unit tests that work on the test database, similar to the previous unit tests. These tests were much simpler as the method was; therefore they did not took me as much time as the other tests.  
+### Task: Unit test for getting comment by id  
+**Duration:** 1 Hour    
+**Type of Work:** Implementation  
+**Details:** I wrote unit tests that are similar to those for posting comments. This method had an additional check, so it was a little bit longer.  
+### Task: API Documentation for post comment and get comment by id  
+**Duration:** 1 Hour    
+**Type of Work:** Documentation  
+**Details:** After the two methods were complete and were passing the unit tests, I wrote the API documentation for these methods.  
+### Task: Contribute to M2 Group Report  
+**Duration:** 2 Hours   
+**Type of Work:** Documentation  
+**Details:** I helped copying the API documentation from our Github Wiki to the report and fixed some formatting issues. I also added Geolocation and Geocoding API parts, wrote my personal efforts and provided some explanation about the tools we used, Postman, PostgreSQL and Flask.
+### Task: M2 Individual Report  
+**Duration:** 7 Hours    
+**Type of Work:** Documentation  
+**Details:** I wrote my individual report over several days, which took me about 7 hours combined. I wrote a long report explaining all parts of my efforts in the assignment. I provided an executive summary, a learning progress, API codes and their explanations, sample requests, detailed list of my reviews and pull requests and issues.
 
 
 
