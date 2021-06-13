@@ -446,6 +446,7 @@ Since all parameters are query parameters, they are converted to string when req
     | day | day of date | Path | Integer |
 
 * Response Messages
+  * 200: Success
   * 500: Internal server error
 
 ## Get Sport Types
