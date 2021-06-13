@@ -26,6 +26,7 @@ Path for the API is http://3.19.67.188/api/v1.0/
     * [Post Event](#Post-Event)
     * [Get Weather](#Get-Weather)
     * [Get Sport Types](#Get-Sport-Types)
+    * [Get Players](#Get-Players)
 * [Spectator API](#Spectator)
     * [Post Spectator](#Post-Spectator)
     * [Get Spectator](#Get-Spectator)
