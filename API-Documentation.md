@@ -464,6 +464,27 @@ Since all parameters are query parameters, they are converted to string when req
 * Response Messages
   * 200: Successful
 
+## Get Players
+`GET /api/v1.0/events/<int:event_id>/players`
+
+* Author: [Şefika Akman](https://github.com/sseff)
+
+* Definition: It returns players of an event. 
+
+* Example Response Value
+    ```javascript
+    [
+
+        {
+            "event_id": 52,
+            "players": ""
+        }
+    ]
+    ```
+
+* Response Messages
+  * 200: Successful
+  * 404: Not found
 
 # Spectator
 ## Post Spectator
