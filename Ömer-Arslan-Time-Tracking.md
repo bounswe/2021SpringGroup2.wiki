@@ -74,16 +74,28 @@ deleted.(0.25 hours)
 
 
 # **Week 9** (17.05.2021 - 23.05.2021)
+### Task : Meeting with our team (1.5 hours)
+* Discussed about APIs and decided which ones to use in the practice-app.
+
+### Task : Created get equipment function (2.5 hours)
+* Created an endpoint that returns a randomly generated equipment using a third-party api ([randomapi](https://randomapi.com/))
 
 
 # **Week 10** (24.05.2021 - 30.05.2021)
+### Task : Meeting with our team (2 hours)
+* Discussed about the APIs we have created so far.
+* After the discussion in the PS, we decided to give everyone both get and post APIs to implement in the project.
 
+### Task : Creating Post Blocking API (2.5 hours)
+* Created an endpoint which posts the blocked IDs of the user and adds the blocked IDs to the database.
 
 # **Week 11** (31.05.2021 - 05.06.2021)
+### Task : Meeting with our team (2 hours)
+* Reviewed each other's APIs.
+* Found more APIs to be implemented and shared them.
 
+### Task : Creating Search Equipment API for Type (1.5 hours)
+* Created an API that searches the equipment that has the specific equipment type and returns that equipment's attributes.
 
-# **Week 12** (06.06.2021 - 12.06.2021)
-
-
-# **Week 13** (13.06.2021 - 19.06.2021)
-
+### Task : Creating Search Equipment API for Type (1 hour)
+* Created an API that searches the equipment that has the specific location and returns that equipment's attributes.
