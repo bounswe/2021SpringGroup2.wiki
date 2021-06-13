@@ -856,6 +856,8 @@ event_id and user_id is checked to ensure that there is a post and a user with g
 
 `POST /api/v1.0/users/<int:user_id>/followers`
 
+* Author: [Kerem Zaman](https://github.com/KeremZaman)
+
 * Definition: It gets the IDs of followed and following users as parameter and adds the new follow relation to the database.
 
 * Example Response Value
