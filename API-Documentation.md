@@ -121,6 +121,7 @@ Definition: This page is for listing users. Users are viewed with their nickname
 
 API Endpoints
 * `/api/v1.0/users GET` 
+* `/api/v1.0/users/<int:userid> GET`
 
 
 # User
