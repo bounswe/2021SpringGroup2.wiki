@@ -1006,7 +1006,7 @@ event_id and user_id is checked to ensure that there is a post and a user with g
 * Parameters
     | Parameter | Description | Parameter Type | Data Type | 
     | :---: | :---: | :---: | :---: |
-    | user_id | Id of a user | Query | Integer |
+    | user_id | Id of a user | Body | Integer |
 
 * Response Messages
   * 200: Successful
