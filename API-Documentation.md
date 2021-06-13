@@ -742,6 +742,8 @@ event_id and user_id is checked to ensure that there is a post and a user with g
 
 `GET /api/v1.0/equipments/`
 
+* Author: [Ömer Arslan](https://github.com/omerarslnn)
+
 * Definition: It gets a randomly generated equipment from a third party api ([randomapi](https://randomapi.com/api/57yc6ybc?key=EORH-HSZQ-D084-2TU0)) and returns some of the selected equipment attributes.
 
 * Example Response Value
@@ -760,6 +762,8 @@ event_id and user_id is checked to ensure that there is a post and a user with g
 ## Equipment Search
 
 `GET /api/v1.0/search-equipment-type/<string:equipmentType>`
+
+* Author: [Ömer Arslan](https://github.com/omerarslnn)
 
 * Definition: It searches the equipment that has the specific equipment type and returns that equipment's attributes.
 
@@ -788,6 +792,8 @@ event_id and user_id is checked to ensure that there is a post and a user with g
   * 404: Not found
 
 `GET /api/v1.0/search-equipment-location/<string:location>`
+
+* Author: [Ömer Arslan](https://github.com/omerarslnn)
 
 * Definition: It searches the equipment according to equipment location and returns that equipment's attributes.
 
@@ -889,6 +895,8 @@ event_id and user_id is checked to ensure that there is a post and a user with g
 ## Post Block
 
 `POST /api/v1.0/<id:user_id>/blocked-users`
+
+* Author: [Ömer Arslan](https://github.com/omerarslnn)
 
 * Definition: It posts the blocked IDs of the user and adds the blocked IDs to the database.
 
