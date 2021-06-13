@@ -99,3 +99,20 @@ deleted.(0.25 hours)
 
 ### Task : Creating Search Equipment API for Type (1 hour)
 * Created an API that searches the equipment that has the specific location and returns that equipment's attributes.
+
+# **Week 12** (06.06.2021 - 12.06.2021)
+### Task : Meeting with our team (3 hours)
+* Reviewed and discussed each other's APIs.
+* Created API documentation on wiki page.
+
+### Task : Filling the API documentation (2 hours)
+* Filled the documentation with my API's and their detailed explanations.
+
+### Task : Pull Request (3 hours)
+* Pushed my code's last version to my branch and made a pull request.
+* Edited the code after the objections.
+* After the approvals of my teammates merged my branch to the development branch.
+
+### Task : Reviewing a Pull Request (0.5 hours)
+* Examined and reviewed get-blocked-users branch.
+* Approved get-blocked-users branch's pull request.
