@@ -60,3 +60,18 @@
 * Integrating the randomapi API to the apply_as_player method (20 minutes)
 
 ## 31 May - 7 June
+* Attending the PS (1 hour)(Communication)
+* Attending TA meeting (2 hours)(Communication)
+* Attending the group meetings (2 hours)(Communication)
+* Implemeting the get_followers method (1 hour)(Implementation)
+* Researching about unit tests (1 hour 30 minutes)(Research)
+* Doing code reviews (30 minutes)(Implementation)
+* Writing API documentation (30 minutes)(Documentation)
+
+## 7 June - 14 June
+* Attending group meeting (3 hours)(Communication)
+* General code fixup and reviews (1 hour 30 minutes)(Implementation)
+* Writing unit tests (1 hour)(Testing)
+* Writing the individual milestone report (2 hours)(Documentation)
+* Contributing to the group milestone report (1 hour)(Documentation)
+* Resolving conflicts in branches to be merged (30 minutes)(Implementation)
