@@ -1,123 +1,21 @@
 
-This page is the API documentation of our practice-app 
-in CMPE352. We built an API named practice-app and we build also a web application that uses functions of the API. Frontend application has following pages.
+This page contains list of pages and API documentation of our practice-app 
+in CMPE352. We built an API named practice-app and we build also a web application that uses functions of the API. Both frontend and the RESTful API are served on the Amazon Web Services. 
 
---nerde serve edildigini ekleyecegiz
+It can be accessed on [http://3.19.67.188](http://3.19.67.188).
 
-## Events
-
-`/events`
-
-Definition: This page is for searching and listing event posts.
-
-API Endpoints
-* `/api/v1.0/events GET`
-
-## Event Page
-
-
-`/event/:id`
-
-Definition: This page is for viewing one event post.
-
-API Endpoints
-* `/api/v1.0/events/<int:event_id> GET` 
-* `/api/v1.0/events/<int:event_id>/players POST` 
-* `/api/v1.0/events/<int:event_id>/spectators POST ` 
-* `/api/v1.0/events/<int:event_id>/players GET` 
-* `/api/v1.0/events/<int:event_id>/spectators GET`
-* `/api/v1.0/events/<int:event_id>/comments POST` 
-* `/api/v1.0/events/<int:event_id>/comments GET` 
-* `/api/v1.0/events/<int:event_id>/comments/<int:comment_id>/answers POST`
-* `/api/v1.0/events/<int:event_id>/comments/<int:comment_id>/answers GET` 
-* `/api/v1.0/weather/<string:city>/<int:year>/<int:month>/<int:day> GET` 
-* `/api/v1.0/users/<int:user_id> GET` 
-
-## Create Event Page
-
-
-`/create-event`
-
-Definition: This page is for creating an event post.
-
-API Endpoints
-* `/api/v1.0/events POST` 
-* `/api/v1.0/sportTypes GET` 
-
-## Equipments
-
-
-`/equipments`
-
-Definition: This page is for searching and listing equipment posts.
-
-API Endpoints
-* `/api/v1.0/equipments GET`
-* `/api/v1.0/search-equipment-type/<string:equipmentType> GET`
-* `/api/v1.0/search-equipment-location/<string:location> GET`
-
-## Equipment Page
-
-
-`/equipment/:id`
-
-Definition: This page is for viewing one equipment post.
-
-API Endpoints
-* `/api/v1.0/equipments/<int:equipment_id> GET` 
-* `/api/v1.0/users/<int:user_id> GET` 
-
-## Create Equipment Page
-
-
-`/create-equipment`
-
-Definition: This page is for creating an equipment post.
-
-API Endpoints
-* `/api/v1.0/equipments POST` 
-
-## Notification Page
-
-`/notifications`
-
-Definition: This page is for creating and viewing notifications.
-
-API Endpoints
-* `/api/v1.0/notifications POST`
-* `/api/v1.0/notifications GET`
-
-## Users Page
-
-`/users`
-
-Definition: This page is for listing users and it has links to following and blocking pages of users.
-
-API Endpoints
-* `/api/v1.0/users GET` 
-
-## Following Page
-
-`/follow/:user_id`
-
-Definition: This page is for viewing list of followers of a user and adding new followers.
-
-API Endpoints
-* `/api/v1.0/users/<id:user_id>/followers POST`
-* `/api/v1.0/users/<id:user_id>/followers GET`
-
-## Blocking Page
-
-`/block/:user_id`
-
-Definition: This page is for viewing list of blocked users of a user and blocking users by user_id.
-
-API Endpoints
-* `/api/v1.0/users/<id:user_id>/blocked-users POST`
-* `/api/v1.0/users/<id:user_id>/blocked-users GET`
+Path for the API is http://3.19.67.188/api/v1.0/
 
 
 # Table Of Contents
+* [Pages in Frontend](#Pages-in-Frontend)
+    * [Events](#Events)
+    * [Event Page](#Event-Page)
+    * [Create Event Page](#Create-Event-Page)
+    * [Equipments](#Equipments)
+    * [Equipment Page](#Equipment-Page)
+    * [Notification Page](#Notification-Page)
+    * [Users Page](#Users-Page)
 * [User API](#User)
     * [Get User](#Get-User)
 * [Event API](#Event)
@@ -148,6 +46,81 @@ API Endpoints
 * [Notification API](#Notification)
     * [Post Notification](#post-notification)
 
+# Pages in Frontend
+
+## Events
+
+`/events`
+
+Definition: This page is for listing event posts. it has a table that each row represents an event.
+
+API Endpoints
+* `/api/v1.0/events GET`
+
+## Event Page
+
+
+`/event/:id`
+
+Definition: This page is for viewing a single event post. It has attributes of an event post such as location, date, covid risk status of that location, weather conditions... It lists users that are players or spectators of the event. It has also a discussion section that shows comments of the post and their answers.
+
+API Endpoints
+* `/api/v1.0/events/<int:event_id> GET` 
+* `/api/v1.0/events/<int:event_id>/players GET` 
+* `/api/v1.0/events/<int:event_id>/spectators GET`
+* `/api/v1.0/events/<int:event_id>/comments GET` 
+* `/api/v1.0/events/<int:event_id>/comments/<int:comment_id>/answers GET` 
+* `/api/v1.0/weather/<string:city>/<int:year>/<int:month>/<int:day> GET` 
+* `/api/v1.0/users/<int:user_id> GET` 
+
+## Create Event Page
+
+
+`/create-event`
+
+Definition: This page is for creating an event post. It has a form that takes necessary input and makes a post ewquest for creating an event.
+
+API Endpoints
+* `/api/v1.0/events POST` 
+
+## Equipments
+
+
+`/equipments`
+
+Definition: This page is for searching and listing equipment posts. It shows a list of equipment posts as a table.
+
+API Endpoints
+* `/api/v1.0/search-equipment-type/<string:equipmentType> GET`
+
+## Equipment Page
+
+
+`/equipment/:id`
+
+Definition: This page is for viewing a single equipment post. Page has attributes of a post and its creator.
+
+API Endpoints
+* `/api/v1.0/equipments/<int:equipment_id> GET` 
+* `/api/v1.0/users/<int:user_id> GET` 
+
+## Notification Page
+
+`/notifications`
+
+Definition: This page is for viewing all notifications.
+
+API Endpoints
+* `/api/v1.0/notifications GET`
+
+## Users Page
+
+`/users`
+
+Definition: This page is for listing users. Users are viewed with their nickname and avatar.
+
+API Endpoints
+* `/api/v1.0/users GET` 
 
 
 # User
