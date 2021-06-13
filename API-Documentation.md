@@ -792,7 +792,7 @@ event_id and user_id is checked to ensure that there is a post and a user with g
 * Parameters
     | Parameter | Description | Parameter Type | Data Type | 
     | :---: | :---: | :---: | :---: |
-    | equipmentType | Type of an equipment | Body | String |
+    | equipmentType | Type of an equipment | Path | String |
 * Response Messages
   * 200: Successful
   * 404: Not found
@@ -821,7 +821,7 @@ event_id and user_id is checked to ensure that there is a post and a user with g
 * Parameters
     | Parameter | Description | Parameter Type | Data Type | 
     | :---: | :---: | :---: | :---: |
-    | location | Location of an equipment | Body | String |
+    | location | Location of an equipment | Path | String |
 * Response Messages
   * 200: Successful
   * 404: Not found
