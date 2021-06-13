@@ -18,15 +18,20 @@ Path for the API is http://3.19.67.188/api/v1.0/
     * [Users Page](#Users-Page)
 * [User API](#User)
     * [Get User](#Get-User)
+    * [Get User by ID](#Get-User-by-ID)
+    * [Post User](#Post-User)
 * [Event API](#Event)
     * [Get Events](#Get-Events)
     * [Get Event by ID](#Get-Event-by-ID)
     * [Post Event](#Post-Event)
+    * [Get Weather](#Get-Weather)
+    * [Get Sport Types](#Get-Sport-Types)
 * [Spectator API](#Spectator)
     * [Post Spectator](#Post-Spectator)
     * [Get Spectator](#Get-Spectator)
 * [Player API](#Player)
     * [Apply As Player](#Apply-As-Player)
+    * [Get Players by ID](#Get-Players-by-ID)
 * [Comment API](#Comment)
     * [Get Comments](#Get-Comments)
     * [Post Comment](#Post-Comment)
@@ -45,6 +50,8 @@ Path for the API is http://3.19.67.188/api/v1.0/
     * [Get Blocked Users](#Get-Blocked-Users)
 * [Notification API](#Notification)
     * [Post Notification](#post-notification)
+    * [Get Notification](#get-notification)
+
 
 # Pages in Frontend
 
