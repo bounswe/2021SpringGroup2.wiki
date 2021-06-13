@@ -440,10 +440,10 @@ Since all parameters are query parameters, they are converted to string when req
 * Parameters
     | Parameter | Description | Parameter Type | Data Type | 
     | :---: | :---: | :---: | :---: |
-    | city | city that the weather condition asked | Query | String |
-    | year | year of date | Query | Integer |
-    | month | month of date | Query | Integer |
-    | day | day of date | Query | Integer |
+    | city | city that the weather condition asked | Path | String |
+    | year | year of date | Path | Integer |
+    | month | month of date | Path | Integer |
+    | day | day of date | Path | Integer |
 
 * Response Messages
   * 500: Internal server error
