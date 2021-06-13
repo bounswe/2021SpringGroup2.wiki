@@ -227,6 +227,8 @@ API Endpoints
 
 'POST /api/v1.0/users'
 
+* Author: [Şefika Akman](https://github.com/sseff)
+
 * Definition: This method is for addinf a user. It returns the user.
 
 * Example Response Value:
