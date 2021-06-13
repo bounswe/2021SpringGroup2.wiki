@@ -163,7 +163,7 @@ Author: [Mehmet Saraçoğlu](https://github.com/bounswe/2021SpringGroup2/wiki/Me
 
 ## Get User by ID
 
-`GET '/api/v1.0/users/<string: userid>'`
+`GET '/api/v1.0/users/<int:userid>'`
 
 Author: [Mehmet Saraçoğlu](https://github.com/bounswe/2021SpringGroup2/wiki/Mehmet-Sara%C3%A7o%C4%9Flu)
 
