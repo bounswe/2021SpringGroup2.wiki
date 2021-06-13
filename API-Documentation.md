@@ -43,6 +43,7 @@ Path for the API is http://3.19.67.188/api/v1.0/
     * [Get Equipment by Id](#get-equipment-by-id)
     * [Get Equipment](#Get-Equipment)
     * [Post Equipment](#Post-Equipment)
+    * [Search Equipment](#Equipment-Search)
 * [Follow API](#Follow)
     * [Get Followers](#Get-Followers)
     * [Follow User](#Follow-User)
