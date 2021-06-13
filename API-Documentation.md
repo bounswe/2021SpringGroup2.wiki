@@ -239,7 +239,7 @@ API Endpoints
           "first_name" = "cansu",
           "last_name" = "suyol",
           "biography" = "writer",
-          "birth_year" = "1987",
+          "birth_year" = 1987,
           "avatar" = "soul.png",
           "location" = "Bursa",
           "fav_sport_1" = "football",
@@ -254,11 +254,26 @@ API Endpoints
 * Parameters
     | Parameter | Description | Parameter Type | Data Type | 
     | :---: | :---: | :---: | :---: |
-    | user_id | id of a user | Query | Biginteger |
+    | user_id | id of a user | Body | Biginteger |
+    | nickname | nickname of a user | Body | String |
+    | first_name | first name of a user | Body | String |
+    | last_name | last name of a user | Body | String |
+    | biography | biography of a user | Body | String |
+    | birth_year | birth year of a user | Body | Integer |
+    | avatar | avatar of a user | Body | String |
+    | location | location of a user | Body | String |
+    | fav_sport_1 | favorite sport 1 of a user | Body | String |
+    | fav_sport_2 | favorite sport 2 of a user | Body | String |
+    | fav_sport_3 | favorite sport 3 of a user | Body | String |
+    | badge_1 | one of the badges of a user | Body | String |
+    | badge_2 | one of the badges of a user | Body | String |
+    | badge_3 | one of the badges of a user | Body | String |
+    | privacy | privacy of a user | Body | Boolean |
 
 * Response Messages
   * 201: Successful.
   * 400: Not found.
+
 
 
 # Event
