@@ -483,6 +483,12 @@ Since all parameters are query parameters, they are converted to string when req
     ]
     ```
 
+* Parameters
+    | Parameter | Description | Parameter Type | Data Type | 
+    | :---: | :---: | :---: | :---: |
+    | event_id | id of an event | Path | Integer |
+    | players | players of an event | Body | List |
+
 * Response Messages
   * 200: Successful
   * 404: Not found
