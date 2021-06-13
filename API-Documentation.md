@@ -827,7 +827,7 @@ event_id and user_id is checked to ensure that there is a post and a user with g
 
 `POST '/api/v1.0/equipments'`
 
-Author: [Mehmet Saraçoğlu](https://github.com/bounswe/2021SpringGroup2/wiki/Mehmet-Sara%C3%A7o%C4%9Flu)
+* Author: [Mehmet Saraçoğlu](https://github.com/bounswe/2021SpringGroup2/wiki/Mehmet-Sara%C3%A7o%C4%9Flu)
 
 * Definition: It creates a new equipment post according to the given information.
 
