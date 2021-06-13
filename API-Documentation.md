@@ -129,7 +129,7 @@ API Endpoints
 
 `GET '/api/v1.0/users/'`
 
-Author: [Mehmet Saraçoğlu](https://github.com/bounswe/2021SpringGroup2/wiki/Mehmet-Sara%C3%A7o%C4%9Flu)
+* Author: [Mehmet Saraçoğlu](https://github.com/bounswe/2021SpringGroup2/wiki/Mehmet-Sara%C3%A7o%C4%9Flu)
 
 * Definition: It returns all the users. Searches through the database and returns all the answers.
 
@@ -165,7 +165,7 @@ Author: [Mehmet Saraçoğlu](https://github.com/bounswe/2021SpringGroup2/wiki/Me
 
 `GET '/api/v1.0/users/<int:userid>'`
 
-Author: [Mehmet Saraçoğlu](https://github.com/bounswe/2021SpringGroup2/wiki/Mehmet-Sara%C3%A7o%C4%9Flu)
+* Author: [Mehmet Saraçoğlu](https://github.com/bounswe/2021SpringGroup2/wiki/Mehmet-Sara%C3%A7o%C4%9Flu)
 
 * Definition: Returns the user according to the given user ID.
 
