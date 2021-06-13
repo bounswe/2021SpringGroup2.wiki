@@ -408,7 +408,11 @@ Since all parameters are query parameters, they are converted to string when req
 
 ## Get Weather
 'GET /api/v1.0/weather/<string:city>/<int:year>/<int:month>/<int:day>'
+
+* Author: [Şefika Akman](https://github.com/sseff)
+
 * Definition: It gets data from a third party API by looking city, year, month and day and selects some elements of this data. 
+
 * Example Response Value
     ```javascript
     {
@@ -535,6 +539,8 @@ Since all parameters are query parameters, they are converted to string when req
 
 ## Get Players by ID
 `GET /api/v1.0/events/<int:event_id>/players`
+
+* Author: [Şefika Akman](https://github.com/sseff)
 
 * Definition: This function gets an ID of event as request parameter and gets players of that event. 
 
@@ -953,6 +959,9 @@ event_id and user_id is checked to ensure that there is a post and a user with g
 
 ## Get Notification
 `GET /api/v1.0/notification`
+
+* Author: [Şefika Akman](https://github.com/sseff)
+
 * Definition: It gets notifications of a user by looking his/her user_id and return notifications.
 
 * Example Response Value
