@@ -45,6 +45,7 @@
 * [Meeting Notes #12 (26.05.2021)](https://github.com/bounswe/2021SpringGroup2/wiki/Meeting-Notes-%2312-(26.05.2021))
 * [Meeting Notes #13 (29.05.2021)](https://github.com/bounswe/2021SpringGroup2/wiki/Meeting-Notes-%2313-(29.05.2021))
 * [Meeting Notes #14 (02.06.2021)](https://github.com/bounswe/2021SpringGroup2/wiki/Meeting-Notes-%2314-(02.06.2021))
+* [Meeting Notes #15 (09.06.2021)](https://github.com/bounswe/2021SpringGroup2/wiki/Meeting-Notes-%2315-(09.06.2021))
 
 
 # TA Meetings
