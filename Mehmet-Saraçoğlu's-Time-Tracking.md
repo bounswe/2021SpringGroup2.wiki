@@ -204,3 +204,101 @@ Type of Work: Research
 
 Work: Analyzing the milestone report examples, and deciding what to write.
 
+## Week 8
+
+**Task: Discussing about which API functionality that every member will write and how to do it**
+
+Type of Work: Organization
+
+Work: I got the POST Equipment function.
+
+Duration: 2 Hours
+
+**Task: Writing the POST Equipment functionality of API**
+
+Type of Work: Implementation
+
+Work: I wrote a basic POST Equipment function with no usage of database.
+
+Duration: 1 Hour
+
+**Task: Issues and pull requests of the written code**
+
+Type of Work: Organization
+
+Work: Issues about these and pull requests of the code are created.
+
+Duration: 30 minutes
+
+## Week 9
+
+**Task: Discussing about which API functionality should be added, sharing the new quests among teammates, preparing for the all the parts of our program.**
+
+Type of Work: Organization
+
+Work: I got the GET User function, equipmentPost database initialization, project-plan preparation.
+
+Duration: 4 Hours
+
+**Task: Writing the GET User functionality of API**
+
+Type of Work: Implementation
+
+Work: I wrote a basic GET User function with no usage of database.
+
+Duration: 1 Hour
+
+**Task: Initializing the Database**
+
+Type of Work: Implementation
+
+Work: I wrote the EquipmentPost part of the database.
+
+Duration: 30 Minutes
+
+**Task: Updating the POST Equipment and GET User functions to use the database.**
+
+Type of Work: Implementation
+
+Work: I updated these functions to use the database and debugged these.
+
+Duration: 4 Hours
+
+**Task: Creating the Unit tests for the GET User and POST Equipment functions.**
+
+Type of Work: Implementation
+
+Work: I wrote the Unit tests for the functions that I wrote. These functions simply test the valid and invalid situations of the functions.
+
+Duration: 2 Hours
+
+**Task: Creating pull requests and issues of these.**
+
+Type of Work: Organization
+
+Work: Pull requests and related issues are created to enhance our performance and provide consistency in the project.
+
+Duration: 30 Minutes
+
+**Task: Reviewing my teammates' pull requests.**
+
+Type of Work: Organization
+
+Work: Reviewed the other pull requests. If I saw a mistake, then I wrote a change request.
+
+Duration: 2 Hours
+
+**Task: Updating the project-plan file to show our duties after the milestone1.**
+
+Type of Work: Documentation
+
+Work: Project-plan enhanced with more details. Every subject is assigned to a team member. All of the work done so far is categorized.
+
+Duration: 2 Hours
+
+
+
+
+
+
+
