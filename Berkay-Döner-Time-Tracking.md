@@ -166,7 +166,7 @@ I also opened and closed some issues and modified the labels of the issues. Howe
 **Details:** We shared our code with our TA, got some feedback and discussed about unit tests. Our TA also told us to focus on documentation as it is very important.
 ### Task: Attending the Docker PS session  
 **Duration:** 2 Hours  
-**Type of Work:** Meeting    
+**Type of Work:** Study    
 **Details:** I attended the Docker PS meeting organized for the week. This meeting was very helpful to get more familiar with Docker. 
 ### Task: API Documentation For Get Events
 **Duration:** 30 Minutes  
@@ -185,6 +185,10 @@ I also opened and closed some issues and modified the labels of the issues. Howe
 **Duration:** 4 Hours    
 **Type of Work:** Meeting  
 **Details:** We organized meetings for the implementation part of the assignment and the group report. In total, they took about 4 hours.  
+### Task: Attending the DevOps PS session  
+**Duration:** 2 Hours  
+**Type of Work:** Study    
+**Details:** I attended the DevOps PS meeting organized for the week. 
 ### Task: Implementing the get comment by id method  
 **Duration:** 1 Hour    
 **Type of Work:** Implementation      
@@ -200,8 +204,11 @@ I also opened and closed some issues and modified the labels of the issues. Howe
 ### Task: Unit test for getting comment by id  
 **Duration:** 1 Hour    
 **Type of Work:** Implementation  
-**Details:** I wrote unit tests that are similar to those for posting comments. This method had an additional check, so it was a little bit longer.  
-### Task: API Documentation for post comment and get comment by id  
+**Details:** I wrote unit tests that are similar to those for posting comments. This method had an additional check, so it was a little bit longer. 
+### Task: Helping the frontend part
+**Duration:** 2 Hours    
+**Type of Work:** Implementation  
+**Details:** I was not assigned to the frontend part of our project; however, since I was finished with my functions and unit tests I decided to help the frontend part, which was incomplete even few days prior to the deadline. I tried to implement the Create Event Post and Create Equipment Post pages; however, I was not familiar with React.js so I couldn't do much. I added necessary form fields and used Date and Time pickers of Material-ui for date and time inputs. 
 **Duration:** 1 Hour    
 **Type of Work:** Documentation  
 **Details:** After the two methods were complete and were passing the unit tests, I wrote the API documentation for these methods.  
