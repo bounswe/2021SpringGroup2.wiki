@@ -23,16 +23,16 @@
 # Task Distribution
 | Members | Task | Deadline |
 |--------|----------- |---------|
-|Ahmet Necip Görgülü| /api/v1.0/notifications POST | 05.05.2021 18.00|
-|Doğukan Akar| /api/v1.0/notifications GET | 05.05.2021 18.00 |
-|Kerem Zaman| /api/v1.0/users/<id:user_id>/followers POST | 05.05.2021 18.00 |
-|Ege Can Kaya| /api/v1.0/users/<id:user_id>/followers GET | 05.05.2021 18.00 |
-|Ömer Arslan| /api/v1.0/users/<id:user_id>/blocked-users POST | 05.05.2021 18.00 |
-|Bengisu Özaydın| /api/v1.0/users/<id:user_id>/blocked-users GET| 05.05.2021 18.00 |
-|Berkay Döner| /api/v1.0/<id:post_id>/comments POST | 05.05.2021 18.00 |
-|İbrahim Kağan Bayat| /api/v1.0/<id:post_id>/comments GET| 05.05.2021 18.00 |
-|Berkay Döner| /api/v1.0/<int:post_id>/comments/<int:comment_id> GET| 05.05.2021 18.00 |
-|Doğukan Akar| /api/v1.0/<int:post_id>/comments/<int:comment_id>/answers POST| 05.05.2021 18.00 |
-|Şefika Akman| /api/v1.0/users POST| 05.05.2021 18.00 |
-|Mehmet Saraçoğlu| /api/v1.0/users GET| 05.05.2021 18.00 |
-|İbrahim Kağan Bayat| /api/v1.0/<id:post_id>/comments GET| 05.05.2021 18.00 |
+|Ahmet Necip Görgülü| /api/v1.0/notifications POST | 09.06.2021 21.00|
+|Doğukan Akar| /api/v1.0/notifications GET | 09.06.2021 21.00 |
+|Kerem Zaman| /api/v1.0/users/<id:user_id>/followers POST | 09.06.2021 21.00 |
+|Ege Can Kaya| /api/v1.0/users/<id:user_id>/followers GET | 09.06.2021 21.00 |
+|Ömer Arslan| /api/v1.0/users/<id:user_id>/blocked-users POST | 09.06.2021 21.00 |
+|Bengisu Özaydın| /api/v1.0/users/<id:user_id>/blocked-users GET| 09.06.2021 21.00 |
+|Berkay Döner| /api/v1.0/<id:post_id>/comments POST | 09.06.2021 21.00 |
+|İbrahim Kağan Bayat| /api/v1.0/<id:post_id>/comments GET| 09.06.2021 21.00 |
+|Berkay Döner| /api/v1.0/<int:post_id>/comments/<int:comment_id> GET| 09.06.2021 21.00 |
+|Doğukan Akar| /api/v1.0/<int:post_id>/comments/<int:comment_id>/answers POST| 09.06.2021 21.00 |
+|Şefika Akman| /api/v1.0/users POST| 09.06.2021 21.00 |
+|Mehmet Saraçoğlu| /api/v1.0/users GET| 09.06.2021 21.00 |
+|İbrahim Kağan Bayat| /api/v1.0/<id:post_id>/comments GET| 09.06.2021 21.00 |
