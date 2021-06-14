@@ -209,6 +209,7 @@ I also opened and closed some issues and modified the labels of the issues. Howe
 **Duration:** 2 Hours    
 **Type of Work:** Implementation  
 **Details:** I was not assigned to the frontend part of our project; however, since I was finished with my functions and unit tests I decided to help the frontend part, which was incomplete even few days prior to the deadline. I tried to implement the Create Event Post and Create Equipment Post pages; however, I was not familiar with React.js so I couldn't do much. I added necessary form fields and used Date and Time pickers of Material-ui for date and time inputs. 
+### Task: API Documentation for post comment and get comment by id  
 **Duration:** 1 Hour    
 **Type of Work:** Documentation  
 **Details:** After the two methods were complete and were passing the unit tests, I wrote the API documentation for these methods.  
