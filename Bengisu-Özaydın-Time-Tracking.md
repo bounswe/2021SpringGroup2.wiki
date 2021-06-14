@@ -134,3 +134,14 @@ Issues created:
 
 ***
 
+### Week 10
+* (_1.5 hr_ | communication)
+   * Participating in team Discord meeting.
+     * Distributing roles for the Milestone Report 2.
+     * Testing and discussing about docker and amazon services.
+     * Sharing individual progress with each other.
+* (_1.0 hr_ | implementation)
+   * Creating get_blocked_users API.
+* (_2.0 hr_ | communication)
+   * Customer meeting about our questions and progress.
+
