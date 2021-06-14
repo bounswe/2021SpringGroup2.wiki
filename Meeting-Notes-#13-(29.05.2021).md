@@ -26,5 +26,5 @@
 # Task Distribution
 | Members | Task | Deadline |
 |--------|----------- |---------|
-|Everybody| Making sure unit tests are ready | 05.05.2021 18.00|
+|Everybody| Making sure unit tests are ready | 02.06.2021 18.00|
 |Ege Can Kaya, Berkay Döner, Mehmet Saraçoğlu| Creating necessary database tables | 02.06.2021 18.00 |
