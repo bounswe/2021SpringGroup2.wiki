@@ -5,7 +5,7 @@ What we did well:
 What we could not do well:  
 * Unit tests should be a priority, not something done at the end
 * We should create issues more actively
-* Need better planning
+* Generally poor planning
 
 Concrete proposals:
 * Stick to deadlines better, do tasks before the final deadline so we can review at the end
