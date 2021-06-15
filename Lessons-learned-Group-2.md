@@ -12,8 +12,9 @@ Concrete proposals:
 * Define each person's task more clearly so they know exactly what to do
 * Doing unit tests earlier and maybe using it together with github actions
 
-[Ege Can Kaya](https://github.com/bounswe/2021SpringGroup2/wiki/Lessons-learned---Ege-Can-Kaya)
-[Kerem Zaman](https://github.com/bounswe/2021SpringGroup2/wiki/Lessons-Learned:-Kerem-Zaman)  
-[Berkay Döner](https://github.com/bounswe/2021SpringGroup2/wiki/Lessons-learned-Berkay-D%C3%B6ner)  
-[Bengisu Özaydın](https://github.com/bounswe/2021SpringGroup2/wiki/Lessons-Learned-Bengisu-Özaydın)  
-[Şefika Akman](https://github.com/bounswe/2021SpringGroup2/wiki/Lessons_learned_%C5%9EefikaAkman)
+Personal Observations:
+* [Ege Can Kaya](https://github.com/bounswe/2021SpringGroup2/wiki/Lessons-learned---Ege-Can-Kaya)  
+* [Kerem Zaman](https://github.com/bounswe/2021SpringGroup2/wiki/Lessons-Learned:-Kerem-Zaman)   
+* [Berkay Döner](https://github.com/bounswe/2021SpringGroup2/wiki/Lessons-learned-Berkay-D%C3%B6ner)  
+* [Bengisu Özaydın](https://github.com/bounswe/2021SpringGroup2/wiki/Lessons-Learned-Bengisu-Özaydın)  
+* [Şefika Akman](https://github.com/bounswe/2021SpringGroup2/wiki/Lessons_learned_%C5%9EefikaAkman)
