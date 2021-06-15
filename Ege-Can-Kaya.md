@@ -3,3 +3,5 @@ I am a 3rd year Computer Engineering student at Boğaziçi University, double ma
 
 ## Contact information
 [LinkedIn](https://www.linkedin.com/in/ege-can-kaya-a5a80a1ab/)
+
+## [Lessons learned](https://github.com/bounswe/2021SpringGroup2/wiki/Lessons-learned--Ege-Can-Kaya)
