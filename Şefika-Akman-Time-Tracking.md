@@ -126,3 +126,6 @@
 
 ### Task: Explaining get_players, post_user, get_weather and get_notification APIs in API Documentation Page
 * I have explained these APIs in wiki page. (Definition, Example Response Value, Parameters and Response Messages).
+
+### Task: Contributing Milestone Report 2
+* I have added API documentation to Milestone report and filled my parts.
