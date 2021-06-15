@@ -7,5 +7,5 @@ https://github.com/bounswe/2021SpringGroup2/wiki/Lessons_learned_%C5%9EefikaAkma
 2.4  
 Good Parts:  
 * Experienced team members helped us develop our work.
-* We managed to create a mostly functioning app.
-Bad Parts:
+* We managed to create a mostly functioning app.  
+Bad Parts:  
