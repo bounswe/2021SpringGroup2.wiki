@@ -3,7 +3,7 @@
 * Our communicator is good
 * Everyone did their assigned work in general, no slackers
 * People got along well in general
-* Our second milestone was much better than our fşrst, we made some improvements
+* Our second milestone was much better than our first, we made some improvements
 * We had people already experienced in areas like Dockerizing, deployment, frontend development etc. in our team which was really helpful
 
 2. What went wrong?
