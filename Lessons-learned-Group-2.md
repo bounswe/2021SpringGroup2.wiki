@@ -1,6 +1,7 @@
 What we did well:  
 * Experienced team members helped us develop our work.
 * We managed to create a mostly functioning app.  
+* We were respectful to each other and carried out healthy communication.
 
 What we could not do well:  
 * Unit tests should be a priority, not something done at the end
