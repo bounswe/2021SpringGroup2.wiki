@@ -130,7 +130,7 @@ Spring Break
    * Polishing React skills to be useful in the front-end of the app.
 
 Issues created:
-1. [Issue](https://github.com/bounswe/2021SpringGroup2/issues/59)
+1. [Creating API for posting Event.](https://github.com/bounswe/2021SpringGroup2/issues/59)
 
 ***
 
@@ -144,4 +144,49 @@ Issues created:
    * Creating get_blocked_users API.
 * (_2.0 hr_ | communication)
    * Customer meeting about our questions and progress.
+* (_0.5 hr_ | communication)
+   * Team meeting for reflection and role distribution after TA meeting.
 
+Issues and pull requests created:
+1. [Rewrote event post API by communicating with the database.](https://github.com/bounswe/2021SpringGroup2/pull/107)
+2. [Creating API for getting blocked users](https://github.com/bounswe/2021SpringGroup2/issues/83)
+3. [GET blocked user API implemented as described in the linked issue.](https://github.com/bounswe/2021SpringGroup2/pull/84)
+4. [Corrected the jsonify expression for returning database object.](https://github.com/bounswe/2021SpringGroup2/pull/96)
+
+Pull requests reviewed:
+1. [](https://github.com/bounswe/2021SpringGroup2/issues/59)
+
+***
+
+### Week 11
+* (_1.0 hr_ | communication)
+   * Participating in team Discord meeting.
+     * Discussion about database structure.
+* (_0.5 hr_ | communication)
+   * Participating in Discord meeting with Doğukan.
+     * Discussion about frontend.
+* (_1.0 hr_ | implementation)
+   * Implementing equipment pages for the frontend.
+* (_5.0 hr_ | implementation, documentation)
+   * Implementing database communication for my APIs.
+   * Writing unit tests for my APIs.   
+* (_1.0 hr_ | review)
+   * Pull request reviews.
+* (_5.0 hr_ | documentation)
+   * Writing API documentation.
+   * Writing MS2 individual report.   
+   * Contributing to MS2 group report.
+
+Issues and pull requests created:
+1. [Writing unit test for event POST functionality.](https://github.com/bounswe/2021SpringGroup2/issues/125)
+2. [Unit tests for post event.](https://github.com/bounswe/2021SpringGroup2/pull/120)
+3. [Writing unit test for blocked users GET functionality.](https://github.com/bounswe/2021SpringGroup2/issues/123)
+4. [Unit test for get blocked users.](https://github.com/bounswe/2021SpringGroup2/pull/126)
+5. [Write API documentation for post event and get blocked users APIs.](https://github.com/bounswe/2021SpringGroup2/issues/122)
+6. Contributed to [Creating Front End for the Practice App.](https://github.com/bounswe/2021SpringGroup2/issues/49)
+
+Pull requests reviewed:
+1. [Equipmentpost class is added.](https://github.com/bounswe/2021SpringGroup2/pull/71)
+2. [Equipment post is modified to use the database.](https://github.com/bounswe/2021SpringGroup2/pull/89)
+3. [Post blocked users, Get equipments, Filter equipments, db blocking table.](https://github.com/bounswe/2021SpringGroup2/pull/111)
+4. [Unit test for Post Equipment is added.](https://github.com/bounswe/2021SpringGroup2/pull/115)
