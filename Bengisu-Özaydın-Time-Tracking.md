@@ -153,9 +153,6 @@ Issues and pull requests created:
 3. [GET blocked user API implemented as described in the linked issue.](https://github.com/bounswe/2021SpringGroup2/pull/84)
 4. [Corrected the jsonify expression for returning database object.](https://github.com/bounswe/2021SpringGroup2/pull/96)
 
-Pull requests reviewed:
-1. [](https://github.com/bounswe/2021SpringGroup2/issues/59)
-
 ***
 
 ### Week 11
