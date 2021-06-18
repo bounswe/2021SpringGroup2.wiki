@@ -61,13 +61,13 @@ as spectator . (20 minute) (Design)
 
 ## Week 6 (9.05-12.06) API, Practice-App
 
-# Week 1
+# Week 1 (Week 6 (9.05-12.06) API, Practice-App)
 
 * Discord meeting with my friends and decide who will use whcih third party API, distribution of tasks. (3 hours) ( Meeting)
 
 * Making research about git, backend, frontend, flask, docker and watching videos related to these topics. I looked at the example codes given in the Moodle and tried to work my first basic API.  When we start working on this project. I don't know aything about this topics and API. Actually I think that I spent more than 12 hours to learn them. ( More than 12 hours, Research)
 
-# Week 2
+# Week 2 (Week 6 (9.05-12.06) API, Practice-App)
 
 * I wrote my post spectator function API without using database system. It creates a user if the user with user id doesn't exist and add him to the spectator list of the event. If user exists directly add hiç to the spectator list of the event. Events and users are created as list object here to making practice and making structure of the project. (3 hours, implementation) 
 
@@ -75,7 +75,7 @@ as spectator . (20 minute) (Design)
 
 * Running with the docker and database system, and writing an API with database system was very hard for me. Installing and starting to work on the docker, sqlalchemy, flask took at least 6 hours for me. (6 hour) (Setup)
 
-# Week 3
+# Week 3 (Week 6 (9.05-12.06) API, Practice-App)
 
 * We made many meetings in discord, I think that we are always in discord from 3 June to 10 June, and we will meet again in 11 and 12 june to prepare our group milestone report. (10 hours for meetings, Meeting).
 
