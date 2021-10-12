@@ -19,6 +19,9 @@
 * **Event Page:** A page that corresponds to an event and shows details of the event.
 * **Sports Field Page:** A page that corresponds to sports field and shows details of the sports field.
 * **Analytics:** Activity about sports according to age, region and season.
+* **Discussion:** A page connected to posts that allows commenting and discussing about that post.
+* **Comments and Answers:** Tools that allows users to communicate and answer their questions.
+* **Notification:** A tool that notifies user about specified events.
 
 
 
