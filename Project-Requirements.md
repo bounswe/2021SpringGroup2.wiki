@@ -78,6 +78,7 @@
   **1.1.3.8.** Registered users shall be able to list the users they blocked, they follow and those who follow them.   
   **1.1.3.9.** Registered users shall be able to ask and answer questions on the discussion of any post.<br>
   **1.1.3.10.** Registered users shall be able to give badges to post creator.<br>
+  **1.1.3.11.** User should be registered in order to write comments under posts.<br>
 
 
 </ul>
