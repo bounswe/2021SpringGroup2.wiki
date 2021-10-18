@@ -302,13 +302,14 @@ event time, skills of participants, age of participants.
 
 
 <details>
-  <summary><b>1.2.9 Other Functionalities</b>
+  <summary><b>1.2.9 Discussions</b>
 </summary>
 
 <ul>
 
-**1.2.9.1.** System should provide another forum-like page which is a platform that users can write and share their thoughts. Also they can read texts that other users create.  
-**1.2.9.2.** System should redirect the users to the other websites if necessary by clicking links.  
+**1.2.9.1.** System shall allow users to discuss under event or equipment post by writing comments.  
+**1.2.9.2.** System shall also allow users to answer/reply discussion comments.  
+**1.2.9.3.** Users shall not be able to reply to the answers/replies, thus replies shall be the deepest level of conversations.
 
 </ul>
 
