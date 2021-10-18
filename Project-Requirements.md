@@ -302,7 +302,7 @@ event time, skills of participants, age of participants.
 
 
 <details>
-  <summary><b>1.2.10 Other Functionalities</b>
+  <summary><b>1.2.9 Other Functionalities</b>
 </summary>
 
 <ul>
@@ -316,7 +316,7 @@ event time, skills of participants, age of participants.
 
 
 <details>
-  <summary><b>1.2.11 Notifications</b>
+  <summary><b>1.2.10 Notifications</b>
 </summary>
 
 <ul>
@@ -333,7 +333,7 @@ event time, skills of participants, age of participants.
 </details>
 
 <details>
-  <summary><b>1.2.12 Badges</b>
+  <summary><b>1.2.11 Badges</b>
 </summary>
 
 <ul>
