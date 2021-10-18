@@ -73,7 +73,7 @@
   **1.1.3.3.** Registered users shall be able to edit their profile page and password.  
   **1.1.3.4.** Registered users shall be able to delete their accounts.   
   **1.1.3.5.** Registered users shall be able to block other users.  
-  **1.1.3.6.** Registered users shall not be able to view the profile pages of users who blocked them.  
+  **1.1.3.6.** Registered users shall not be blocked by the user to view a user's profile page.  
   **1.1.3.7.** Registered users shall be able to follow other users to be notified about the events they create.   
   **1.1.3.8.** Registered users shall be able to list the users they blocked, they follow and those who follow them.   
   **1.1.3.9.** Registered users shall be able to ask and answer questions on the discussion of any post.<br>
@@ -107,8 +107,8 @@
 <ul>
 
   **1.1.5.1.** All users shall be able to list all events on the events page.<br>
-  **1.1.5.2.** All users shall be able to filter events according to type of sport, location.<br>
-  **1.1.5.3.** Registered users shall be able to see the list of events filtered by his/her interests and skills.<br>
+  **1.1.5.2.** Users shall indicate the type of sport and location in order to filter events.<br>
+  **1.1.5.3.** Registered users shall specify their interests and skills to be able to get event recommendations.<br>
   **1.1.5.4.** All users shall be able to see the event pages that include event creator, location, sports field, applicants, participants and spectators.<br>
   **1.1.5.5.** All users shall be able to see the profile pages of the event creator, applicants, participants and spectators.<br>
   **1.1.5.6.** Registered users shall be able to apply to join an event. <br>
@@ -128,7 +128,7 @@
 <ul>
 
   **1.1.6.1.** All users shall be able to list all equipment posts on the events page.<br>
-  **1.1.6.2.** All users shall be able to filter equipment posts according to type of sport, location.<br>
+  **1.1.6.2.** Users shall indicate the type of sport and location in order to filter equipments.<br>
   **1.1.6.3.** All users shall be able to see the equipment post pages that include post creator, location, title and content.<br>
   **1.1.6.4.** All users shall be able to see the profile page of the post creator.<br>
   **1.1.6.5.** All users shall be able to see the analytics of post creator.<br>
@@ -146,8 +146,8 @@
 <ul>
 
   **1.1.7.1.** Registered users shall be able to create event and equipment posts.<br>
-  **1.1.7.2.** Event creators shall be able to select the type of sports events, manage location and type of sports events.<br>
-  **1.1.7.3.** Event creators shall be able to select players among the applicants.<br>
+  **1.1.7.2.** Event creators shall specify the type of sports events, manage location and type of sports events.<br>
+  **1.1.7.3.** Event creators shall select players among the applicants.<br>
   **1.1.7.4.** All participants shall be informed whether he/she is selected.<br>
   **1.1.7.5.** Event creators shall report game results.<br>
   **1.1.7.6.** Equipment post creators shall be able to edit title and content of their posts.<br>
