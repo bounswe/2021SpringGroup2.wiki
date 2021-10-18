@@ -338,8 +338,8 @@ event time, skills of participants, age of participants.
 
 <ul>
 
-**1.2.12.1.** There shall be badges that are given by the system after some milestones, that are given by the event creators at the end of the event and that are given by the users.   
-**1.2.12.2.** There should be badges that indicates bad behavior.  
+**1.2.11.1.** There shall be badges that are given by the system after some milestones, that are given by the event creators at the end of the event and that are given by the users.   
+**1.2.11.2.** There should be badges that indicates bad behavior.  
 
 </ul>
 
