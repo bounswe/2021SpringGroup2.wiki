@@ -307,8 +307,8 @@ event time, skills of participants, age of participants.
 
 <ul>
 
-**1.2.10.1.** System should provide another forum-like page which is a platform that users can write and share their thoughts. Also they can read texts that other users create.  
-**1.2.10.2.** System should redirect the users to the other websites if necessary by clicking links.  
+**1.2.9.1.** System should provide another forum-like page which is a platform that users can write and share their thoughts. Also they can read texts that other users create.  
+**1.2.9.2.** System should redirect the users to the other websites if necessary by clicking links.  
 
 </ul>
 
@@ -321,12 +321,12 @@ event time, skills of participants, age of participants.
 
 <ul>
 
-**1.2.11.1.** System shall notify users when their player/spectator applications are approved/rejected.  
-**1.2.11.2.**  System shall notify users for any related event happening around if they share their locations.   
-**1.2.11.3.** Users shall be notified if some people withdraw from an event after the event is signed as full. (Both registered users and users signed as want to attend but can’t register because of capacity)  
-**1.2.11.4.** Users shall be notified if the event they applied/selected to be a player/spectator is delayed/cancelled.  
-**1.2.11.5.** Users shall be notified when a user follows them.  
-**1.2.11.6.** Users shall be notified when a user comments on the discussion page of an event they created.  
+**1.2.10.1.** System shall notify users when their player/spectator applications are approved/rejected.  
+**1.2.10.2.**  System shall notify users for any related event happening around if they share their locations.   
+**1.2.10.3.** Users shall be notified if some people withdraw from an event after the event is signed as full. (Both registered users and users signed as want to attend but can’t register because of capacity)  
+**1.2.10.4.** Users shall be notified if the event they applied/selected to be a player/spectator is delayed/cancelled.  
+**1.2.10.5.** Users shall be notified when a user follows them.  
+**1.2.10.6.** Users shall be notified when a user comments on the discussion page of an event they created.  
 
 </ul>
 
