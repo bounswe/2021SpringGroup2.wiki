@@ -169,11 +169,10 @@
 
 <ul>
 
-**1.2.1.1.** System shall provide registration through Google and Facebook besides regular signup.  
-**1.2.1.2.** System shall ask for username, email and password for regular signup.  
-**1.2.1.3.** System shall send verification mail after regular signup.  
-**1.2.1.4.** System shall redirect users to profile creation page immediately after signup.  
-**1.2.1.5.** System shall not allow to sign up with same e-mail more than once at the same time. 
+**1.2.1.1.** System shall ask for username, email and password for regular signup.  
+**1.2.1.2.** System shall send verification mail after regular signup.  
+**1.2.1.3.** System shall redirect users to profile creation page immediately after signup.  
+**1.2.1.4.** System shall not allow to sign up with same e-mail more than once at the same time. 
  
 </ul>
 
@@ -185,7 +184,7 @@
 
 <ul>
 
-**1.2.2.1.** System shall allow users to sign in with Google, Facebook or email/username.  
+**1.2.2.1.** System shall allow users to sign in with email/username.  
 **1.2.2.2.** System shall allow users to logout by clicking a button.  
 
 </ul>
@@ -214,7 +213,7 @@
 
 **1.2.4.1.** System shall ask user their interests and skills while creating profile  
 **1.2.4.2.** Interests and skills shall be updated according to games registered to system by admins  
-**1.2.4.3.** System should allow users to give point or attributes to each other anonymously, so users can have foreknowledge about other people.  
+**1.2.4.3.** User profile shall display personal information, skills, badges, followers, followings and post history.   
 
 </ul>
 
@@ -229,8 +228,7 @@
 **1.2.5.1.** System should recommend sports events to the users according to their interests.  
 **1.2.5.2.** System shall send emails and push notifications when a registered event approaches.  
 **1.2.5.3.** System shall allow only event creators to create events.  
-**1.2.5.4.** System shall allow event creators to specify needed number of player, location of event,
-event time, skills of participants, age of participants.  
+**1.2.5.4.** System shall allow event creators to specify event type, needed number of players, location of event, event time, skills of participants, age range of participants.   
 **1.2.5.5** Events with needed users registered shall be signed as full, so other people can filter them.  
 
 </ul>
@@ -249,9 +247,8 @@ event time, skills of participants, age of participants.
 
 <ul>
 
-**1.2.6.1.1.** Events shall be filtered by user according to event type, appropriate age range, location, skill levels of attendees, current ratings of events and full or searching for player.  
+**1.2.6.1.1.**  Events shall be filtered by user according to event type, appropriate age range, location, date, hours, skill levels of attendees and availability (full or player needed).  
 **1.2.6.1.2.** Events shall be sorted with respect to name, time and location (e.g. from closer events to far away ones).  
-**1.2.6.1.3.** Events with needed users registered shall be signed as full, so other people can filter them.  
 
 </ul>
 
@@ -280,8 +277,7 @@ event time, skills of participants, age of participants.
 <ul>
 
 **1.2.7.1.** System shall recommend some websites to the users for their requirement needs.  
-**1.2.7.2.** System should allow users to rate sport equipment websites.  
-**1.2.7.3.** System shall allow filtering and sorting these equipment websites according to the name of the website and name of the sport.
+**1.2.7.2.** System shall allow filtering and sorting these equipment websites according to the name of the website and name of the sport.
 </ul>
 
 </details>
