@@ -300,23 +300,6 @@ event time, skills of participants, age of participants.
 
 </details>
 
-<details>
-  <summary><b>1.2.9 GUI</b>
-</summary>
-
-<ul>
-
-**1.2.9.1.** System shall allow users to use functionalities by a categorized sub-menu system.  
-**1.2.9.2.** System shall provide several subcategories that namely "main page", "events", "solutions", "contact us" and so on.  
-**1.2.9.3.** System shall provide minimized icons and small bars leading non-member users to get their login, signup, and pages which is the subset of all the functionalities. Members can reach their own profile by these buttons.  
-**1.2.9.4.** System should theme colors and they are changeable.  
-**1.2.9.5.** System should provide texts and texts are held block by block, and by moving the mouse scroll animations will be provided to have a better vision.  
-**1.2.9.6.** System should let the buttons which are used frequently are placed in more visible places with bigger sizes.  
-**1.2.9.7.** System should allow the play videos, see images and use the functionalities of some other websites like Youtube without visiting that website.  
-
-</ul>
-
-</details>
 
 <details>
   <summary><b>1.2.10 Other Functionalities</b>
