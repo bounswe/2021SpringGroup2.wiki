@@ -69,9 +69,8 @@
 <ul>
 
   **1.1.3.1.** Registered users shall have a personal profile page.<br>
-  **1.1.3.2.** Registered users should edit their profile page according to their interests and skills.<br>
-  **1.1.3.3.** Registered users shall not be blocked by the user to view a user's profile page.  
-  **1.1.3.4.** User should be registered in order to write comments under posts.<br>
+  **1.1.3.2.** Registered users shall not be blocked by the user to view a user's profile page.<br> 
+  **1.1.3.3.** User should be registered in order to write comments under posts.<br>
 
 
 </ul>
@@ -81,12 +80,36 @@
 <details>
 
 <summary><b>
-1.1.4. View Events
+1.1.4. Search
 </b></summary>
 <ul>
 
-  **1.1.4.1.** Users shall indicate the type of sport and location in order to filter events.<br>
-  **1.1.4.2.** Registered users shall specify their interests and skills to be able to get event recommendations.<br>
+  **1.1.4.1** Registered users shall use the search feature to find users or posts.<br>
+  
+</ul>
+
+</details>
+
+<details>
+
+<summary><b>
+1.1.5. Post
+</b></summary>
+<ul>
+
+<details>
+
+<summary><b>
+1.1.5.1 Event Post
+</b></summary>
+<ul>
+
+**1.1.5.1.1** Registered users shall enter the values of the event to create an event post.<br>
+**1.1.5.1.2** Event creators shall specify the type of sports events, manage location and type of sports events.<br>
+**1.1.5.1.3** Event creators shall select the participants among the applicants.<br>
+**1.1.5.1.4** Event creators shall report game results along with analytics.<br>
+**1.1.5.1.5** Users shall indicate the type of sport and location in order to filter events.<br>
+**1.1.5.1.6** Registered users shall specify their interests and skills to be able to get event recommendations.<br>
 
 </ul>
 
@@ -95,11 +118,18 @@
 <details>
 
 <summary><b>
-1.1.5. View Equipment Posts
+1.1.5.2 Equipment Post
 </b></summary>
 <ul>
 
-  **1.1.5.1.** Users shall indicate the type of sport and location in order to filter equipments.<br>
+**1.1.5.2.1** Registered users shall enter the values of the equipment to create an equipment post.<br>
+**1.1.5.2.2** Registered users shall select the proper post and enter the contents of a comment to enter a comment.<br>
+**1.1.5.2.3** Users shall indicate the type of sport and location in order to filter equipments.<br>
+**1.1.5.2.4** Registered users shall specify their interests and skills to be able to get equipment recommendations.<br>
+
+</ul>
+
+</details>
 
 </ul>
 
@@ -108,19 +138,19 @@
 <details>
 
 <summary><b>
-1.1.6. Manage Posts
+1.1.6. Notification
 </b></summary>
 <ul>
 
-  **1.1.6.1.** Event creators shall specify the type of sports events, manage location and type of sports events.<br>
-  **1.1.6.2.** Event creators shall select players among the applicants.<br>
-  **1.1.6.3.** Event creators shall report game results along with analytics.<br>
+**1.1.6.1** Registered users shall select which notifications that they will see.<br>
+**1.1.6.2** Registered users shall enable or disable all or a subset of notifications.<br>
 
 </ul>
 
 </details>
 
 </ul>
+
 
 ### 1.2. System Requirements
 
