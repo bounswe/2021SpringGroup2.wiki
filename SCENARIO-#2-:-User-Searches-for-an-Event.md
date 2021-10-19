@@ -15,11 +15,13 @@ Currently unemployed and bored out of his mind, Ali wants to play football while
 ## Goals
 * Ali wants to search for a football game he can play in.
 ## Acceptance Criteria
-* (**1.1.5.1.**) All users shall be able to list all events on the events page.
-* (**1.1.5.2.**) All users shall be able to filter events according to type of sport, location, badges.
-* (**1.2.6.1.1.**) Events shall be filtered by user according to event type, appropriate age range, location, skill levels of attendees, current ratings of events and full or searching for players.
-* (**1.2.6.1.8.**) Events shall be sorted with respect to name, time and location (e.g. from closer events to far away ones).
-* (**1.2.9**) GUI Requirements
+* (**1.1.4.1.**) Users shall indicate the type of sport and location in order to filter events.
+* (**1.2.6.1.1.**) Events shall be filtered by user according to event type, appropriate age range, location, date, hours, skill levels of attendees and availability (full or player needed).
+* (**1.2.6.1.2.**) Events shall be sorted with respect to name, time and location (e.g. from closer events to far away ones).
+* (**1.2.5.10.**) System shall allow only registered users to apply to events.
+* (**1.2.5.7.**) All users shall be allowed to list all events on the events page.
+* (**1.2.5.8.**) Event pages shall display the event creator, event location, sports field, applicants, participants and spectators of the event.
+
 
  
 
