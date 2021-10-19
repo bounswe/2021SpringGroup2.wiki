@@ -16,10 +16,11 @@ Melike is an assistant brand manager at a leading company. Working remotely for 
 # Acceptance Criteria
 * (**1.1.5.4.**) All users shall be able to see the event pages that includes event creator, location, participants and badges.  
 * (**1.1.5.5.**) All users shall be able to see the profile pages of the event participants.
-* (**1.1.5.7.**) Registered users shall be able to apply to join an event.
-* (**1.1.6.6.**) All participants shall be informed whether he/she is selected.
+* (**1.1.5.6.**) Registered users shall be able to apply to join an event.
+* (**1.1.7.4.**) All participants shall be informed whether he/she is selected.
+* (**1.2.4.3.**) User profile shall display personal information, skills, badges, followers, followings and post history.
+* (**1.2.10.1.**) System shall notify users when their player/spectator applications are approved/rejected.
 * (**2.4.3.**) Users shall be able to choose which of their personal data to be seen publicly.
-* (**1.2.9**) GUI Requirements
 
 # Scenario with Mockups
 ## Web Application
