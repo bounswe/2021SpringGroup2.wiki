@@ -248,7 +248,7 @@
 <ul>
 
 **1.2.7.1.** System shall recommend some websites to the users for their equipment needs.  
-**1.2.7.2.** System shall allow filtering and sorting the equipment websites according to the name of the website and name of the sport.
+**1.2.7.2.** System shall allow filtering and sorting the equipment websites according to the name of the website and name of the sport.<br>
 **1.2.7.3.** System shall allow equipment posts to be edited by their posters.
 
 </ul>
