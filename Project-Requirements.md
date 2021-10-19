@@ -326,6 +326,7 @@
 **1.2.12.2.** System shall allow users to block other users.
 
 </ul>
+</details>
 
 <details>
   <summary><b>1.2.13 Analytics</b>
