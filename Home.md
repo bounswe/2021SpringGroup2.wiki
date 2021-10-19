@@ -44,6 +44,6 @@
 ## 451 Meeting Notes
 | Meeting Number | Week | Date | Notes | 
 | :---: | :---: | :---: | :---: |
-| 1 | Week 1 | 19.10.2021 | [📝](https://github.com/bounswe/2021SpringGroup2/wiki/Meeting-Notes-%2316-(19.10.2021)) |
+| 1 | Week 1 | 19.10.2021 | [📝](https://github.com/bounswe/2021SpringGroup2/wiki/451-Meeting-Notes-%231-(19.10.2021)) |
 
 
