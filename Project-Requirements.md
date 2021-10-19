@@ -337,6 +337,7 @@
 **1.2.13.2.** System shall allow users to see the analytics for players, event creators and sports fields.
 
 </ul>
+</details>
 
 ## 2. Non-Functional Requirements
 
