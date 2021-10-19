@@ -70,50 +70,8 @@
 
   **1.1.3.1.** Registered users shall have a personal profile page.<br>
   **1.1.3.2.** Registered users should edit their profile page according to their interests and skills.<br>
-  **1.1.3.3.** Registered users shall be able to edit their profile page and password.  
-  **1.1.3.4.** Registered users shall be able to delete their accounts.   
-  **1.1.3.5.** Registered users shall be able to block other users.  
-  **1.1.3.6.** Registered users shall not be blocked by the user to view a user's profile page.  
-  **1.1.3.7.** Registered users shall be able to follow other users to be notified about the events they create.   
-  **1.1.3.8.** Registered users shall be able to list the users they blocked, they follow and those who follow them.   
-  **1.1.3.9.** Registered users shall be able to ask and answer questions on the discussion of any post.<br>
-  **1.1.3.10.** Registered users shall be able to give badges to post creator.<br>
-  **1.1.3.11.** User should be registered in order to write comments under posts.<br>
-
-
-</ul>
-
-</details>
-
-<details>
-<summary><b>
-1.1.4. Guests
-</b></summary>
-<ul>
-
-  **1.1.4.1.** Guests shall be able to view events list and event pages.<br>
-  **1.1.4.2.** Guests shall not be able to participate in any event.
-  
-
-</ul>
-
-</details>
-
-<details>
-
-<summary><b>
-1.1.5. View Events
-</b></summary>
-<ul>
-
-  **1.1.5.1.** All users shall be able to list all events on the events page.<br>
-  **1.1.5.2.** Users shall indicate the type of sport and location in order to filter events.<br>
-  **1.1.5.3.** Registered users shall specify their interests and skills to be able to get event recommendations.<br>
-  **1.1.5.4.** All users shall be able to see the event pages that include event creator, location, sports field, applicants, participants and spectators.<br>
-  **1.1.5.5.** All users shall be able to see the profile pages of the event creator, applicants, participants and spectators.<br>
-  **1.1.5.6.** Registered users shall be able to apply to join an event. <br>
-  **1.1.5.7.** Registered users shall be able to give badges to players.<br>
-  **1.1.5.8.** All users shall be able to see the analytics of any player, event creator or sports field.<br>
+  **1.1.3.3.** Registered users shall not be blocked by the user to view a user's profile page.  
+  **1.1.3.4.** User should be registered in order to write comments under posts.<br>
 
 
 </ul>
@@ -123,16 +81,12 @@
 <details>
 
 <summary><b>
-1.1.6. View Equipment Posts
+1.1.4. View Events
 </b></summary>
 <ul>
 
-  **1.1.6.1.** All users shall be able to list all equipment posts on the events page.<br>
-  **1.1.6.2.** Users shall indicate the type of sport and location in order to filter equipments.<br>
-  **1.1.6.3.** All users shall be able to see the equipment post pages that include post creator, location, title and content.<br>
-  **1.1.6.4.** All users shall be able to see the profile page of the post creator.<br>
-  **1.1.6.5.** All users shall be able to see the analytics of post creator.<br>
-
+  **1.1.4.1.** Users shall indicate the type of sport and location in order to filter events.<br>
+  **1.1.4.2.** Registered users shall specify their interests and skills to be able to get event recommendations.<br>
 
 </ul>
 
@@ -141,17 +95,26 @@
 <details>
 
 <summary><b>
-1.1.7. Manage Posts
+1.1.5. View Equipment Posts
 </b></summary>
 <ul>
 
-  **1.1.7.1.** Registered users shall be able to create event and equipment posts.<br>
-  **1.1.7.2.** Event creators shall specify the type of sports events, manage location and type of sports events.<br>
-  **1.1.7.3.** Event creators shall select players among the applicants.<br>
-  **1.1.7.4.** All participants shall be informed whether he/she is selected.<br>
-  **1.1.7.5.** Event creators shall report game results.<br>
-  **1.1.7.6.** Equipment post creators shall be able to edit title and content of their posts.<br>
+  **1.1.5.1.** Users shall indicate the type of sport and location in order to filter equipments.<br>
 
+</ul>
+
+</details>
+
+<details>
+
+<summary><b>
+1.1.6. Manage Posts
+</b></summary>
+<ul>
+
+  **1.1.6.1.** Event creators shall specify the type of sports events, manage location and type of sports events.<br>
+  **1.1.6.2.** Event creators shall select players among the applicants.<br>
+  **1.1.6.3.** Event creators shall report game results along with analytics.<br>
 
 </ul>
 
@@ -213,7 +176,9 @@
 
 **1.2.4.1.** System shall ask user their interests and skills while creating profile  
 **1.2.4.2.** Interests and skills shall be updated according to games registered to system by admins  
-**1.2.4.3.** User profile shall display personal information, skills, badges, followers, followings and post history.   
+**1.2.4.3.** User profile shall display personal information, skills, badges, followers, followings and post history.
+**1.2.4.4.** System shall allow users to edit their profile page and password.
+**1.2.4.5.** System shall allow users to delete their profiles.  
 
 </ul>
 
@@ -229,7 +194,12 @@
 **1.2.5.2.** System shall send emails and push notifications when a registered event approaches.  
 **1.2.5.3.** System shall allow only event creators to create events.  
 **1.2.5.4.** System shall allow event creators to specify event type, needed number of players, location of event, event time, skills of participants, age range of participants.   
-**1.2.5.5** Events with needed users registered shall be signed as full, so other people can filter them.  
+**1.2.5.5** Events with needed users registered shall be signed as full, so other people can filter them.
+**1.2.5.6** System shall allow guests to view the events list and individual event pages, without participating in them.
+**1.2.5.7** All users shall be allowed to list all events on the events page.
+**1.2.5.8** Event pages shall display the event creator, event location, sports field, applicants, participants and spectators of the event.
+**1.2.5.9** System shall allow all users to view the profile pages of the event creator, any of the applicants, participants and the spectators.
+**1.2.5.10** System shall allow only registered users to apply to events.
 
 </ul>
 
@@ -248,7 +218,8 @@
 <ul>
 
 **1.2.6.1.1.**  Events shall be filtered by user according to event type, appropriate age range, location, date, hours, skill levels of attendees and availability (full or player needed).  
-**1.2.6.1.2.** Events shall be sorted with respect to name, time and location (e.g. from closer events to far away ones).  
+**1.2.6.1.2.** Events shall be sorted with respect to name, time and location (e.g. from closer events to far away ones).
+
 
 </ul>
 
@@ -271,13 +242,15 @@
 </details>
 
 <details>
-  <summary><b>1.2.7 Sport Equipment Recommendations</b>
+  <summary><b>1.2.7 Equipments </b>
 </summary>
 
 <ul>
 
-**1.2.7.1.** System shall recommend some websites to the users for their requirement needs.  
+**1.2.7.1.** System shall recommend some websites to the users for their equipment needs.  
 **1.2.7.2.** System shall allow filtering and sorting these equipment websites according to the name of the website and name of the sport.
+**1.2.7.3.** System shall allow equipment posts to be edited by their posters.
+
 </ul>
 
 </details>
@@ -289,8 +262,8 @@
 <ul>
 
 **1.2.8.1.** System shall allow users to report some problems to event creators in the event.  
-**1.2.8.2.** System should allow users to report some bugs to administrators.  
-**1.2.8.3.** System should allow users to report some users for misusage.  
+**1.2.8.2.** System shall allow users to report some bugs to administrators.  
+**1.2.8.3.** System shall allow users to report some users for misusage.  
 
 </ul>
 
@@ -336,11 +309,32 @@
 <ul>
 
 **1.2.11.1.** There shall be badges that are given by the system after some milestones, that are given by the event creators at the end of the event and that are given by the users.   
-**1.2.11.2.** There should be badges that indicates bad behavior.  
+**1.2.11.2.** There should be badges that indicate bad behavior.
+**1.2.11.3** Only registered users shall be allowed to give badges to the creator of a post or to fellow players of an event.
 
 </ul>
 
 </details>
+
+<details>
+  <summary><b>1.2.12 User Interactions</b>
+</summary>
+
+<ul>
+
+**1.2.12.1.** System shall allow registered users to follow other users, so that they can be notified about the events created by the users they follow.
+**1.2.12.2.** System shall allow users to block other users.
+
+</ul>
+
+<details>
+  <summary><b>1.2.13 Analytics</b>
+</summary>
+
+<ul>
+
+**1.2.13.1.** System shall ask for and store analytics for players, event creators and sports fields after events.
+**1.2.13.2.** System shall allow users to see the analytics for players, event creators and sports fields.
 
 </ul>
 
