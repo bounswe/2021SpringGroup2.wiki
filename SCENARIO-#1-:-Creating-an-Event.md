@@ -17,7 +17,7 @@ After spending a couple of weeks with online games, Eren realized that his lifes
 * 1) Eren login to our website.
 * 2) He clicks on "Create event" because he and his friends wants only four football players.
 * 3) Eren specified sport type, date, hours and location of the football event. 
-* 4) Eren specified skills, count, age, gender and role of the players because they don't want many players or every type of players.
+* 4) Eren specified skills, count, and age  of the players because they don't want many players or every type of players.
 * 5) After some time, Eren has seen some notifications about application to his events on the website.
 
 
