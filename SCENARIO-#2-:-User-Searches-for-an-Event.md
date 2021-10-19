@@ -15,7 +15,7 @@ Currently unemployed and bored out of his mind, Ali wants to play football while
 ## Goals
 * Ali wants to search for a football game he can play in.
 ## Acceptance Criteria
-* (**1.1.4.1.**) Users shall indicate the type of sport and location in order to filter events.
+* (**1.1.5.1.5**) Users shall indicate the type of sport and location in order to filter events.
 * (**1.2.5.6.**) All users shall be allowed to list all events on the events page.
 * (**1.2.5.7.**) Event pages shall display the event creator, event location, sports field, applicants, participants and spectators of the event.
 * (**1.2.5.9.**) System shall allow only registered users to apply to events.
