@@ -192,14 +192,13 @@
 
 **1.2.5.1.** System should recommend sports events to the users according to their interests.  
 **1.2.5.2.** System shall send emails and push notifications when a registered event approaches.  
-**1.2.5.3.** System shall allow only event creators to create events.  
-**1.2.5.4.** System shall allow event creators to specify event type, needed number of players, location of event, event time, skills of participants, age range of participants.   
-**1.2.5.5** Events with needed users registered shall be signed as full, so other people can filter them.<br>
-**1.2.5.6** System shall allow guests to view the events list and individual event pages, without participating in them.<br>
-**1.2.5.7** All users shall be allowed to list all events on the events page.<br>
-**1.2.5.8** Event pages shall display the event creator, event location, sports field, applicants, participants and spectators of the event.<br>
-**1.2.5.9** System shall allow all users to view the profile pages of the event creator, any of the applicants, participants and the spectators.<br>
-**1.2.5.10** System shall allow only registered users to apply to events.
+**1.2.5.3.** System shall allow event creators to specify event type, needed number of players, location of event, event time, skills of participants, age range of participants.   
+**1.2.5.4** Events with needed users registered shall be signed as full, so other people can filter them.<br>
+**1.2.5.5** System shall allow guests to view the events list and individual event pages, without participating in them.<br>
+**1.2.5.6** All users shall be allowed to list all events on the events page.<br>
+**1.2.5.7** Event pages shall display the event creator, event location, sports field, applicants, participants and spectators of the event.<br>
+**1.2.5.8** System shall allow all users to view the profile pages of the event creator, any of the applicants, participants and the spectators.<br>
+**1.2.5.9** System shall allow only registered users to apply to events.
 
 </ul>
 
