@@ -19,13 +19,13 @@ After spending a couple of weeks with online games, Eren realized that his lifes
 * 3) Eren specified sport type, date, hours and location of the football event. 
 * 4) Eren specified skills, count, age, gender and role of the players because they don't want many players or every type of players.
 * 5) After some time, Eren has seen some notifications about application to his events on the website.
-* 6) Eren analysed applicants and approved them if he wants until the quota is full and the team are ready.
+
 
 ## Acceptance Criteria
 * (**1.2.5.3.**) System shall allow only event creators to create events.
 * (**1.2.5.4.**) System shall allow event creators to specify needed number of player, location of event, event time, skills of participants, age of participants.
 * (**1.1.5.5.**)  Events with needed users registered shall be signed as full, so other people can filter them.
-* (**1.2.9**)  GUI Requirements
+
 
 ## Scenario with Mockups
 ### Web 
