@@ -21,7 +21,7 @@
 ## Communication plan
 * You can find our plan in a nice table format in the following link: [Communication plan](https://github.com/bounswe/2021SpringGroup2/wiki/Communication-plan)
 
-## Meeting Notes
+## 352 Meeting Notes
 
 | Meeting Number | Week | Date | Notes | 
 | :---: | :---: | :---: | :---: |
@@ -41,5 +41,9 @@
 | 14 | Week 11 | 02.06.2021 | [📝](https://github.com/bounswe/2021SpringGroup2/wiki/Meeting-Notes-%2314-(02.06.2021)) |
 | 15 | Week 12 | 09.06.2021 | [📝](https://github.com/bounswe/2021SpringGroup2/wiki/Meeting-Notes-%2315-(09.06.2021)) |
 
+## 451 Meeting Notes
+| Meeting Number | Week | Date | Notes | 
+| :---: | :---: | :---: | :---: |
+| 1 | Week 1 | 19.10.2021 | [📝](https://github.com/bounswe/2021SpringGroup2/wiki/Meeting-Notes-%2316-(19.10.2021)) |
 
 
