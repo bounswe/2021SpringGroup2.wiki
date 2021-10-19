@@ -18,10 +18,9 @@ Fatih loves watching football and basketball games, both professional and amateu
 ## Goals
 * Fatih wants to create 2 teams of 6 by reviewing the applications he has received and approving 12 of them that he sees fit
 ## Acceptance Criteria
-* (**1.1.5.5.**) All users shall be able to see the profile pages of the event creator, applicants, participants and spectators.
-* (**1.1.5.8.**) All users shall be able to see the analytics of any player, event creator or sports field.
-* (**1.1.7.3.**) Event creators shall be able to select players among the applicants.
-* (**1.2.9**) GUI Requirements
+* (**1.1.6.2.**) Event creators shall select players among the applicants.
+* (**1.2.5.8.**) System shall allow all users to view the profile pages of the event creator, any of the applicants, participants and the spectators.
+* (**1.2.13.2.**) System shall allow users to see the analytics for players, event creators and sports fields.
 ## Scenario with Mockups
 ### Web 
 <img src="https://user-images.githubusercontent.com/43046947/115281402-9fc76580-a151-11eb-8664-c246eb315ccf.jpg" data-canonical-src="https://user-images.githubusercontent.com/43046947/115281402-9fc76580-a151-11eb-8664-c246eb315ccf.jpg" height="400" width="auto" /> <br> 
