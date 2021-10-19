@@ -176,8 +176,8 @@
 
 **1.2.4.1.** System shall ask user their interests and skills while creating profile  
 **1.2.4.2.** Interests and skills shall be updated according to games registered to system by admins  
-**1.2.4.3.** User profile shall display personal information, skills, badges, followers, followings and post history.
-**1.2.4.4.** System shall allow users to edit their profile page and password.
+**1.2.4.3.** User profile shall display personal information, skills, badges, followers, followings and post history.<br>
+**1.2.4.4.** System shall allow users to edit their profile page and password.<br>
 **1.2.4.5.** System shall allow users to delete their profiles.  
 
 </ul>
@@ -194,11 +194,11 @@
 **1.2.5.2.** System shall send emails and push notifications when a registered event approaches.  
 **1.2.5.3.** System shall allow only event creators to create events.  
 **1.2.5.4.** System shall allow event creators to specify event type, needed number of players, location of event, event time, skills of participants, age range of participants.   
-**1.2.5.5** Events with needed users registered shall be signed as full, so other people can filter them.
-**1.2.5.6** System shall allow guests to view the events list and individual event pages, without participating in them.
-**1.2.5.7** All users shall be allowed to list all events on the events page.
-**1.2.5.8** Event pages shall display the event creator, event location, sports field, applicants, participants and spectators of the event.
-**1.2.5.9** System shall allow all users to view the profile pages of the event creator, any of the applicants, participants and the spectators.
+**1.2.5.5** Events with needed users registered shall be signed as full, so other people can filter them.<br>
+**1.2.5.6** System shall allow guests to view the events list and individual event pages, without participating in them.<br>
+**1.2.5.7** All users shall be allowed to list all events on the events page.<br>
+**1.2.5.8** Event pages shall display the event creator, event location, sports field, applicants, participants and spectators of the event.<br>
+**1.2.5.9** System shall allow all users to view the profile pages of the event creator, any of the applicants, participants and the spectators.<br>
 **1.2.5.10** System shall allow only registered users to apply to events.
 
 </ul>
@@ -309,7 +309,7 @@
 <ul>
 
 **1.2.11.1.** There shall be badges that are given by the system after some milestones, that are given by the event creators at the end of the event and that are given by the users.   
-**1.2.11.2.** There should be badges that indicate bad behavior.
+**1.2.11.2.** There should be badges that indicate bad behavior.<br>
 **1.2.11.3** Only registered users shall be allowed to give badges to the creator of a post or to fellow players of an event.
 
 </ul>
@@ -322,7 +322,7 @@
 
 <ul>
 
-**1.2.12.1.** System shall allow registered users to follow other users, so that they can be notified about the events created by the users they follow.
+**1.2.12.1.** System shall allow registered users to follow other users, so that they can be notified about the events created by the users they follow.<br>
 **1.2.12.2.** System shall allow users to block other users.
 
 </ul>
@@ -334,7 +334,7 @@
 
 <ul>
 
-**1.2.13.1.** System shall ask for and store analytics for players, event creators and sports fields after events.
+**1.2.13.1.** System shall ask for and store analytics for players, event creators and sports fields after events.<br>
 **1.2.13.2.** System shall allow users to see the analytics for players, event creators and sports fields.
 
 </ul>
