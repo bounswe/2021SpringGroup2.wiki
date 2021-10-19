@@ -40,7 +40,7 @@ After spending a couple of weeks with online games, Eren realized that his lifes
 3) Eren specified skills, count, age, gender and role of the players.
 
 
-<img src="https://user-images.githubusercontent.com/56365449/115162616-e27f3400-a0a4-11eb-8b66-6ce79d4ab05e.PNG" data-canonical-src="https://user-images.githubusercontent.com/52797716/115156964-9d9cd280-a08f-11eb-9a31-47864cddc61d.jpg" height="400" width="auto" /> <br> 
+<img src="https://user-images.githubusercontent.com/56365449/137912314-ded93fa3-5605-4730-a045-0336648b6217.PNG" data-canonical-src="https://user-images.githubusercontent.com/52797716/115156964-9d9cd280-a08f-11eb-9a31-47864cddc61d.jpg" height="400" width="auto" /> <br> 
 
 
 4) Eren described the event and made some comment about it.  
@@ -54,9 +54,7 @@ After spending a couple of weeks with online games, Eren realized that his lifes
 
 <img src="https://user-images.githubusercontent.com/56365449/115162624-e7dc7e80-a0a4-11eb-8a39-d80542706ba0.PNG" data-canonical-src="https://user-images.githubusercontent.com/52797716/115156964-9d9cd280-a08f-11eb-9a31-47864cddc61d.jpg" height="400" width="auto" /> <br> 
 
-6) Eren analysed applicants and approved them if he wants.  
 
-<img src="https://user-images.githubusercontent.com/56365449/115162629-ead76f00-a0a4-11eb-95d1-96c9852be1f3.PNG" data-canonical-src="https://user-images.githubusercontent.com/52797716/115156964-9d9cd280-a08f-11eb-9a31-47864cddc61d.jpg" height="400" width="auto" /> <br> 
 
 ### Android App
 
@@ -71,8 +69,8 @@ After spending a couple of weeks with online games, Eren realized that his lifes
 
 3) Eren specified skills, count, age, gender and role of the players.
 
-<img src="https://user-images.githubusercontent.com/56487501/115296990-56344600-a164-11eb-8dcc-c5dbf7f8c5a7.PNG" height="400" width="auto" />  
-<img src="https://user-images.githubusercontent.com/56487501/115297000-592f3680-a164-11eb-806a-40a973e5b6d8.PNG" height="400" width="auto" /> <br>  
+<img src="https://user-images.githubusercontent.com/56365449/137913147-03d1be01-1911-4616-9618-803eb54ee862.PNG" height="400" width="auto" />  
+ <br>  
 
 4) Eren described the event and made some comment about it. 
 
@@ -83,8 +81,5 @@ After spending a couple of weeks with online games, Eren realized that his lifes
 
 <img src="https://user-images.githubusercontent.com/56365449/117580072-4f12af00-b0f6-11eb-9e78-1ea2fa18ca04.PNG" height="400" width="auto" /> <br>  
 
-6) Eren analysed applicants and approved them if he wants.
-
-<img src="https://user-images.githubusercontent.com/56487501/115297017-5e8c8100-a164-11eb-8e62-5a2d7845c6f9.PNG" height="400" width="auto" /> <br>  
 
 
