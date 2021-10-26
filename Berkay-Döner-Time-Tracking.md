@@ -1,3 +1,5 @@
+You can access my weekly efforts for CMPE451 [here](#cmpe451).
+# CMPE352
 My weeks are separated according to the homework deadlines, not the actual dates.  
 ## Week 1
 During the first week, we mostly spent our time learning Git and setting up Wiki pages. 
@@ -221,6 +223,22 @@ I also opened and closed some issues and modified the labels of the issues. Howe
 **Duration:** 7 Hours    
 **Type of Work:** Documentation  
 **Details:** I wrote my individual report over several days, which took me about 7 hours combined. I wrote a long report explaining all parts of my efforts in the assignment. I provided an executive summary, a learning progress, API codes and their explanations, sample requests, detailed list of my reviews and pull requests and issues.
-
-
-
+# CMPE451
+## Week-1
+### Task: Revising project requirements and mockup  
+**Duration:** 3 Hours   
+**Type of Work:** Documentation  
+**Details:** We had some incorrect and unnecessary requirements. We decided to fix these in the first week, also we decided to fix any errors in our mockups. I checked some of the requirements and the mockups I created in CMPE352.  
+## Week-2
+### Task: Revising project plan
+**Duration:** 2 Hours    
+**Type of Work:** Documentation  
+**Details:** We decided to fix our previous project plan, especially the tasks and the dates. We fixed our project plan with Necip and Doğukan.
+### Task: Study React 
+**Duration:** 5 Hours    
+**Type of Work:** Study  
+**Details:** I will be a part of the frontend team, I am familiar with HTML, CSS and JS; however, I am not familiar with React. So, I decided to go over some tutorials.
+### Task: Activity Stream&Wikidata Research 
+**Duration:** 1 Hour   
+**Type of Work:** Research  
+**Details:** We are expected to learn and use Activity Stream and Wikidata in our project. I decided to learn about them, I went over some videos and their official documentation.
