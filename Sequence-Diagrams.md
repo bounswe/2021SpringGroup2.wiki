@@ -1,13 +1,13 @@
 ### Posting a comment on discussion page
-![HOMEPAGE - Frame 13](https://user-images.githubusercontent.com/24585987/117585605-04a42900-b11c-11eb-9721-fb43c4b35bb0.png)
+![Flowchart - Frame 24](https://user-images.githubusercontent.com/52797716/139728673-7ae74271-4387-416d-9321-d42845ed2189.jpg) 
 ### Answering a comment on discussion page
-![HOMEPAGE - Frame 12](https://user-images.githubusercontent.com/24585987/117585600-00780b80-b11c-11eb-810b-679236eca86f.png)
+![Flowchart - Frame 12](https://user-images.githubusercontent.com/52797716/139728661-6af00494-d511-4673-8df5-a19a92962002.jpg)
 ### Giving a badge to another user
-![HOMEPAGE - Frame 11](https://user-images.githubusercontent.com/24585987/117585598-feae4800-b11b-11eb-8295-37d82d8367b6.png)
+![Flowchart - Frame 25](https://user-images.githubusercontent.com/52797716/139728656-3f03aa44-9c95-4e93-aaa6-b8f90d4a7d48.jpg)
 ### Following a user
-![HOMEPAGE - Frame 10](https://user-images.githubusercontent.com/24585987/117585597-fce48480-b11b-11eb-9581-01ce44296e48.png)
+![Flowchart - Frame 27](https://user-images.githubusercontent.com/52797716/139728636-62d4438a-04b3-48fb-8423-c8908eb32d41.jpg)
 ### Blocking a user
-![HOMEPAGE - Frame 9](https://user-images.githubusercontent.com/24585987/117585784-f73b6e80-b11c-11eb-9c22-64070653892f.png)
+![Flowchart - Frame 26](https://user-images.githubusercontent.com/52797716/139728301-314a5600-9518-4661-967e-131bd8384036.jpg)
 ### Fetching notifications and reading one
 ![seq1](https://user-images.githubusercontent.com/24585987/117585621-0cfc6400-b11c-11eb-9e2d-ee25911fc165.png)
 ### A notification is sent as a result of a user action
