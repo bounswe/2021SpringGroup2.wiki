@@ -66,4 +66,5 @@
 * Editing the communication plan (15 minutes)(Documentation-Organization)
 * Studying about Wikidata and Activity Stream (1 hour)(Research)
 * Redoing the Acceptance Criteria for my mockup scenario ([Scenario #2](https://github.com/bounswe/2021SpringGroup2/wiki/SCENARIO-%232-:-User-Searches-for-an-Event))
+## 26 October - 2 November
 
