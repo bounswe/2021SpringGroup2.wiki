@@ -1,3 +1,28 @@
+# CMPE451
+## 25.10.2021 - 31.10.2021
+| Task  | Duration | Type of Work | Additional |
+| ------------- | ------------- | ------------- | ------------- |
+| Setting up the app | 1 Hours | Implementation | [Issue](https://github.com/bounswe/2021SpringGroup2/issues/152#issue-1047967453) |
+| Setting up webpack and webpack serve | 3 Hours | Implementation | [Issue comment](https://github.com/bounswe/2021SpringGroup2/issues/152#issuecomment-963622260) |
+| Setting up the ui framework | 3 Hours | Implementation | [Issue Comment](https://github.com/bounswe/2021SpringGroup2/issues/152#issuecomment-963623392) |
+| Setting up the navigation (old version) | 1 Hours | Implementation |  |
+| Meeting | 1 Hours | Organization |  |
+
+## 1.11.2021 - 7.11.2021
+| Task  | Duration | Type of Work | Additional |
+| ------------- | ------------- | ------------- | ------------- |
+| Working with ui | 3 Hours | Implementation | I tried components of tailwind ui. I build some simple parts of homepage. |
+| Updating the navigation | 2 Hours | Implementation | I updated the react-router-dom and I created a better navigation.  [Issue Comment](https://github.com/bounswe/2021SpringGroup2/issues/152#issuecomment-963627026)  |
+| Migrating to mui | 3 Hours | Implementation | We decided to migrate to mui from tailwind [Issue Comment](https://github.com/bounswe/2021SpringGroup2/issues/152#issuecomment-963624270) |
+
+## 8.11.2021 - 14.11.2021
+| Task  | Duration | Type of Work | Additional |
+| ------------- | ------------- | ------------- | ------------- |
+| Pull request for frontend initialization | 30 minutes | Implementation | [Pull Request](https://github.com/bounswe/2021SpringGroup2/pull/151) |
+| Creating cards for events on the homepage | 1 Hours | Implementation | I updated the react-router-dom and I created a better navigation.  [Issue Comment](https://github.com/bounswe/2021SpringGroup2/issues/152#issuecomment-963627026)  |
+
+
+# CMPE352
 # Week 1 (22.3.2021 - 28.3.2021)
 | Task  | Duration | Type of Work |
 | ------------- | ------------- | ------------- |
