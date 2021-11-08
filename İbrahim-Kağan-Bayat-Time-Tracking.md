@@ -92,3 +92,40 @@ as spectator . (20 minute) (Design)
 * I prepared my individual milestone report in Latex. It was very hard with a lot of pictures. (8 hours, Documentation)
 
 * Clearly I can say that these two weeks are the toughest weeks in my university life. I met with a lot of things for the first time, and I think I learnt many new things while working on this project.
+
+
+# CMPE451
+## Until 09.11
+
+
+### Task: Updating RAM file
+**Duration:** 20 minutes  <br/>
+**Type of Work:** Planning, Documentation  <br/>
+**Details:** I have updated RAM file according to my role in our project team. [Issue](https://github.com/bounswe/2021SpringGroup2/issues/137) <br/>
+
+
+### Task: Revising project requirements
+**Duration:** 1 hour  <br/>
+**Type of Work:** Planning, Documentation <br/>
+**Details:** I revised our project requirements according to changes in plans. [Issue](https://github.com/bounswe/2021SpringGroup2/issues/130)<br/>
+
+
+### Task: Updating scenario 1
+**Duration:** 1 hour  <br/>
+**Type of Work:** Planning, Documentation <br/>
+**Details:** I have updated scenario 1 mockup and requirements ( acceptence criteria ) according to updated project plans.<br/> [Scenario1](https://github.com/bounswe/2021SpringGroup2/wiki/SCENARIO-%231-:-Creating-an-Event)<br/>[Issue](https://github.com/bounswe/2021SpringGroup2/issues/135) <br/>
+
+
+### Task: Initializing django
+**Duration:** 2 hours <br/>
+**Type of Work:** Research <br/>
+**Details:** I have downloaded and initialized my first django project according to django initialization wiki page and with these videos.<br/>
+* https://www.youtube.com/watch?v=LQTMqGns7Co&t=1s <br/>
+* https://www.youtube.com/watch?v=2FvIa4BADvA&t=209s <br/>
+
+
+### Task: Learning django
+**Duration:** 14 hours <br/>
+**Type of Work:** Research <br/>
+**Details:** I watched django videos and tried all of them in my first django project. I watched django videos and tried all of them in my first django project. <br/>
+https://www.youtube.com/watch?v=n-FTlQ7Djqc ( I watched first 14 videos from these video list) <br/>
