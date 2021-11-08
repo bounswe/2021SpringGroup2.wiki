@@ -19,7 +19,7 @@
 | Task  | Duration | Type of Work | Additional |
 | ------------- | ------------- | ------------- | ------------- |
 | Pull request for frontend initialization | 30 minutes | Implementation | [Pull Request](https://github.com/bounswe/2021SpringGroup2/pull/151) |
-| Creating cards for events on the homepage | 1 Hours | Implementation |   |
+| Creating cards for events on the homepage | 1 Hours | Implementation | [issue comment](https://github.com/bounswe/2021SpringGroup2/issues/143#issuecomment-963650671)  |
 
 
 # CMPE352
