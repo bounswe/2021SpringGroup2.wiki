@@ -19,7 +19,7 @@
 | Task  | Duration | Type of Work | Additional |
 | ------------- | ------------- | ------------- | ------------- |
 | Pull request for frontend initialization | 30 minutes | Implementation | [Pull Request](https://github.com/bounswe/2021SpringGroup2/pull/151) |
-| Creating cards for events on the homepage | 1 Hours | Implementation | I updated the react-router-dom and I created a better navigation.  [Issue Comment](https://github.com/bounswe/2021SpringGroup2/issues/152#issuecomment-963627026)  |
+| Creating cards for events on the homepage | 1 Hours | Implementation |   |
 
 
 # CMPE352
