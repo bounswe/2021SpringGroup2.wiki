@@ -68,3 +68,7 @@
 * Redoing the Acceptance Criteria for my mockup scenario ([Scenario #2](https://github.com/bounswe/2021SpringGroup2/wiki/SCENARIO-%232-:-User-Searches-for-an-Event))
 ## 26 October - 2 November
 
+## 2-9 November
+* Researching kotlin codes for implementing navigation bar icons (1 hour)(Research)
+* Adding navigation bar icon and redesigning the navigation bar(1 hour)(Implementation)
+* Taking meeting notes(30 minutes)(Documentation)
