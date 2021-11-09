@@ -118,4 +118,13 @@ deleted.(0.25 hours)
 * Approved get-blocked-users branch's pull request.
 
 # **CMPE451**
+# **Week 1** (26.10.2021 - 01.11.2021)
+### Task : Revising the Project Requirements (1 hour)
+* [Linked Issue](https://github.com/bounswe/2021SpringGroup2/issues/130)
+### Task : Ram Review and Update (1 hour) 
+* [Linked Issue](https://github.com/bounswe/2021SpringGroup2/issues/137)
 
+# **Week 2** (02.11.2021 - 08.11.2021)
+### Task : Initializing Android (4 hours)
+* [Linked Issue](https://github.com/bounswe/2021SpringGroup2/issues/146)
+# **Week 3** (09.11.2021 - 15.11.2021)
