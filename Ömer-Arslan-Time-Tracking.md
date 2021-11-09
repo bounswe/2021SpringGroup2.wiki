@@ -1,4 +1,4 @@
-# **Time Tracking**
+# **CMPE352**
 # **Week 1** (22.03.2021 - 28.03.2021)
 * Watched the git tutorial video from the given [link](https://www.youtube.com/watch?v=1ffBJ4sVUb4&ab_channel=HackersOnBoard). (1 hour)
 * Had a meeting on discord about discussing the assignment. (2 hours)
@@ -116,3 +116,6 @@ deleted.(0.25 hours)
 ### Task : Reviewing a Pull Request (0.5 hours)
 * Examined and reviewed get-blocked-users branch.
 * Approved get-blocked-users branch's pull request.
+
+# **CMPE451**
+
