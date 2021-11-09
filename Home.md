@@ -1,5 +1,9 @@
 # CMPE352 2021 Spring Group 2 Wiki
 
+<div align='left'>
+  <img src="https://user-images.githubusercontent.com/52797716/140935836-c313f1fe-f0ca-4dcf-a6a4-6848e5b36da6.png" alt="rebound" width="700" height="400">
+</div>
+
 ## Our Squad
 | | | | | | 
 | :---: | :---: | :---: | :---: | :---: |
