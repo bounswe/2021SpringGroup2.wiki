@@ -52,6 +52,7 @@
 * [Meeting Notes #1 (19.10.2021)](https://github.com/bounswe/2021SpringGroup2/wiki/451-Meeting-Notes-%231-(19.10.2021))
 * [Meeting Notes #2 (26.10.2021)](https://github.com/bounswe/2021SpringGroup2/wiki/451-Meeting-Notes-%232-(26.10.2021))
 * [Meeting Notes #3 (02.11.2021)](https://github.com/bounswe/2021SpringGroup2/wiki/451-Meeting-Notes-%233-(02.11.2021))
+* [Meeting Notes #4 (09.11.2021)](https://github.com/bounswe/2021SpringGroup2/wiki/451-Meeting-Notes-%234-(09.11.2021))
 
 
 # TA Meetings
