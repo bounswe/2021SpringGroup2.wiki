@@ -42,7 +42,7 @@
 
 * Author: Ege Can Kaya
 
-* Definition: Allows users to log in with their credentials to receive a JWT access token
+* Definition: Takes a set of user credentials and returns an access and refresh JSON web token pair to prove the authentication of those credentials.
 
 * Example Response Value:
     ```javascript
@@ -62,6 +62,38 @@
     | :---: | :---: | :---: | :---: |
     | username | Username | Body | String |
     | password | Password | Body | String |
+
+
+* Response Messages
+  * 200: OK.
+  * 401: Unauthorized.
+
+## Login (refresh JWT token)
+
+`POST 'api/token/refresh'`
+
+* Author: Ege Can Kaya
+
+* Definition: Takes a refresh type JSON web token and returns an access type JSON web token if the refresh token is valid.
+
+* Example Response Value:
+    ```javascript
+    {
+        "access": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNjM2ODI0NDUxLCJpYXQiOjE2MzY4MjM4NDgsImp0aSI6IjY3ZTRlZDE2NzQyYTQyYTZiOGY2OTBiZTFmMTUzZjQ1IiwidXNlcl9pZCI6NH0.J9WhNq04miuDSABsobZtPHS5drcXxcq0eQE6MH44-zU",
+        "refresh": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTYzODAzMzc1MSwiaWF0IjoxNjM2ODI0MTUxLCJqdGkiOiI0NjQ0MDFjNGY2ZjA0OTA3YjZlZTA3NDA0ZmQ0ZmI0MiIsInVzZXJfaWQiOjR9.r4q3jpcilwT6bqXupFqhSnu7pc58IzPNJXilnfwhwwM"
+    }
+    ```
+* Example Failure Value:
+    ```javascript
+    {
+        "detail": "Token is invalid or expired",
+        "code": "token_not_valid"
+    }
+    ```
+* Parameters
+    | Parameter | Description | Parameter Type | Data Type | 
+    | :---: | :---: | :---: | :---: |
+    | Refresh | Refresh type JWT token | Body | String |
 
 
 * Response Messages
