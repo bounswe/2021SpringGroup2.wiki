@@ -1,0 +1,26 @@
+## Register
+
+`POST '/user/create/'`
+
+* Author: Ege Can Kaya
+
+* Definition: Allows a user to register
+
+* Example Response Value:
+    ```javascript
+    {
+        "email": "egekaya@somemail.com",
+        "username": "egekaya"
+    }
+    ```
+* Parameters
+    | Parameter | Description | Parameter Type | Data Type | 
+    | :---: | :---: | :---: | :---: |
+    | username | Username of registering user | Body | String |
+    | email | Email address of registering user | Body | String |
+    | password | Password of registering user | Body | String |
+
+
+* Response Messages
+  * 201: Created.
+  * 400: Bad request.
