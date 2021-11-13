@@ -38,7 +38,7 @@
 
 ## Login (obtain JWT token)
 
-`POST 'api/token/obtain'`
+`POST 'api/token/obtain/'`
 
 * Author: Ege Can Kaya
 
@@ -70,7 +70,7 @@
 
 ## Login (refresh JWT token)
 
-`POST 'api/token/refresh'`
+`POST 'api/token/refresh/'`
 
 * Author: Ege Can Kaya
 
@@ -134,7 +134,7 @@
 
 ## Reset password (confirmation)
 
-`POST 'api/password/reset/confirm'`
+`POST 'api/password/reset/confirm/'`
 
 * Author: Ege Can Kaya
 
