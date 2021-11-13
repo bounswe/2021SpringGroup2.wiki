@@ -1,6 +1,6 @@
 ## Register
 
-`POST '/user/create/'`
+`POST 'api/user/create/'`
 
 * Author: Ege Can Kaya
 
