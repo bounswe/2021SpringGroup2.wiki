@@ -13,6 +13,17 @@
         "username": "egekaya"
     }
     ```
+* Example Failure Value:
+    ```javascript
+    {
+        "username": [
+            "This field is required."
+        ],
+        "password": [
+            "This field is required."
+        ]
+    }
+    ```
 * Parameters
     | Parameter | Description | Parameter Type | Data Type | 
     | :---: | :---: | :---: | :---: |
