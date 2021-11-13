@@ -99,3 +99,67 @@
 * Response Messages
   * 200: OK.
   * 401: Unauthorized.
+
+## Reset password (send mail)
+
+`POST 'api/password/reset/'`
+
+* Author: Ege Can Kaya
+
+* Definition: Provides a method to request a password reset token based on an e-mail address
+
+* Example Response Value:
+    ```javascript
+    {
+        "status": "OK"
+    }
+    ```
+* Example Failure Value:
+    ```javascript
+    {
+        "email": [
+        "We couldn't find an account associated with that email. Please try a different e-mail address."
+        ]
+    }
+    ```
+* Parameters
+    | Parameter | Description | Parameter Type | Data Type | 
+    | :---: | :---: | :---: | :---: |
+    | Email | Email address of user trying to reset their password | Body | String |
+
+
+* Response Messages
+  * 200: OK.
+  * 400: Bad request.
+
+## Reset password (confirmation)
+
+`POST 'api/password/reset/confirm'`
+
+* Author: Ege Can Kaya
+
+* Definition: Provides a method to reset a password based on a unique token
+
+* Example Response Value:
+    ```javascript
+    {
+        "status": "OK"
+    }
+    ```
+* Example Failure Value:
+    ```javascript
+    {
+        "detail": "Not found."
+    }
+    ```
+* Parameters
+    | Parameter | Description | Parameter Type | Data Type | 
+    | :---: | :---: | :---: | :---: |
+    | Password | New password for the user | Body | String |
+    | Token | Token received by email by the user allowing them to choose a new password | Body | String |
+
+
+* Response Messages
+  * 200: OK.
+  * 400: Bad request.
+  * 404: Not found.
