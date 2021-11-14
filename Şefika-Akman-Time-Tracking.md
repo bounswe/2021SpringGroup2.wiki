@@ -2,10 +2,10 @@
 
 ## 07.11.2021 - 14.11.2021
 
-### Task: Team Meeting (6 Hours)
-
 ### Task: Learning React (1 Hour)
 * I watched videos and read documents.
+
+### Task: Team Meeting (6 Hours)
 
 ### Task: Creating NavigationPart of the Project
 * Pull request: #169
