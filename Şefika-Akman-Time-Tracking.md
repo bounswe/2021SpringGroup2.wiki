@@ -1,3 +1,37 @@
+# CMPE 451
+
+## 07.11.2021 - 14.11.2021
+
+### Task: Team Meeting (6 Hours)
+
+### Task: Learning React (1 Hour)
+* I watched videos and read documents.
+
+### Task: Creating NavigationPart of the Project
+* Pull request: #169
+* I have added logo, home page button, personal page button, notifications button, search button and sign up button.
+
+## 25.10.2021 - 31.10.2021
+
+### Task: Team Meeting (1 Hour)
+
+### Task: Learning React (2 Hours)
+* I watched videos and read documents.
+
+## 1.11.2021 - 7.11.2021
+
+### Task: UI Implementation Help (1 Hour)
+* I did my own repository research and write them to my repository reseaarch page.
+
+### Task: Learning React (3 Hours)
+* I watched videos and read documents.
+
+### Task: Editing RAM and Project Plan
+* We have orginized RAM and project plan.
+
+
+# CMPE 352
+
 ## _WEEK 1 (22.03.2021 - 28.03.2021)_
 
 ### Task: Team Meeting (2 Hours)
