@@ -29,7 +29,8 @@
 * [Class Diagram](https://github.com/bounswe/2021SpringGroup2/wiki/Class-Diagram)
 * [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup2/wiki/Sequence-Diagrams)
 * [Use Case Diagram](https://github.com/bounswe/2021SpringGroup2/wiki/Use-Case-Diagram)
-* [API Documentation](https://github.com/bounswe/2021SpringGroup2/wiki/API-Documentation)
+* [Simple App API Documentation](https://github.com/bounswe/2021SpringGroup2/wiki/API-Documentation)
+* [Rebound API Documentation](https://github.com/bounswe/2021SpringGroup2/wiki/Rebound-API-documentation)
 
 # Team Meetings
 ## 352 Meeting Notes
