@@ -72,3 +72,10 @@
 * Researching kotlin codes for implementing navigation bar icons (1 hour)(Research)
 * Adding navigation bar icon and redesigning the navigation bar(1 hour)(Implementation)
 * Taking meeting notes(30 minutes)(Documentation)
+## 9-16 November
+* Implementing Signup Activity(2 hours)(Implementation)
+* Layout work(1 hour)(Implementation)
+* Preparing for presentation(1 hour)(Preperation)
+* Presenting the android portion of our app(10 minutes)(Presentation)
+* Taking meeting notes(30 minutes)(Documentation)
+
