@@ -1,3 +1,5 @@
+# CMPE352
+
 ## Week 1
 
 **Task: Creating discord page.**
@@ -296,6 +298,7 @@ Work: Project-plan enhanced with more details. Every subject is assigned to a te
 
 Duration: 2 Hours
 
+# CMPE451
 
 
 
