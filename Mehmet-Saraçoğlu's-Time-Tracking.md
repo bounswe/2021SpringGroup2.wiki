@@ -300,7 +300,39 @@ Duration: 2 Hours
 
 # CMPE451
 
+## Week 1
 
+**Task: Updating the user-system requirements**
+
+Type of Work: Organization
+
+Work: System requirements are discussed again over the class diagrams we created before. We agreed that some of the user requirements must be deleted or moved to the system requirement section.
+
+Duration: 2 Hours
+
+## Week 2
+
+**Task: Revising the user-system requirements**
+
+Work: I added some user requirements, deleted some of the existing ones, and moved to the other sections if necessary.
+
+Duration: 4 Hours
+
+## Week 3 - 4 - 5
+
+**Task: Studying Kotlin Language**
+
+Work: I studied Kotlin over its documentation.,
+
+Duration: 10 Hours for each week
+
+## Week 6
+
+**Task: Adding create-event page to existing Android code**
+
+Work: I added a simple create-event page to our code. I arranged the front-end elements and attached their functionality to those.
+
+Duration: 7 Hours
 
 
 
