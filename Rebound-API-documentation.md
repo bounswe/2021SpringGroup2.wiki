@@ -405,5 +405,39 @@
   * 400: Bad request.
 
 
+## View profile
+
+`GET 'api/users/<username>/'`
+
+* Author: Ege Can Kaya
+
+* Definition: Views the profile of a user
+
+* Example Response Value:
+    ```javascript
+    {
+        "first_name": "Ege",
+        "last_name": "Kaya",
+        "bio": "Hello, I love sports.",
+        "fav_sport_1": "football",
+        "fav_sport_2": "basketball",
+        "fav_sport_3": "tennis",
+        "location": "Istanbul"
+    }
+    ```
+* Example Failure Value:
+    ```javascript
+
+    ```
+* Parameters
+    | Parameter | Description | Parameter Type | Data Type | 
+    | :---: | :---: | :---: | :---: |
+    | username | Username of profile to view | Path | String |
+
+
+* Response Messages
+  * 200: OK.
+  * 204: No content.
+
 
 
