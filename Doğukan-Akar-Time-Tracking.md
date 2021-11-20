@@ -20,6 +20,16 @@
 | ------------- | ------------- | ------------- | ------------- |
 | Pull request for frontend initialization | 30 minutes | Implementation | [Pull Request](https://github.com/bounswe/2021SpringGroup2/pull/151) |
 | Creating cards for events on the homepage | 1 Hours | Implementation | [issue comment](https://github.com/bounswe/2021SpringGroup2/issues/143#issuecomment-963650671)  |
+| Creating a profile page | 4 Hours | Implementation | [issue](https://github.com/bounswe/2021SpringGroup2/issues/163)  |
+| Creating signup page | 4 Hours | Implementation | [issue](https://github.com/bounswe/2021SpringGroup2/issues/155) and [pull request](https://github.com/bounswe/2021SpringGroup2/pull/157)  |
+| Trying to serve the frontend on server within django | 15 Hours | Implementation | I had already created the structure for serving the frontend project as static files on the django server using some routes. I tried it and it was working. But in our dockerized django app I couldn't do that. After hours of work we found that the problem was on the gunicorn, a tool on the docker. |
+
+## 15.11.2021 - 22.11.2021
+| Task  | Duration | Type of Work | Additional |
+| ------------- | ------------- | ------------- | ------------- |
+| Trying to serve the frontend on server within django | 5 Hours | Implementation | I spent some time for this again. |
+| Making sign up page work with backend | 4 Hours | Implementation | [issue](https://github.com/bounswe/2021SpringGroup2/issues/155) and [pull request](https://github.com/bounswe/2021SpringGroup2/pull/193)  |
+| Moving frontend project to development branch | 1 Hours | Implementation | [pull request](https://github.com/bounswe/2021SpringGroup2/pull/177)  |
 
 
 # CMPE352
