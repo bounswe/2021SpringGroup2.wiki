@@ -134,5 +134,9 @@ deleted.(0.25 hours)
 ### Task: Changing App Icon and App Name (0.5 hours)
 * [Linked Issue](https://github.com/bounswe/2021SpringGroup2/issues/165)
 # **Week 3** (09.11.2021 - 15.11.2021)
+### Task : Meeting with our team (5 hours)
+* Discussed about the harmony between Backend, Frontend and Android structures.
+* Created ReboundAPI documentation on wiki page.
+* Prepared to the customer presentation.
 ### Task : Connecting to Network (15 hours)
 * [Linked Pull Request](https://github.com/bounswe/2021SpringGroup2/pull/198)
