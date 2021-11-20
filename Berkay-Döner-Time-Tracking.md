@@ -1,6 +1,7 @@
-You can access my weekly efforts for CMPE451 [here](#cmpe451).
-# CMPE352
+<details>
+<summary><b>CMPE352</b></summary>
 My weeks are separated according to the homework deadlines, not the actual dates.  
+
 ## Week 1
 During the first week, we mostly spent our time learning Git and setting up Wiki pages. 
 ### Task: Git Study&Research  
@@ -223,22 +224,103 @@ I also opened and closed some issues and modified the labels of the issues. Howe
 **Duration:** 7 Hours    
 **Type of Work:** Documentation  
 **Details:** I wrote my individual report over several days, which took me about 7 hours combined. I wrote a long report explaining all parts of my efforts in the assignment. I provided an executive summary, a learning progress, API codes and their explanations, sample requests, detailed list of my reviews and pull requests and issues.
-# CMPE451
+</details>
+<details>
+<summary><b>CMPE451</b></summary>
+
 ## Week-1
 ### Task: Revising project requirements and mockup  
 **Duration:** 3 Hours   
 **Type of Work:** Documentation  
-**Details:** We had some incorrect and unnecessary requirements. We decided to fix these in the first week, also we decided to fix any errors in our mockups. I checked some of the requirements and the mockups I created in CMPE352.  
+**Details:** We had some incorrect and unnecessary requirements. We decided to fix these in the first week, also we decided to fix any errors in our mockups. I checked some of the requirements and the mockups I created in CMPE352. I discussed my additions and modifications at: [Revising requirements](https://github.com/bounswe/2021SpringGroup2/issues/130#issuecomment-946139547), [Revising requirements-2](https://github.com/bounswe/2021SpringGroup2/issues/130#issuecomment-946163191) and [Revising Scenario#3](https://github.com/bounswe/2021SpringGroup2/issues/131)
 ## Week-2
 ### Task: Revising project plan
 **Duration:** 2 Hours    
 **Type of Work:** Documentation  
-**Details:** We decided to fix our previous project plan, especially the tasks and the dates. We fixed our project plan with Necip and Doğukan.
+**Details:** We decided to fix our previous project plan, especially the tasks and the dates. We fixed our project plan with Necip and Doğukan. This is discussed in [Rework of the project plan](https://github.com/bounswe/2021SpringGroup2/issues/136)
 ### Task: Study React 
 **Duration:** 5 Hours    
 **Type of Work:** Study  
-**Details:** I will be a part of the frontend team, I am familiar with HTML, CSS and JS; however, I am not familiar with React. So, I decided to go over some tutorials.
+**Details:** I will be a part of the frontend team, I am familiar with HTML, CSS and JS; however, I am not familiar with React. So, I decided to go over some tutorials. I followed this detailed [tutorial](https://www.youtube.com/watch?v=4UZrsTqkcW4&t=19948s).
 ### Task: Activity Stream&Wikidata Research 
 **Duration:** 1 Hour   
 **Type of Work:** Research  
-**Details:** We are expected to learn and use Activity Stream and Wikidata in our project. I decided to learn about them, I went over some videos and their official documentation.
+**Details:** We are expected to learn and use [Activity Stream](https://www.w3.org/TR/activitystreams-core/) and [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page)in our project. I decided to learn about them, I went over some videos and their official documentation.
+## Week-3
+### Task: Study React
+**Duration:** 5 Hours    
+**Type of Work:** Study  
+**Details:** I finished the tutorial and implemented the demo in the tutorial on my local system as an exercise.  
+### Task: Revising Sequence Diagrams 
+**Duration:** 3 Hours    
+**Type of Work:** Documentation  
+**Details:** After the lecture about the sequence diagrams, I noticed that my sequence diagrams did not include any database actor even though there were connections with the database, therefore I decided to add database actor to the sequence diagrams I created in CMPE352:
+* [Revising "Blocking a user" sequence diagram](https://github.com/bounswe/2021SpringGroup2/issues/138)
+* [Revising "Following a user" sequence diagram](https://github.com/bounswe/2021SpringGroup2/issues/139)
+* [Revising "Giving a badge to another user" sequence diagram](https://github.com/bounswe/2021SpringGroup2/issues/140)
+* [Revising "Answering a comment on discussion page" sequence diagram](https://github.com/bounswe/2021SpringGroup2/issues/141)
+* [Revising "Posting a comment on discussion page" sequence diagram](https://github.com/bounswe/2021SpringGroup2/issues/142)  
+
+I also changed the logic of some of these sequence diagrams.  
+### Task: Study Tailwind CSS 
+**Duration:** 1 Hour    
+**Type of Work:** Study  
+**Details:** As a more experienced frontend developer, Doğukan suggested us Tailwind CSS for the designs of the frontend pages. I explored some basic components such as headers and search bars from the [official documentation](https://tailwindcss.com/docs). I thought this library was advanced and Şefika and I would have difficulty with keeping up with Doğukan using such a complex library. After my comment, Doğukan decided to use Material UI library.
+## Week-4
+### Task: Study Material UI
+**Duration:** 3 Hour    
+**Type of Work:** Study  
+**Details:** As we decided to use Material UI as the design library, I learned more about it by following it [official documentation](https://mui.com/). I read about its components and installed it to my system.  
+### Task: Designing&Implementing the home page of frontend
+**Duration:** 3 Hours    
+**Type of Work:** Implementation  
+**Details:** I implemented a home page structure where sports can be seen in a grid. 12 events are fetched and users can move between these with backward and forward buttons. I made an API request to the Decathlon API to get the sport images, titles and descriptions. I made a research and decided that the Grid and Card components of Material UI could be used for the design. Doğukan also helped me during the implementation as he is more experienced. I discussed my progress in the home page in
+ [#143](https://github.com/bounswe/2021SpringGroup2/issues/143). I also opened the pull request [#171](https://github.com/bounswe/2021SpringGroup2/pull/171)
+
+### Task: Implementing the login page
+**Duration:** 3 Hours    
+**Type of Work:** Implementation  
+**Details:** I designed a simple login page with username and password fields. I decided to use the Paper component of Material UI as the layout and TextFields as the text inputs. I also included the relevant links to navigate to the register and forgot password page. I reported my progress in
+[#153](https://github.com/bounswe/2021SpringGroup2/issues/153). I also opened a pull request for the task in [#183](https://github.com/bounswe/2021SpringGroup2/pull/183).
+
+## Week-5
+
+### Task: Reviewing pull requests
+**Duration:** 1 Hour    
+**Type of Work:** Documentation  
+**Details:** I reviewed the pages Doğukan implemented and gave some feedback, discussed in [#151](https://github.com/bounswe/2021SpringGroup2/pull/151), [#157](https://github.com/bounswe/2021SpringGroup2/pull/157) and [#194](https://github.com/bounswe/2021SpringGroup2/pull/194).
+
+### Task: Adding events to the home page
+**Duration:** 1.5 Hours    
+**Type of Work:** Implementation  
+**Details:** I had designed to have a grid where events can be seen in Cards similar to the sports before but I had not implemented it. Therefore, I decided to include event cards with dummy data to the home page.
+
+### Task: Implementing the forgot password page
+**Duration:** 4 Hours    
+**Type of Work:** Implementation  
+**Details:** I designed a dynamic form page where users first write their emails and then their new passwords if the token sent to their email is correctly given. This page was hard to implement because it had two stages and it displayed error messages for any errors. I discussed my progress in [#179](https://github.com/bounswe/2021SpringGroup2/issues/179). I also opened a pull request for the task here [#184](https://github.com/bounswe/2021SpringGroup2/pull/184).
+
+### Task: Implementing the create event page
+**Duration:** 2.5 Hours    
+**Type of Work:** Implementation  
+**Details:** I designed a simple form page for creating events. I used different types of fields such as Date and Time pickers. I also included an autocomplete dropdown for sport type, where I fetched the available sports with Decathlon API. I discussed my progress in [#181](https://github.com/bounswe/2021SpringGroup2/issues/181). Related pull request is in [#170](https://github.com/bounswe/2021SpringGroup2/pull/170).
+
+### Task: Improving the design of the homepage and event card layouts
+**Duration:** 1 Hour    
+**Type of Work:** Implementation  
+**Details:** Since the contents of the recently added event cards were not organized, I decided to fix the design of these cards. I opened a pull request for this task in [#182](https://github.com/bounswe/2021SpringGroup2/pull/182).  
+
+## Week-6
+### Task: Connection to the backend
+**Duration:** 1 Hour    
+**Type of Work:** Implementation  
+**Details:** Since a working version of the backend was deployed very late, I had to connect my pages in a short time. I already had written some of the general structure of the controllers for the backend endpoints with API documentation, so I quickly made some small modifications and managed to connect them. I connected the login and forgot password pages to relevant endpoints. I could not connect the create event page and events in the frontend to the backend because their API documentation was not written and I could not read their implementations in such a short time.  
+### Task: Contribution to the group milestone report
+**Duration:** 4 Hours    
+**Type of Work:** Documentation  
+**Details:** I have contributed heavily to the milestone report, especially to the executive summary, evaluation of the status of deliverables and addressed requirements parts. I also wrote my personal contribution, put the frontend pages I worked on to the report and fixed the general structure of the report. [#201](https://github.com/bounswe/2021SpringGroup2/issues/201), [#199](https://github.com/bounswe/2021SpringGroup2/issues/199)
+### Task: Writing the individual milestone report
+**Duration:** 2 Hours    
+**Type of Work:** Documentation  
+**Details:** I wrote my personal milestone report where I explained my contributions in detail and explained my implementations together with images of the pages I implemented.
+</details>
