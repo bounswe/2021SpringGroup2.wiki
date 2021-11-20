@@ -140,3 +140,4 @@ deleted.(0.25 hours)
 * Prepared to the customer presentation.
 ### Task : Connecting to Network (15 hours)
 * [Linked Pull Request](https://github.com/bounswe/2021SpringGroup2/pull/198)
+# **Week 4** (15.11.2021 - 21.11.2021)
