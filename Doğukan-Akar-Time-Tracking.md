@@ -28,7 +28,7 @@
 | Task  | Duration | Type of Work | Additional |
 | ------------- | ------------- | ------------- | ------------- |
 | Trying to serve the frontend on server within django | 5 Hours | Implementation | I spent some time for this again. |
-| Making sign up page work with backend | 4 Hours | Implementation | [issue](https://github.com/bounswe/2021SpringGroup2/issues/155) and [pull request](https://github.com/bounswe/2021SpringGroup2/pull/193)  |
+| Making sign up page work with backend | 5 Hours | Implementation | [issue](https://github.com/bounswe/2021SpringGroup2/issues/155) and [pull request](https://github.com/bounswe/2021SpringGroup2/pull/193)  |
 | Moving frontend project to development branch | 1 Hours | Implementation | [pull request](https://github.com/bounswe/2021SpringGroup2/pull/177)  |
 
 
