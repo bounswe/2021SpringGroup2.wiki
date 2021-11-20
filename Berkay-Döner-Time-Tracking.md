@@ -245,7 +245,7 @@ I also opened and closed some issues and modified the labels of the issues. Howe
 ### Task: Activity Stream&Wikidata Research 
 **Duration:** 1 Hour   
 **Type of Work:** Research  
-**Details:** We are expected to learn and use [Activity Stream](https://www.w3.org/TR/activitystreams-core/) and [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page)in our project. I decided to learn about them, I went over some videos and their official documentation.
+**Details:** We are expected to learn and use [Activity Stream](https://www.w3.org/TR/activitystreams-core/) and [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page) in our project. I decided to learn about them, I went over some videos and their official documentation.
 ## Week-3
 ### Task: Study React
 **Duration:** 5 Hours    
