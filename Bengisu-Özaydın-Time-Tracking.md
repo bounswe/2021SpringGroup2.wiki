@@ -1,3 +1,71 @@
+# CMPE451
+### Week 1
+* ( _2.0 hr_ | communication )
+   *  Participating in group Discord meeting. 
+      * Discussed about revisions to requirements and RAM.
+* ( _1.0 hr_ | documentation )
+   *  Revising user requirements. Please see [#130](https://github.com/bounswe/2021SpringGroup2/issues/130).
+* ( _1.0 hr_ | documentation )
+   *  Updating RAM. Please see [#137](https://github.com/bounswe/2021SpringGroup2/issues/137).
+* ( _0.5 hr_ | documentation )
+   *  Review and update of "Scenario 4: Event creator selects from applicants". Please see [#134](https://github.com/bounswe/2021SpringGroup2/issues/134).
+
+
+### Week 2
+* ( _2.0 hr_ | communication )
+   *  Participating in group Discord meeting. 
+* ( _3.0 hr_ | study )
+   *  Studying Django since I will be working on the backend. Followed official documentation and [this video](https://www.youtube.com/watch?v=rHux0gMZ3Eg).
+* ( _0.5 hr_ | study )
+   *  Studying Activity Stream from various resources including lecture notes.
+* ( _0.5 hr_ | study )
+   *  Studying Wikidata from various resources including lecture notes.
+
+
+### Week 3
+* ( _2.0 hr_ | communication )
+   *  Participating in group Discord meeting. 
+      * Informing the backend team about the initialization of the backend project.
+* ( _1.0 hr_ | implementation )
+   *  Initializing the backend structure. Please see [#144](https://github.com/bounswe/2021SpringGroup2/issues/144).
+* ( _1.0 hr_ | documentation )
+   *  Documenting a [Django guide](https://github.com/bounswe/2021SpringGroup2/wiki/Django-Guide). Please see [#145](https://github.com/bounswe/2021SpringGroup2/issues/145).
+
+
+
+### Week 4
+* ( _2.0 hr_ | communication )
+   *  Participating in group Discord meeting. 
+      * Discussion about app name and logo.
+* ( _1.0 hr_ | communication )
+   *  Participating in backend meeting. 
+      * Discussion about roles and APIs for the first milestone.
+* ( _3.0 hr_ | implementation )
+   *  Working on local Postgres.
+   *  Setting up Docker.
+   *  Working on login API.
+
+
+### Week 5
+* ( _2.0 hr_ | communication )
+   *  Participating in group Discord meeting. 
+      * Discussion about app name and logo.
+* ( _1.0 hr_ | communication )
+   *  Participating in backend meeting. 
+      * Discussion about roles and APIs for the first milestone.
+* ( _1.0 hr_ | implementation )
+   *  Working on edit profile page functionality.
+
+### Week 6
+* ( _6.0 hr_ | communication, documentation, implementation )
+   *  Participating in group Discord meeting. 
+      *  Working on various issues before customer meeting.
+      *  Working on milestone deliverables.
+
+
+
+
+# CMPE352
 ### Week 1
 * ( _2.0 hr_ | team )
    *  Participating in team Discord meeting. 
