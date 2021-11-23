@@ -1,4 +1,3 @@
-
 ## Get event by id
 
 `GET 'eventposts/<id of event>'`
@@ -9,23 +8,44 @@
 
 * Example Response Value:
     ```javascript
-   {
-    "id": 2,
-    "content": "Event123",
-    "title": "Event123",
-    "creation_date": "2021-11-01T19:05:38Z",
-    "location": "EventLoc",
-    "date": "2021-11-01T19:06:17Z",
-    "duration": "19:06:33",
-    "sport": "sport",
-    "age_group": 8,
-    "player_capacity": 5,
-    "spec_capacity": 4,
-    "players": 7,
-    "spectators": 6,
-    "latitude": 6.0,
-    "longitude": 5.0,
-    "owner": 1 }
+    {
+        "@context": "https://www.w3.org/ns/activitystreams",
+        "summary": "Sally created an event",
+        "type": "Create",
+        "actor": {
+            "type": "Person",
+            "name": "Sally"
+        },
+        "object": {
+            "type": "Event",
+            "name": "A Simple Event",
+            "postId": "",
+            "ownerId": "",
+            "content": "",
+            "title": "Beginner friendly tennis game",
+            "creationDate": "2014-11-31T23:00:00-08:00",
+            "lastUpdateDate": "2014-11-31T23:00:00-08:00",
+            "numberOfClicks": 0,
+            "location": {
+                "name": "Etiler Tennis Club",
+                "type": "Place",
+                "longitude": 12.34,
+                "latitude": 56.78,
+                "altitude": 90,
+                "units": "m"
+            },
+            "eventDate": "2014-12-31T23 00 00-08 00",
+            "eventSport": "Tennis",
+            "eventMinAge": 16,
+            "eventMaxAge": 18,
+            "eventMinSkillLevel": 1,
+            "eventMaxSkillLevel": 5,
+            "eventPlayerCapacity": 12,
+            "eventSpectatorCapacity": 12,
+            "eventApplicants": [1,2,3],
+            "eventPlayers": [1,2,3]
+        }
+    } 
     ```
 
 
