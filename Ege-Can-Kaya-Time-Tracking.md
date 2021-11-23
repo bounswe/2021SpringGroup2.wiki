@@ -1,4 +1,28 @@
 # Personal Effort Report
+# 451
+## 19-26 October
+* Editing the RAM, updating my roles (15 minutes)(Documentation)
+* Researching about Wikidata and Activity Stream (1 hour)(Research)
+## 26 October - 2 November
+* Studying Django (following the DJ4E course) (2 hours)(Research)
+## 2-9 November
+* Studying Django (following the DJ4E course) (1 hour)(Research)
+* Implementing the back end of register functionality (1 hour)(Implementation)
+* Implementing the back end of log in functionality (1 hour)(Implementation)
+* Implementing the User model in the back end (30 minutes)(Implementation)
+## 9-16 November
+* Implementing the forgot password functionality (2 hours)(Implementation)
+* Implementing the profile view functionality (1 hour)(Implementation)
+* Merging the back end team's implementations, fixing conflicts, fixing the file hierarchy (30 minutes)(Implementation)
+* Attempting to integrate the React front end with the Django back end (2 hours)(Implementation)
+* Contributing to the remote deployment of the back end (1 hour)(Implementation)
+* Very short presentation about back end status (5 minutes)(Presentation)
+* Writing the API documentation of the endpoints I implemented (30 minutes)(Documentation)
+## 16-23 November
+* Writing the back end status and back end moving forward parts of executive summary(30 minutes)(Documentation)
+* Evaluating the tools that the back end used in the milestone report (30 minutes)(Documentation)
+* Writing the API documentation for the milestone report (30 minutes)(Documentation)
+# 352
 ## 23-30 March
 * Group meeting about the first assignment, exploration of GitHub features and mechanics (2 hours)(Communication)
 * Taking notes about what was discussed during the meeting (10 minutes)(Organization)
