@@ -78,4 +78,8 @@
 * Preparing for presentation(1 hour)(Preperation)
 * Presenting the android portion of our app(10 minutes)(Presentation)
 * Taking meeting notes(30 minutes)(Documentation)
-
+## 16-23 November
+* Writing the android part of executive summary(20 minutes)(Documentation)
+* Handling the RAM and Project plan for deliverables(20 minutes)(Documentation)
+* Adding Kotlin to Evaluation of Tools(15 minutes)(Documentation)
+* Transfering scenarios and mockups to our Milestone Report + Fixing their acceptance criteria(30 minutes)(Documentation)
