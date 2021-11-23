@@ -129,3 +129,25 @@ as spectator . (20 minute) (Design)
 **Type of Work:** Research <br/>
 **Details:** I watched django videos and tried all of them in my first django project. I watched django videos and tried all of them in my first django project. <br/>
 https://www.youtube.com/watch?v=n-FTlQ7Djqc ( I watched first 14 videos from these video list) <br/>
+
+
+
+##  09.11- 20.11
+
+
+### Task: Writing Eventpost functions
+**Duration:** 5 hour  <br/>
+**Type of Work:** Coding  <br/>
+**Details:** I have written get by id, get all and post functions for events. [Issue](https://github.com/bounswe/2021SpringGroup2/issues/162) <br/>
+
+
+### Task: Research for functions
+**Duration:** 5 hour  <br/>
+**Type of Work:** Research <br/>
+**Details:** I have made research for writing the eventpost functions, writing serializer, setup the postgresql and connecting it with django. Learn how to use poostgresql database with django. [Issue](https://github.com/bounswe/2021SpringGroup2/issues/162) <br/>
+
+### Task: Contributing to API documentation page
+**Duration:** 1 hour  <br/>
+**Type of Work:** Documenting <br/>
+**Details:** I have written example response values, parameters and definitions of the functions written for eventposts. [Issue](https://github.com/bounswe/2021SpringGroup2/issues/196) <br/>
+
