@@ -1,6 +1,6 @@
 ## Get event by id
 
-`GET 'eventposts/<id of event>'`
+`GET 'eventposts/<eventid>'`
 
 * Author: İbrahim Kağan Bayat
 
@@ -48,39 +48,14 @@
     } 
     ```
 
-
-
-* Example Failure Value:
-    ```javascript
-    {
-      It gives 204 error code (No content).
-    }
-    ```
 * Parameters
     | Parameter | Description | Parameter Type | Data Type | 
     | :---: | :---: | :---: | :---: |
-    | id| ID of the searched event | Path| Int|
-    | content|  Content of the searched event | Body | String |
-    | title| Title of the searched event| Body | String |
-    | creation_date| Creation date of the searched event | Body | DateTime |
-    | location| Location of the searched event | Body | String |
-    | date| Date of the searched event | Body | DateTime |
-    | duration| Duration of the searched event | Body | DateTime |
-    | sport| Sport type of the searched event | Body | Char |
-    | age_group| Which age group is preferred for the  searched event | Body | Integer|
-    | player_capacity| Player capacity of the searched event | Body | Integer|
-    | spec_capacity| Spectator capacity of the searched event | Body | Integer |
-    | players| Players of the searched event | Body | Integer|
-    | spectators| Spectators of the searched event | Body | Integer |
-    | latitude| Latitude of the searched event | Body | Float |
-    | longitude| Longitude of the searched event | Body | Float |
-    | owner| Owner of the searched event | Body | User |
-
-
+    | eventid | ID of the searched event | Path | Int |
 
 * Response Messages
   * 200: Ok.
-  * 204: No Content.
+  * 404: Not Found.
 
 
 
