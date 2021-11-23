@@ -63,70 +63,23 @@
 
 ## Get all events 
 
-`GET 'eventposts/all'`
+`GET 'eventposts'`
 
 * Author: İbrahim Kağan Bayat
 
-* Definition: Allows a user to fetch all event from database
+* Definition: Returns a list of post ids using filters. 
 
 
 
 * Example Response Value:
     ```javascript
-   [
-    {
-        "id": 1,
-        "content": "Event",
-        "title": "Event1",
-        "creation_date": "2021-11-01T19:05:38Z",
-        "location": "EventLoc",
-        "date": "2021-11-01T19:06:17Z",
-        "duration": "19:06:33",
-        "sport": "sport",
-        "age_group": 8,
-        "player_capacity": 5,
-        "spec_capacity": 4,
-        "players": 7,
-        "spectators": 6,
-        "latitude": 6.0,
-        "longitude": 5.0,
-        "owner": 1
-    },
-    {
-        "id": 2,
-        "content": "Event123",
-        "title": "Event123",
-        "creation_date": "2021-11-01T19:05:38Z",
-        "location": "EventLoc",
-        "date": "2021-11-01T19:06:17Z",
-        "duration": "19:06:33",
-        "sport": "sport",
-        "age_group": 8,
-        "player_capacity": 5,
-        "spec_capacity": 4,
-        "players": 7,
-        "spectators": 6,
-        "latitude": 6.0,
-        "longitude": 5.0,
-        "owner": 1
-   }]
+   [1,2,3]
    ```
-
-
-* Example Failure Value:
-    ```javascript
-    {
-      It gives 204 error code (No content).
-    }
-    ```
-
 
 * Parameters
     | Parameter | Description | Parameter Type | Data Type | 
     | :---: | :---: | :---: | :---: |
-    | id| ID of the searched event | Path| Int|
-    | content|  Content of the searched event | Body | String |
-    | title| Title of the searched event| Body | String |
+    | query | Query string | Query | String |
     | creation_date| Creation date of the searched event | Body | DateTime |
     | location| Location of the searched event | Body | String |
     | date| Date of the searched event | Body | DateTime |
@@ -142,15 +95,14 @@
     | owner| Owner of the searched event | Body | User |
 
 
-
 * Response Messages
   * 200: Ok.
-  * 204: No Content.
+  * 500: Internal server error.
 
 
 ## Create an event 
 
-`POST 'eventposts/'`
+`POST 'eventposts'`
 
 * Author: İbrahim Kağan Bayat
 
