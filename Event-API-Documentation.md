@@ -1,6 +1,6 @@
 ## Get event by id
 
-`GET 'eventposts/<eventid>'`
+`GET 'api/posts/<id>'`
 
 * Author: İbrahim Kağan Bayat
 
@@ -51,7 +51,7 @@
 * Parameters
     | Parameter | Description | Parameter Type | Data Type | 
     | :---: | :---: | :---: | :---: |
-    | eventid | ID of the searched event | Path | Int |
+    | id | ID of the searched event | Path | Int |
 
 * Response Messages
   * 200: Ok.
@@ -63,7 +63,7 @@
 
 ## Get all events 
 
-`GET 'eventposts'`
+`GET 'api/posts/all'`
 
 * Author: İbrahim Kağan Bayat
 
@@ -99,10 +99,35 @@
   * 200: Ok.
   * 500: Internal server error.
 
+## Get events in pages
+
+`GET 'api/posts?page=<page>'`
+
+* Author: Kerem Zaman
+
+* Definition: Returns a list of post ids using filters. 
+
+
+
+* Example Response Value:
+    ```javascript
+   [1,2,3]
+   ```
+
+* Parameters
+    | Parameter | Description | Parameter Type | Data Type | 
+    | :---: | :---: | :---: | :---: |
+    | page | Page of the list of events | Query | Integer |
+
+
+* Response Messages
+  * 200: Ok.
+  * 500: Internal server error.
+
 
 ## Create an event 
 
-`POST 'eventposts'`
+`POST 'api/posts'`
 
 * Author: İbrahim Kağan Bayat
 
