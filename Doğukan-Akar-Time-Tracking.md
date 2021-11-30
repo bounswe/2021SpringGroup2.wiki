@@ -30,7 +30,11 @@
 | Trying to serve the frontend on server within django | 5 Hours | Implementation | I spent some time for this again. |
 | Making sign up page work with backend | 5 Hours | Implementation | [issue](https://github.com/bounswe/2021SpringGroup2/issues/155) and [pull request](https://github.com/bounswe/2021SpringGroup2/pull/193)  |
 | Moving frontend project to development branch | 1 Hours | Implementation | [pull request](https://github.com/bounswe/2021SpringGroup2/pull/177)  |
-
+## 23.11.2021 - 29.11.2021
+| Task  | Duration | Type of Work | Additional |
+| ------------- | ------------- | ------------- | ------------- |
+| Serving the frontend on server within django | 2 Hours | Implementation | Now it is OK. Here is [https://github.com/bounswe/2021SpringGroup2/issues/173](issue) and [https://github.com/bounswe/2021SpringGroup2/pull/208](Pull Request) |
+| Passing auth tokens from login page to everywhere | 4 Hours | Implementation | [issue](https://github.com/bounswe/2021SpringGroup2/issues/209) and [pull request](https://github.com/bounswe/2021SpringGroup2/pull/210)  |
 
 # CMPE352
 # Week 1 (22.3.2021 - 28.3.2021)
