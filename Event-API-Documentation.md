@@ -63,7 +63,7 @@
 
 ## Get all events 
 
-`GET 'api/posts/all'`
+`GET 'api/posts'`
 
 * Author: Doğukan Akar
 
@@ -73,7 +73,31 @@
 
 * Example Response Value:
     ```javascript
-   [1,2,3]
+    { 
+        "@context": "https://www.w3.org/ns/activitystreams",
+        "summary": "Object history",
+        "type": "OrderedCollection",
+        "totalItems": 2,
+        "totalPages": 2,
+        "orderedItems": [ 
+            { 
+                "type": "Create",
+                "actor": {
+                    "type": "Person",
+                    "name": "Sally"
+                },
+                "object": "/api/posts/1" 
+            },
+            { 
+                "type": "Like",
+                "actor": {
+                    "type": "Person",
+                    "name": "Sally"
+                },
+                "object": "/api/posts/2" 
+            } 
+        ] 
+    } 
    ```
 
 * Parameters
