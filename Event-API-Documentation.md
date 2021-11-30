@@ -2,7 +2,7 @@
 
 `GET 'api/posts/<id>'`
 
-* Author: İbrahim Kağan Bayat
+* Author: Doğukan Akar
 
 * Definition: Allows a user to fetch an event from database
 
@@ -65,7 +65,7 @@
 
 `GET 'api/posts/all'`
 
-* Author: İbrahim Kağan Bayat
+* Author: Doğukan Akar
 
 * Definition: Returns a list of post ids using filters. 
 
