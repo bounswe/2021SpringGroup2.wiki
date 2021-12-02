@@ -188,7 +188,9 @@
     ```
 * Example Failure Value:
     ```javascript
-
+    {
+        "detail": "Not found."
+    }
     ```
 * Parameters
     | Parameter | Description | Parameter Type | Data Type | 
@@ -198,6 +200,6 @@
 
 * Response Messages
   * 200: OK.
-  * 204: No content.
+  * 404: Not Found
 
 
