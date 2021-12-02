@@ -202,4 +202,52 @@
   * 200: OK.
   * 404: Not Found
 
+## Edit profile
+
+`PUT 'api/users/<username>/update/'`
+
+* Author: Ege Can Kaya
+
+* Definition: Allows a user to edit their profile
+
+* Example Response Value:
+    ```javascript
+    {
+        "first_name": "Lewis",
+        "last_name": "Hamilton",
+        "bio": "7-time world champion",
+        "fav_sport_1": "Formula 1",
+        "fav_sport_2": "Formula 2",
+        "fav_sport_3": "Formula E",
+        "location": "Monaco",
+        "avatar": "https://upload.wikimedia.org/wikipedia/commons/1/18/Lewis_Hamilton_2016_Malaysia_2.jpg",
+        "privacy": false
+    }
+    ```
+* Example Failure Value:
+    ```javascript
+    {
+        "detail": "Unauthorized."
+    }
+    ```
+* Parameters
+    | Parameter | Description | Parameter Type | Data Type | 
+    | :---: | :---: | :---: | :---: |
+    | username | Username of profile to edit| Path | String |
+    | first_name | New value for first name | Path | String |
+    | last_name | New value for last name | Path | String |
+    | bio | New value for bio | Path | String |
+    | fav_sport_1 | New value for favorite sport 1 | Path | String |
+    | fav_sport_2 | New value for favorite sport 2 | Path | String |
+    | fav_sport_3 | New value for favorite sport 3 | Path | String |
+    | location | New value for location | Path | String |
+    | avatar | New value for avatar | Path | String |
+    | privacy | New value for privacy | Path | Boolean |
+
+* Response Messages
+  * 200: OK.
+  * 401: Unauthorized
+
+
+
 
