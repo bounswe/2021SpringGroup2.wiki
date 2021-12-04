@@ -83,3 +83,8 @@
 * Handling the RAM and Project plan for deliverables(20 minutes)(Documentation)
 * Adding Kotlin to Evaluation of Tools(15 minutes)(Documentation)
 * Transfering scenarios and mockups to our Milestone Report + Fixing their acceptance criteria(30 minutes)(Documentation)
+## 23-30 November
+* Researching recyclerview structure(2 hours)(Research)
+* Implementing view all events function for android(5 hours)(Implementation)
+* Writing meeting notes(15 minutes)(Documentation)
+
