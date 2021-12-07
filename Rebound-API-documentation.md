@@ -2,3 +2,4 @@
 
 * [User API](https://github.com/bounswe/2021SpringGroup2/wiki/User-API-Documentation)
 * [Event API](https://github.com/bounswe/2021SpringGroup2/wiki/Event-API-Documentation)
+* [Comments & Answers API](https://github.com/bounswe/2021SpringGroup2/wiki/Comments-&-Answers-API-Documentation)
