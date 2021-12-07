@@ -18,7 +18,7 @@
 ### Task: Learning React (2 Hours)
 * I watched videos and read documents.
 
-## 1.11.2021 - 7.11.2021
+## 01.11.2021 - 07.11.2021
 
 ### Task: UI Implementation Help (1 Hour)
 * I did my own repository research and write them to my repository reseaarch page.
@@ -29,6 +29,17 @@
 ### Task: Editing RAM and Project Plan
 * We have orginized RAM and project plan.
 
+## 15.11.2021 - 22.11.2021
+
+### Task: Learning Hooks and Other React Details (3 Hours)
+
+## 23.11.2021 - 29.11.2021
+
+### Task: Implementing View Event Page for All Events
+* I started impementation of exploring events.
+
+### Task: Navigation Sign Up Control
+* I tried to add sign up control to navogation.
 
 # CMPE 352
 
