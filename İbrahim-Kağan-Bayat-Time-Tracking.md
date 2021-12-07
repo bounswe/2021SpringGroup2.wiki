@@ -151,3 +151,21 @@ https://www.youtube.com/watch?v=n-FTlQ7Djqc ( I watched first 14 videos from the
 **Type of Work:** Documenting <br/>
 **Details:** I have written example response values, parameters and definitions of the functions written for eventposts. [Issue](https://github.com/bounswe/2021SpringGroup2/issues/196) <br/>
 
+
+##  20.11- 07.11
+
+### Task: Completing the eventpost API 
+**Duration:** 2 hour  <br/>
+**Type of Work:** Coding <br/>
+**Details:** I have finished my APIs and opened a pull request. [Pull Request](https://github.com/bounswe/2021SpringGroup2/pull/200) <br/>
+
+### Task writing API documentation for comments and answers 
+**Duration:** 2 hour  <br/>
+**Type of Work:** Documentation <br/>
+**Details:** I have contributed the API documentation page for comments and answers with the help of my friends in team.  [Issue](https://github.com/bounswe/2021SpringGroup2/issues/205)   [Wiki page](https://github.com/bounswe/2021SpringGroup2/wiki/Comments-&-Answers-API-Documentation) <br/>
+
+### Task: Reviewing the API about user registration, update and view profile
+**Duration:** 30 minutes  <br/>
+**Type of Work:** Review  <br/>
+**Details:** I have reviewed a pull request about API for user registration, update and view profile.[Pull Request](https://github.com/bounswe/2021SpringGroup2/pull/211) <br/>
+
