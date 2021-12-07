@@ -89,7 +89,7 @@
                 "object": "/api/posts/1" 
             },
             { 
-                "type": "Like",
+                "type": "Create",
                 "actor": {
                     "type": "Person",
                     "name": "Sally"
