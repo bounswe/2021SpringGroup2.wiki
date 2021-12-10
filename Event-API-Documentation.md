@@ -18,7 +18,6 @@
         },
         "object": {
             "type": "Event",
-            "name": "A Simple Event",
             "postId": "",
             "ownerId": "",
             "content": "",
