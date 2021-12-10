@@ -94,6 +94,79 @@
 [Merge cors-related changes to development, remove frontend app and some minor improvements](https://github.com/bounswe/2021SpringGroup2/pull/191)
 
 
+## 22.11.2021 - 28.11.2021
+| Task  | Type | Duration
+| ------ | ---- |----|
+| Attending group meetings  | Meeting  | 2 hours  |
+
+
+## 29.11.2021 - 06.12.2021
+| Task  | Type | Duration
+| ------ | ---- |----|
+| Attending group meetings  | Meeting  | 2.5 hours  |
+| Implementing pagination for event posts  | Implementation  | 1.5 hours  |
+| Opening issues and reviewing PR | Documentation | 30 mins |
+
+### Issues opened
+
+[Implement pagination for event posts](https://github.com/bounswe/2021SpringGroup2/issues/207)
+
+### Commits
+
+[Add pagination using REST framework and refactor code](https://github.com/bounswe/2021SpringGroup2/commit/9ca6fa1491fd1bc9088c35e2860dfe4f67cc96b8)
+
+
+### Pull requests
+
+#### Reviewed and Merged
+
+[Merged the frontend project with the backend project](https://github.com/bounswe/2021SpringGroup2/pull/208)
+
+
+## 07.12.2021 - 13.12.2021
+| Task  | Type | Duration
+| ------ | ---- |----|
+| Attending group meetings  | Meeting  | 2.5 hours  |
+| Updating pagination for new event posts implementation with activity stream | Implementation | 2 hours |
+| Adding search functionality | Implementation | 2 hours |
+| Opening issues and reviewing some pull requests | Documentation | 30 mins |
+
+### Issues opened
+
+[Add search functionality for event posts](https://github.com/bounswe/2021SpringGroup2/issues/222)
+
+[URLs in controllers should change](https://github.com/bounswe/2021SpringGroup2/issues/221)
+
+### Issues closed
+
+[Implement pagination for event posts](https://github.com/bounswe/2021SpringGroup2/issues/207)
+
+### Commits
+
+[Add pagination using REST framework for the eventposts with activity stream added](https://github.com/bounswe/2021SpringGroup2/commit/000c50645268f400d99f04b51133ea1ac6b62846)
+
+[Fix missing activity stream app and package](https://github.com/bounswe/2021SpringGroup2/commit/bd9eb9ac18f897c678627a1aa19d9a11ad59ebd0)
+
+[Fix minor issues about database](https://github.com/bounswe/2021SpringGroup2/commit/be971aba738722cae9173f8411fb24e0376639df)
+
+[Remove redundant usages of actstream package as requested by PR review](https://github.com/bounswe/2021SpringGroup2/commit/140d35d83370fd29f149c64c838e5c2c209cd7c5)
+
+
+
+
+### Pull requests
+
+#### Opened
+
+[Add pagination to event posts](https://github.com/bounswe/2021SpringGroup2/pull/220)
+
+
+#### Reviewed
+
+[Events with activitystream (resolves #213)](https://github.com/bounswe/2021SpringGroup2/pull/218)
+
+
+
 # CMPE 352
 ## Week 1 (23-30 March 2021)
 
