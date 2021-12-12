@@ -87,4 +87,14 @@
 * Researching recyclerview structure(2 hours)(Research)
 * Implementing view all events function for android(5 hours)(Implementation)
 * Writing meeting notes(15 minutes)(Documentation)
+## 30 November - 7 December
+* Research about osmdroid (2 hours)(Research)
+* Research about kotlin spinners(2 hours)(Research)
+* Testing the osmdroid library in android studio(1 hour)(Research)
+* Adjusting responses(30 minutes)(Implementation)
+* Taking meeting notes(30 minutes)(Documentation)
+## 7-14 December
+*Implementing Event Search spinners(2 hours)(Implementation)
+*Implementing mapView to the SearchEventFragment(1 hour)(Implementation)
+*Designing event search page layout(1 hour)(Implementation)
 
