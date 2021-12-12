@@ -128,7 +128,9 @@
 | ------ | ---- |----|
 | Attending group meetings  | Meeting  | 2.5 hours  |
 | Updating pagination for new event posts implementation with activity stream | Implementation | 2 hours |
-| Adding search functionality | Implementation | 2 hours |
+| Adding search functionality | Implementation | 3 hours |
+| Writing tests for search functionality | Implementations | 3 hours |
+| Configuring Github Workflow | Implementation | 1 hour |
 | Opening issues and reviewing some pull requests | Documentation | 30 mins |
 
 ### Issues opened
@@ -136,6 +138,9 @@
 [Add search functionality for event posts](https://github.com/bounswe/2021SpringGroup2/issues/222)
 
 [URLs in controllers should change](https://github.com/bounswe/2021SpringGroup2/issues/221)
+
+[Configure Github Actions to run tests whenever a new commit is pushed to development](https://github.com/bounswe/2021SpringGroup2/issues/232)
+
 
 ### Issues closed
 
@@ -151,6 +156,24 @@
 
 [Remove redundant usages of actstream package as requested by PR review](https://github.com/bounswe/2021SpringGroup2/commit/140d35d83370fd29f149c64c838e5c2c209cd7c5)
 
+[Add search functionality for event posts](https://github.com/bounswe/2021SpringGroup2/commit/8cfe65b7ec8179725a50ece0ddce63284546bf21)
+
+[Add unit tests for search functionality](https://github.com/bounswe/2021SpringGroup2/commit/5bb8b57d9c5ad8adbcc4a4228d50d340fb4090d1)
+
+[Add test command and wait_for_db feature to dockerfile](https://github.com/bounswe/2021SpringGroup2/commit/1643a05515cf0f629e4b4112bca2203e50a70227)
+
+[Fix critical datetime bug in eventpost model](https://github.com/bounswe/2021SpringGroup2/commit/f987f824131ce090167e48b8495e8c796448f747)
+
+[Configure Github Actions to run django tests](https://github.com/bounswe/2021SpringGroup2/commit/c902ddf2e11fcf6803f3257e7340a07b62578af5)
+
+[Add quote for python version to prevent YAML parser to parse it as python 3.1](https://github.com/bounswe/2021SpringGroup2/commit/a7037d5c9b8c430e452f8ce9788c287215da8239)
+
+[Fix requirements.txt path](https://github.com/bounswe/2021SpringGroup2/commit/7eb8fe024db73b3413ec08c263cfefa0347bd4d9)
+
+[Add makemigrations to workflow](https://github.com/bounswe/2021SpringGroup2/commit/36a6ddc150c0d4bb0d5f835fa24c947c270aa39b)
+
+[Set env variable to use django tests with pytest](https://github.com/bounswe/2021SpringGroup2/commit/66f25a018ff7a6e585c9b16e0bb41c75b6bbd484)
+
 
 
 
@@ -159,6 +182,8 @@
 #### Opened
 
 [Add pagination to event posts](https://github.com/bounswe/2021SpringGroup2/pull/220)
+
+[Add eventpost functionality](https://github.com/bounswe/2021SpringGroup2/pull/231)
 
 
 #### Reviewed
