@@ -197,6 +197,8 @@
 
 [Add eventpost functionality](https://github.com/bounswe/2021SpringGroup2/pull/231)
 
+[Configure GH Actions for running tests before merging into development branch](https://github.com/bounswe/2021SpringGroup2/pull/237)
+
 
 #### Reviewed
 
