@@ -174,6 +174,18 @@
 
 [Set env variable to use django tests with pytest](https://github.com/bounswe/2021SpringGroup2/commit/66f25a018ff7a6e585c9b16e0bb41c75b6bbd484)
 
+[Set env variable just after installing pytest](https://github.com/bounswe/2021SpringGroup2/commit/d3e3901085a1b5e50276d1cb668b345b3352067c)
+
+[Remove additional single quotes from echo command](https://github.com/bounswe/2021SpringGroup2/commit/4a22086aaf2b9758b626a6e3ebedaa71fe11735a)
+
+[Fix name of the settings module](https://github.com/bounswe/2021SpringGroup2/commit/9c08e6f9e53930b7b236a61a7c142b181feb3c50)
+
+[Add pytest.ini instead of setting module with env variable](https://github.com/bounswe/2021SpringGroup2/commit/e1e6ebdb58558c6215c4cca3b5bb1341fa627f50)
+
+[Add development branch to push triggers](https://github.com/bounswe/2021SpringGroup2/commit/e1e6ebdb58558c6215c4cca3b5bb1341fa627f50)
+
+[ Add development branch to pull request triggers](https://github.com/bounswe/2021SpringGroup2/commit/3fc942363c07c7bdf2d442a8ebe3f077da56fd37)
+
 
 
 
