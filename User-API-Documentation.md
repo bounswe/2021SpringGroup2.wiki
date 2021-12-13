@@ -204,7 +204,7 @@
 
 ## Edit profile
 
-`PUT 'api/users/<username>/update/'`
+`PUT 'api/users/<username>/'`
 
 * Author: Ege Can Kaya
 
@@ -234,15 +234,15 @@
     | Parameter | Description | Parameter Type | Data Type | 
     | :---: | :---: | :---: | :---: |
     | username | Username of profile to edit| Path | String |
-    | first_name | New value for first name | Path | String |
-    | last_name | New value for last name | Path | String |
-    | bio | New value for bio | Path | String |
-    | fav_sport_1 | New value for favorite sport 1 | Path | String |
-    | fav_sport_2 | New value for favorite sport 2 | Path | String |
-    | fav_sport_3 | New value for favorite sport 3 | Path | String |
-    | location | New value for location | Path | String |
-    | avatar | New value for avatar | Path | String |
-    | privacy | New value for privacy | Path | Boolean |
+    | first_name | New value for first name | Body | String |
+    | last_name | New value for last name | Body | String |
+    | bio | New value for bio | Body | String |
+    | fav_sport_1 | New value for favorite sport 1 | Body | String |
+    | fav_sport_2 | New value for favorite sport 2 | Body | String |
+    | fav_sport_3 | New value for favorite sport 3 | Body | String |
+    | location | New value for location | Body | String |
+    | avatar | New value for avatar | Body | String |
+    | privacy | New value for privacy | Body | Boolean |
 
 * Response Messages
   * 200: OK.
