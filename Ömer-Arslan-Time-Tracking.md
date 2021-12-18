@@ -140,4 +140,21 @@ deleted.(0.25 hours)
 * Prepared to the customer presentation.
 ### Task : Connecting to Network (15 hours)
 * [Linked Pull Request](https://github.com/bounswe/2021SpringGroup2/pull/198)
-# **Week 4** (15.11.2021 - 21.11.2021)
+# **Week 4** (16.11.2021 - 22.11.2021)
+### Task: Signup Page Password Notation (1 hour)
+* [Linked Issue](https://github.com/bounswe/2021SpringGroup2/issues/202)
+# **Week 5** (22.11.2021 - 28.11.2021)
+### Task: Creating Loading Dialog (1.5 hour)
+* [Linked Issue](https://github.com/bounswe/2021SpringGroup2/issues/212)
+# **Week 6** (29.11.2021 - 05.12.2021)
+### Task: Profile Page Modifications (3 hours)
+* [Linked Issue](https://github.com/bounswe/2021SpringGroup2/issues/241)
+# **Week 7** (06.12.2021 - 12.12.2021)
+### Task: Create Event Fragment (6 hours)
+* [Linked Issue](https://github.com/bounswe/2021SpringGroup2/issues/249)
+# **Week 8** (12.12.2021 - 18.12.2021)
+### Task: Preparation for Customer Meeting (8 hours)
+* Checking conflicts in pull requests
+* Fixing errors
+* Fixing typos
+* Testing scenarios
