@@ -323,4 +323,162 @@ I also changed the logic of some of these sequence diagrams.
 **Duration:** 2 Hours    
 **Type of Work:** Documentation  
 **Details:** I wrote my personal milestone report where I explained my contributions in detail and explained my implementations together with images of the pages I implemented.
+
+## Week-7
+### Task: Deciding on the components to use for comments/answers
+**Duration:** 1 Hour  
+**Type of Work:** Research  
+**Details:** Since we need to display the comments and answers in a nested format, I decided to search for suitable components. After some research, I decided to use the List component of Material UI for the task.  
+### Task: Research about mapping libraries
+**Duration:** 1.5 Hours    
+**Type of Work:** Research  
+**Details:** I made some research that allows mapping functionalities we want for our application. I decided to use [Leaflet](https://leafletjs.com/) and [React-leaflet](https://react-leaflet.js.org/) libraries as it is open source and easy to use.
+### Task: Contributing to API documentation for event search
+**Duration:** 1 Hour  
+**Type of Work:** Documentation  
+**Details:** During the PS hours, we decided on the format of the event search functionality in the Activity Stream format. Doğukan wrote the documentation and I helped with the structure.
+
+## Week-8
+### Task: Contributing to API documentation for comments/answers
+**Duration:** 1.5 Hours  
+**Type of Work:** Documentation  
+**Details:** During the PS hours, we decided on the format of the comments and answers in the Activity Stream format.
+
+### Task: Implementing the map with marker component for event creation page
+**Duration:** 2.5 Hours  
+**Type of Work:** Implementation  
+**Details:** As I planned earlier, I used the leaflet library to initialize a map centered at İstanbul. I followed the Draggable Marker tutorial from the react-leaflet documentation to implement the marker to specify the location of the event. I also added a function on viewing the map that centers the map around the marker whenever the marker is moved. [#214](https://github.com/bounswe/2021SpringGroup2/issues/214), PR: [#233](https://github.com/bounswe/2021SpringGroup2/pull/233)  
+**Commits:**   
+* https://github.com/bounswe/2021SpringGroup2/commit/820945846dcbda7d8cdee7243c6ad2565bf59519
+
+### Task: Implementing the search bar for searching locations  
+**Duration:** 2.5 Hours  
+**Type of Work:** Implementation  
+**Details:** I decided to improve the user experience by adding a search bar for general locations such as countries, cities, streets… For this, I initialized a autocomplete search bar that sends a request whenever user types to Nominatim API and displays the locations that are fetched. Users can click on an option to navigate to the location and move the marker to the location. [#214](https://github.com/bounswe/2021SpringGroup2/issues/214), PR: [#233](https://github.com/bounswe/2021SpringGroup2/pull/233)  
+**Commits:**   
+* https://github.com/bounswe/2021SpringGroup2/commit/820945846dcbda7d8cdee7243c6ad2565bf59519
+
+### Task: Implementing the initial version of the comments/answers
+**Duration:** 2.5 Hours  
+**Type of Work:** Implementation  
+**Details:** I used the List component of Material UI as I planned to display the comments and answers in a nested format. I displayed the avatars, username and the content of the message. I did not implement the posting mechanism initially.  
+**Commits:**   
+* https://github.com/bounswe/2021SpringGroup2/commit/5eba266d6290d981cab7eea9aab0d26fb3cd0ff6
+
+
+## Week-9
+### Task: Improving the comments/answers functionality
+**Duration:** 4 Hours  
+**Type of Work:** Implementation  
+**Details:** I improved the design of the comments, added reply buttons and text field to write comments. I added highlighting for answers and implemented the controller methods for connection to the backend. I also added a date formatter method to format the creation dates of comments to a more readable format. [#215](https://github.com/bounswe/2021SpringGroup2/issues/215), PR: [#230](https://github.com/bounswe/2021SpringGroup2/pull/230)  
+**Commits:**   
+* https://github.com/bounswe/2021SpringGroup2/commit/b835e29071babede2f18cf1669a7723657bd2c0a
+* https://github.com/bounswe/2021SpringGroup2/commit/efb7cf59c1d1c5037e461332def7983c4e0d4f46
+* https://github.com/bounswe/2021SpringGroup2/commit/3e6ff3fb0e9d87bb562bd1fc94aedd718a32eb64
+* https://github.com/bounswe/2021SpringGroup2/commit/3f45be0462cacd07335cd2d4ccada9feaead0dd2
+* https://github.com/bounswe/2021SpringGroup2/commit/f85515d4d3f023fa9a28ea6fba3ad7eaf19695d2
+* https://github.com/bounswe/2021SpringGroup2/commit/121c632960822950586c6e0c51dbd7245a669a05
+* https://github.com/bounswe/2021SpringGroup2/commit/13d93ff894e486d4ba2dfa9d5d9718c3361a8ea6
+* https://github.com/bounswe/2021SpringGroup2/commit/23021a895a4837a6b006e18167aaa9e78e457bdf
+
+### Task: Improving the create event page with the map for location
+**Duration:** 3 Hours  
+**Type of Work:** Implementation  
+**Details:** I made some changes in the layout of this page. Before we had one date and two hour inputs, I changed this to two datetime inputs since an event can start before 00:00 and end the next day. I also added some checks over these datetime inputs and displayed alerts in case of wrong input, the user cannot create an event in the past and the starting time must be earlier than the finish time. I also added check over the number inputs such as player capacity, spectator capacity, minimum age and maximum age. These fields are number inputs and user cannot write text inputs here, I added a ifNumber() method for checking this. I also separated the skill input to two inputs representing the minimum skill level and maximum skill level.  
+**Commits:**   
+* https://github.com/bounswe/2021SpringGroup2/commit/ba7eec0a010b1856911638e5881bde5ec1ea2d01
+* https://github.com/bounswe/2021SpringGroup2/commit/7d4bb2c6fe533ab9b1d728f497d64ee4b13846fa
+* https://github.com/bounswe/2021SpringGroup2/commit/5fe5c2ea5379f2ee755616fdd6befd72813da448
+* https://github.com/bounswe/2021SpringGroup2/commit/42b39710fc5a7c466067ebc8bf7b02e850888052 
+* https://github.com/bounswe/2021SpringGroup2/commit/86dbad1b4ce8a3856dc1941bf6d871683e5053eb 
+* https://github.com/bounswe/2021SpringGroup2/commit/b880d3d820ed1bb49fe0cf5d5b5c8afa7a8e2135
+* https://github.com/bounswe/2021SpringGroup2/commit/5f805c3f5de019964cb613c156aba26750c7abf7
+* https://github.com/bounswe/2021SpringGroup2/commit/d0ee5a74238a234f429a753d4ad60712573dd283
+* https://github.com/bounswe/2021SpringGroup2/commit/01ff5837756df9c0ad9fd2089d35ef95291b3996
+
+
+### Task: Implementing the map with rectangular area selection
+**Duration:** 4 Hours  
+**Type of Work:** Implementation  
+**Details:** I first decided to implement this task only with the leaflet and react-leaflet library, same as the create event location page. For this, I planned to use two draggable markers to represent the corners. However, I tried to also add a center marker to enhance user experience but I did not work as I intended. I made some research and found out that there is a library called [leaflet-draw](https://leaflet.github.io/Leaflet.draw/docs/leaflet-draw-latest.html) and its React version called, [react-leaflet-draw](https://github.com/alex3165/react-leaflet-draw) for drawing shapes on leaflet maps with a simple UI. I decided to use these libraries and implemented a toolbar on the right side of the map with drawing, editing and deleting buttons. [#224](https://github.com/bounswe/2021SpringGroup2/issues/224), PR: [#227](https://github.com/bounswe/2021SpringGroup2/pull/227)  
+**Commits:**   
+* https://github.com/bounswe/2021SpringGroup2/commit/e2ac7627fc2c07b04ed6f36dbef08e5ed3649fd3
+* https://github.com/bounswe/2021SpringGroup2/commit/da9c34b822a30a540435078a4ef3303d7ea4ec44
+* https://github.com/bounswe/2021SpringGroup2/commit/7c3f3d6a685a7f537c1d483ee2217ec91cbec53a
+* https://github.com/bounswe/2021SpringGroup2/commit/457f2ce1be6becd397eda2d9f57db7d115bf634f
+* https://github.com/bounswe/2021SpringGroup2/commit/8a253117d07698fd7b106fc31784796740d2b9fe
+* https://github.com/bounswe/2021SpringGroup2/commit/084c538b1fa8c917e1a02c5af17b75a56406fa60
+* https://github.com/bounswe/2021SpringGroup2/commit/05877b395f4329878a1f7b971d03b98b31e70522
+* https://github.com/bounswe/2021SpringGroup2/commit/e1ccc7f8bc4abe30c18937f057c08e6cf52e4311
+* https://github.com/bounswe/2021SpringGroup2/commit/60461b39b83803c653391c8644a72fe44e999cb9
+* https://github.com/bounswe/2021SpringGroup2/commit/4572c99a00b22b8f2db1f98dd3ec4e1b10b66215
+* https://github.com/bounswe/2021SpringGroup2/commit/eab17978eee6e0442bb8cf267618f659762a8ccd
+* https://github.com/bounswe/2021SpringGroup2/commit/f15a6e6ce0257764cab2b1a2b7b028a762367dcd
+
+
+### Task: Configuring the testing environment for frontend unit tests
+**Duration:** 2 Hours  
+**Type of Work:** Research&Implementation  
+**Details:** As we need to write unit tests, I decided to check testing libraries and how to use them. I configured the testing environment of our application by installing the [Jest](https://jestjs.io/) library for testing purposes, initializing the directory for tests and adding the necessary commands to our configuration file.
+
+### Task: Implementing the unit tests for comments and answers
+**Duration:** 2 Hours  
+**Type of Work:** Implementation  
+**Details:** For comments and answers, I wrote several unit tests to check if the controller methods format the backend response correctly. I used Jest to mock the actual response. For example, I checked if the comments can be accessed with id, I checked if all the comments and answers of a post can be fetched correctly. I also checked the implementation of the date formatter function I implemented, I tested it with various inputs and checked if the results are in <month> DD YYYY, HH:mm format. [#238](https://github.com/bounswe/2021SpringGroup2/issues/238), PR: [#229](https://github.com/bounswe/2021SpringGroup2/pull/229)  
+**Commits:**   
+* https://github.com/bounswe/2021SpringGroup2/commit/629673bfa9d93e530e216012136962c44784052c
+* https://github.com/bounswe/2021SpringGroup2/commit/257e51afa7120078d4052bfb59c3835e2fd13f4f
+* https://github.com/bounswe/2021SpringGroup2/commit/ba394bd98634f04a1ee7c5bd1adc873cbf405174
+* https://github.com/bounswe/2021SpringGroup2/commit/e7a5111238d5ab1de3d2782edd25c9d44d4326b6
+* https://github.com/bounswe/2021SpringGroup2/commit/e68dbfe54096ffafc3100e85c1a68a0d33277eb0
+* https://github.com/bounswe/2021SpringGroup2/commit/f5d62a38cdc697291b1a47bb7dc91e25065e3761
+
+
+### Task: Implementing the unit tests for map functionalities
+**Duration:** 1 Hour  
+**Type of Work:** Implementation  
+**Details:** Since I used the leaflet library for displaying maps and other map functionalities, I could not write unit tests as these are more focused on the view. I decided to test the controller of the search bar I developed. I mocked the response from the Nominatim API and checked if the controller method correctly formats the response to a list of location names, latitudes and longitudes.
+[#239](https://github.com/bounswe/2021SpringGroup2/issues/239), PR: [#245](https://github.com/bounswe/2021SpringGroup2/pull/245)  
+**Commits:**   
+* https://github.com/bounswe/2021SpringGroup2/commit/2e9e8bff88c5b9e8561e155324e3bbed51697c1d 
+
+### Task: Implementing the unit tests for create event page 
+**Duration:** 1 Hour   
+**Type of Work:** Implementation  
+**Details:** I had implemented two helper methods for input validation in the create event page. One method is to compare the two given date strings, it returns true if the first date is before the second date. I tested this method with various date pairs and checked the responses. I changed the years, months, days, hours and minutes one by one in each pair.
+I also had implemented a helper method to check if the given parameter is a number or is a string that represents a number such as “12” or “12.2”.  I checked this method with various decimals, floats and decimal float strings.
+[#240](https://github.com/bounswe/2021SpringGroup2/issues/240), PR: [#243](https://github.com/bounswe/2021SpringGroup2/pull/243)  
+**Commits:**   
+* https://github.com/bounswe/2021SpringGroup2/commit/ea5fc05f790bd47dd7d31cd5888b48bc03c2aabf
+* https://github.com/bounswe/2021SpringGroup2/commit/5f0b83f5ba679a6113110da92484bfc12cacb2d1
+* https://github.com/bounswe/2021SpringGroup2/commit/5f0b83f5ba679a6113110da92484bfc12cacb2d1
+
+## Week-10
+### Task: Implementing the user information fetching for user session 
+**Duration:** 1 Hour   
+**Type of Work:** Implementation  
+**Details:** We were storing the tokens of the user when they successfully login to the system. However, we did not have any information related to the user such as the username, user id and their avatar. Backend team returned such information in the profile page. I implemented a method to fetch the information of the user from the related API using their username and stored the necessary information. This information will be used when creating new objects. For example, I used the stored user id in the request sent to the backend when creating a new event.  
+**Commits:**   
+* https://github.com/bounswe/2021SpringGroup2/commit/6ee7919bb605098deacf592ce4df4d28419cd762
+* https://github.com/bounswe/2021SpringGroup2/commit/063afd7026ae4f2e4e8bf9bc51ad0e7754e39943
+* https://github.com/bounswe/2021SpringGroup2/commit/f0f721d982f268a1874c72980fb9ce356abc0098
+
+### Task: Setting up GitHub Actions for frontend unit tests
+**Duration:** 1 Hour   
+**Type of Work:** Implementation  
+**Details:** As I wrote some unit tests for the frontend application, I decided to automize the testing process. I followed some tutorials and set up the testing environment with npm on the tests directory. I realized that a test related to date formatting was failing even though it was working on my local system. I noticed that this is caused because of the difference between the time zone of my computer and the remote computer. I used a GitHub Action from the marketplace called the Set Timezone to change the time zone of the remote computer. [#250](https://github.com/bounswe/2021SpringGroup2/issues/250)  
+**Commits:**   
+* https://github.com/bounswe/2021SpringGroup2/commit/406872ccff9f435f60250c9831d08b4e5e9c6f31
+* https://github.com/bounswe/2021SpringGroup2/commit/d30fb205964bc8634fdfd4fd3db32664bb56a93f
+* https://github.com/bounswe/2021SpringGroup2/commit/d30fb205964bc8634fdfd4fd3db32664bb56a93f
+* https://github.com/bounswe/2021SpringGroup2/commit/1e3481417b389dd7cc42eb710d8e1b4f84521771
+
+### Task: Contribution to the group milestone report
+**Duration:** 2 Hours    
+**Type of Work:** Documentation  
+**Details:** I have contributed heavily to the milestone report, especially to the executive summary, requirements, core functionality for web app, user interfaces for web app and standards sections.
+### Task: Writing the individual milestone report
+**Duration:** 3 Hours    
+**Type of Work:** Documentation  
+**Details:** I wrote my personal milestone report where I explained my contributions in detail and explained my implementations together with images of the pages I implemented, links to the related issues, pull requests and commits.
 </details>
