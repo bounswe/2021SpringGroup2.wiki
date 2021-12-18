@@ -22,6 +22,19 @@
 * Writing the back end status and back end moving forward parts of executive summary(30 minutes)(Documentation)
 * Evaluating the tools that the back end used in the milestone report (30 minutes)(Documentation)
 * Writing the API documentation for the milestone report (30 minutes)(Documentation)
+## 23-30 November
+* Working on the profile update and get APIs not fully implemented for the first milestone (2 hours)(Implementation)
+* Improving the profile endpoints to use a Django Rest Framework Viewset instead of separate Views (1 hour)(Implementation)
+* Working on the improvement of the registration API (1 hour)(Implementation)
+## 30 November - 7 December
+* Researching ActivityStream (1 hour)(Research)
+* Working with the Django-ActivityStream library to make the event APIs ActivityStream-compliant (3 hours)(Implementation)
+* Reverting from the Django-ActivityStream library to manually make the event APIs ActivityStream-compliant (1 hour)(Implementation)
+* Editing the event model to accommodate the changes on the API (1 hour)(Implementation)
+## 7 - 14 December
+* Getting feedback from other subteams and working on final bug fixes before the milestone: the CORS-headers bug, guest users not being able to access the GET methods, users not being properly authenticated with JWT, get user method not returning their IDs (2 hours)(Bug fixing)
+* Writing the backend subgroup executive summary for the milestone report (30 minutes)(Documentation)
+* Updating the API documentation (45 minutes)(Documentation)
 # 352
 ## 23-30 March
 * Group meeting about the first assignment, exploration of GitHub features and mechanics (2 hours)(Communication)
