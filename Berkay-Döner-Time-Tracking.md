@@ -332,7 +332,7 @@ I also changed the logic of some of these sequence diagrams.
 ### Task: Research about mapping libraries
 **Duration:** 1.5 Hours    
 **Type of Work:** Research  
-**Details:** I made some research that allows mapping functionalities we want for our application. I decided to use [Leaflet](https://leafletjs.com/) and [React-leaflet](https://react-leaflet.js.org/) libraries as it is open source and easy to use.
+**Details:** I made some research for a library that allows mapping functionalities we want for our application. I decided to use [Leaflet](https://leafletjs.com/) and [React-leaflet](https://react-leaflet.js.org/) libraries as it is open source and easy to use.
 ### Task: Contributing to API documentation for event search
 **Duration:** 1 Hour  
 **Type of Work:** Documentation  
