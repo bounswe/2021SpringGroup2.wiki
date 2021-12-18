@@ -186,6 +186,8 @@
 
 [ Add development branch to pull request triggers](https://github.com/bounswe/2021SpringGroup2/commit/3fc942363c07c7bdf2d442a8ebe3f077da56fd37)
 
+[Fix typo about pull_request trigger](https://github.com/bounswe/2021SpringGroup2/commit/5a5e41613b50fb81c0092b6e648a47dd78f0c9e5)
+
 
 
 
@@ -203,6 +205,36 @@
 #### Reviewed
 
 [Events with activitystream (resolves #213)](https://github.com/bounswe/2021SpringGroup2/pull/218)
+
+
+
+## 14.12.2021 - 20.12.2021
+| Task  | Type | Duration
+| ------ | ---- |----|
+| Attending group meetings  | Meeting  | 2 hours  |
+| Writing individual group report | Documentation | 1 hour |
+| Contributing to Group Milestone report | Documentation| 30 minutes |
+
+
+### Issues opened
+
+
+### Issues closed
+
+[Configure Github Actions to run tests whenever a new commit is pushed to development](https://github.com/bounswe/2021SpringGroup2/issues/232)
+
+[Add search functionality for event posts](https://github.com/bounswe/2021SpringGroup2/issues/222)
+
+### Commits
+
+
+### Pull requests
+
+#### Opened
+
+
+#### Reviewed
+
 
 
 
