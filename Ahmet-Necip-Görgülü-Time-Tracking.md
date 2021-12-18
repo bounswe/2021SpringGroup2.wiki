@@ -94,7 +94,9 @@
 * Adjusting responses(30 minutes)(Implementation)
 * Taking meeting notes(30 minutes)(Documentation)
 ## 7-14 December
-*Implementing Event Search spinners(2 hours)(Implementation)
-*Implementing mapView to the SearchEventFragment(1 hour)(Implementation)
-*Designing event search page layout(1 hour)(Implementation)
+* Implementing Event Search spinners(2 hours)(Implementation)
+* Implementing mapView to the SearchEventFragment(1 hour)(Implementation)
+* Designing event search page layout(1 hour)(Implementation)
+* Implementing searchResults page (1 hour)(Implementation)
+* Presenting our work for Milestone 2 (5 minutes)(Presentation)
 
