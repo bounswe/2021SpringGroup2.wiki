@@ -322,7 +322,7 @@ Duration: 4 Hours
 
 **Task: Studying Kotlin Language**
 
-Work: I studied Kotlin over its documentation.,
+Work: I studied Kotlin over its documentation.
 
 Duration: 10 Hours for each week
 
@@ -333,6 +333,22 @@ Duration: 10 Hours for each week
 Work: I added a simple create-event page to our code. I arranged the front-end elements and attached their functionality to those.
 
 Duration: 7 Hours
+
+## Week 7 - 8
+
+**Task: Studying Kotlin Language**
+
+Work: I studied Kotlin over its documentation.
+
+Duration: 10 Hours for each week
+
+## Week 9
+
+**Task: Creating a detailed event page**
+
+Work: I draw a schema and worked on about the task. After I implemented this.
+
+Duration: 10 Hours
 
 
 
