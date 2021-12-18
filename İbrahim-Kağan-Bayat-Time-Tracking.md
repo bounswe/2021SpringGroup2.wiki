@@ -152,7 +152,7 @@ https://www.youtube.com/watch?v=n-FTlQ7Djqc ( I watched first 14 videos from the
 **Details:** I have written example response values, parameters and definitions of the functions written for eventposts. [Issue](https://github.com/bounswe/2021SpringGroup2/issues/196) <br/>
 
 
-##  20.11- 07.11
+##  20.11- 07.12
 
 ### Task: Completing the eventpost API 
 **Duration:** 2 hour  <br/>
@@ -168,4 +168,36 @@ https://www.youtube.com/watch?v=n-FTlQ7Djqc ( I watched first 14 videos from the
 **Duration:** 30 minutes  <br/>
 **Type of Work:** Review  <br/>
 **Details:** I have reviewed a pull request about API for user registration, update and view profile.[Pull Request](https://github.com/bounswe/2021SpringGroup2/pull/211) <br/>
+
+
+##  07.12 - 14.12
+
+### Task: Creating comments app and comments branch to develop comments and answers functionality together.
+**Duration:** 30 minute <br/>
+**Type of Work:** Coding <br/>
+**Details:** I have created comments app and created a comments branch. I need to resolve some conflicts on our development environments, I installed related packages and made adjustments to run this app. [(Related commit)](https://github.com/bounswe/2021SpringGroup2/pull/248/commits/477b2642f4bb9ba28c3014c3493e3c008a7c5bd7) <br/>
+
+
+
+
+### Task: Writing the get all comments of a post, and create a comment for a post APIs according to activity stream.
+**Duration:** 12 hour  <br/>
+**Type of Work:** Coding <br/>
+**Details:** I have created models, serializers and get, post functions. Writing a proper get response and post response according to activity stream was a little difficult but I finished and opened a pull request. [(Related Commit)](https://github.com/bounswe/2021SpringGroup2/pull/248/commits/c0d8ce77af2dee7fd30ee96e9b1a06507e1aba04)  [(Pull Request)](https://github.com/bounswe/2021SpringGroup2/pull/248) [(Related issue)](https://github.com/bounswe/2021SpringGroup2/issues/206) <br/>
+
+### Task: Writing unit tests for get all comments and post comments
+**Duration:** 3 hour  <br/>
+**Type of Work:** Coding <br/>
+**Details:** I made a research and tried to write unit test for my apis. [(Related Commit)](https://github.com/bounswe/2021SpringGroup2/pull/248/commits/ff1be2713dc5db417cbcc5c7642faef1d8f8f5d3) , [(Related issue)](https://github.com/bounswe/2021SpringGroup2/issues/262)   <br/>
+
+### Task: Reviewing the pull request for events with activity stream  
+**Duration:** 30 minutes  <br/>
+**Type of Work:** Review  <br/>
+**Details:** I have reviewed a pull request about api for events with activity stream and written with using eventviewset [Pull Request](https://github.com/bounswe/2021SpringGroup2/pull/218) <br/>
+
+### Task: Reviewing the pull request for event view functionality for android 
+**Duration:** 30 minutes  <br/>
+**Type of Work:** Review  <br/>
+**Details:** I have reviewed a pull request about android event view.[Pull Request](https://github.com/bounswe/2021SpringGroup2/pull/258) <br/>
+
 
