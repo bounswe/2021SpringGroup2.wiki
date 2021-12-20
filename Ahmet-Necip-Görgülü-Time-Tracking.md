@@ -99,4 +99,8 @@
 * Designing event search page layout(1 hour)(Implementation)
 * Implementing searchResults page (1 hour)(Implementation)
 * Presenting our work for Milestone 2 (5 minutes)(Presentation)
+## 14-21 December
+* Make map markers create a box taking them as corners.(2 hours)(Implementation)
+* Setting default values and field checks for Search Event and Create Event(1 hour)(Implementation)
+
 
