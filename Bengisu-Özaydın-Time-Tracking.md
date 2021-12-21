@@ -62,7 +62,31 @@
       *  Working on various issues before customer meeting.
       *  Working on milestone deliverables.
 
+### Week 7
 
+* ( _1.0 hr_ | documentation)
+   *  Writing API documentation for comments & anwers. 
+
+### Week 8
+
+* ( _4.0 hr_ | implementation)
+   *  Writing unit tests for event post. 
+
+### Week 9
+
+* ( _1.0 hr_ | study)
+   *  Understanding comments functionality. 
+* ( _1.0 hr_ | study)
+   *  Understanding event post functionality. 
+* ( _4.0 hr_ | implementation)
+   *  Implementing answer functionality. 
+ 
+### Week 10
+
+* ( _3.0 hr_ | implementation)
+   *  Implementing answer functionality. 
+* ( _1.0 hr_ | review)
+   *  Reviewing pull requests.
 
 
 # CMPE352
