@@ -216,7 +216,7 @@
     | :---: | :---: | :---: | :---: |
     | postId | ID of the searched post | Path | Int |
     | commentId | ID of the comment | Path | Int |
-    | name | Username of the answer poster | Body | String |
+    | ownerId | Id of the answer poster | Body | Int|
     | answer | Answer content | Body | String |
     | creationDate | Answer creation date | Body | DateTime |
 
