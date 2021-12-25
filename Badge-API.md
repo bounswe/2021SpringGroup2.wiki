@@ -68,3 +68,45 @@
 * Response Messages
   * 200: OK
   * 400: Bad request
+
+## Give a badge to a user
+
+`POST 'api/users/<username>/badges/'`
+
+* Definition: Allows a user to give a badge to another user 
+
+* Example Response Value:
+    ```javascript
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "summary": "Sally gave badge to Lewis",
+  "type": "Offer",
+  "actor": {
+    "type": "Person",
+    "name": "Sally",
+    "id":  "2"
+  },
+  "object": {
+    "type": "Badge",
+    "name": "Friendly"
+  },
+  "target": {
+    "type": "Person",
+    "name": "Lewis",
+    "id":  "2"
+  }
+}
+    ```
+
+* Parameters
+    | Parameter | Description | Parameter Type | Data Type | 
+    | :---: | :---: | :---: | :---: |
+    | target | Username of the target user | Path | String |
+    | offerer | Username of the offering user | Body | String |
+    | badge_name| Name of the badge to be given | Body | String |
+    
+    
+* Response Messages
+  * 201: OK
+  * 400: Bad request
+  * 404: Not found
