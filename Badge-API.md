@@ -69,6 +69,51 @@
   * 200: OK
   * 400: Bad request
 
+## Get all related events
+
+`POST 'api/users/<username>/relatedEvents/'`
+
+* Definition: Allows a user to fetch all events of the target user where the user can give a badge
+
+* Example Response Value:
+    ```javascript
+    { 
+        "@context": "https://www.w3.org/ns/activitystreams",
+        "summary": "Event list",
+        "type": "Collection",
+        "totalItems": 2,
+        "items": [ 
+            { 
+                "object": {
+                    "type": "Event",
+                    "postId": 1,
+                    "title": "Beginner friendly tennis game",
+                    "eventSport": "Tennis",
+                    "eventDate": "2014-12-31T23 00 00-08 00"
+                }
+            },
+            { 
+                "object": {
+                    "type": "Event",
+                    "postId": 2,
+                    "title": "Beginner friendly football game",
+                    "eventSport": "Football",
+                    "eventDate": "2014-12-31T23 00 00-08 00"
+                }
+            } 
+        ] 
+    } 
+   ```
+* Parameters
+    | Parameter | Description | Parameter Type | Data Type | 
+    | :---: | :---: | :---: | :---: |
+    | target | Username of the target user | Path | String |
+    | offerer | Username of the offering user | Body | String |
+ 
+* Response Messages
+  * 200: OK
+  * 400: Bad request
+
 ## Give a badge to a user
 
 `POST 'api/users/<username>/badges/'`
@@ -84,11 +129,17 @@
   "actor": {
     "type": "Person",
     "name": "Sally",
-    "id":  "2"
+    "id":  "1"
   },
   "object": {
     "type": "Badge",
-    "name": "Friendly"
+    "name": "Friendly",
+    "attributedTo": [
+    {
+      "type": "Event",
+      "id": "2"
+    }
+  ]
   },
   "target": {
     "type": "Person",
@@ -104,6 +155,7 @@
     | target | Username of the target user | Path | String |
     | offerer | Username of the offering user | Body | String |
     | badge_name| Name of the badge to be given | Body | String |
+    | event_id| ID of the event where badge is awarded | Body | Integer |
     
     
 * Response Messages
