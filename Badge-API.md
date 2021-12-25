@@ -76,7 +76,7 @@
 * Definition: Allows a user to give a badge to another user 
 
 * Example Response Value:
-    ```javascript
+```javascript
 {
   "@context": "https://www.w3.org/ns/activitystreams",
   "summary": "Sally gave badge to Lewis",
@@ -96,7 +96,7 @@
     "id":  "2"
   }
 }
-    ```
+```
 
 * Parameters
     | Parameter | Description | Parameter Type | Data Type | 
