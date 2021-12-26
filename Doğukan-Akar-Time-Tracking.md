@@ -36,6 +36,19 @@
 | Serving the frontend on server within django | 2 Hours | Implementation | Now it is OK. Here is [https://github.com/bounswe/2021SpringGroup2/issues/173](issue) and [https://github.com/bounswe/2021SpringGroup2/pull/208](Pull Request) |
 | Passing auth tokens from login page to everywhere | 4 Hours | Implementation | [issue](https://github.com/bounswe/2021SpringGroup2/issues/209) and [pull request](https://github.com/bounswe/2021SpringGroup2/pull/210)  |
 
+## 14.12.2021 - 20.12.2021
+| Task  | Duration | Type of Work | Additional |
+| ------------- | ------------- | ------------- | ------------- |
+| Writing my personal report | 3 Hours | Documentation | |
+| Contributing to the group report | 2 Hours | Documentation | |
+| A bug fix on profile page | 2 minutes | Implementation | Here is [issue](https://github.com/bounswe/2021SpringGroup2/issues/265) and [Pull Request](https://github.com/bounswe/2021SpringGroup2/pull/266) |
+
+## 21.12.2021 - 27.12.2021
+| Task  | Duration | Type of Work | Additional |
+| ------------- | ------------- | ------------- | ------------- |
+| Reviewing a pull request of event application | 30 minutes | Implementation | Here is [Pull Request](https://github.com/bounswe/2021SpringGroup2/pull/276) |
+
+
 # CMPE352
 # Week 1 (22.3.2021 - 28.3.2021)
 | Task  | Duration | Type of Work |
