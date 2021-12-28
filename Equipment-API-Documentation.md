@@ -1,1 +1,193 @@
-API will go here
+## Get equipment by id
+
+`GET 'api/equipments/<id>/'`
+
+* Author: Ege Can Kaya
+
+* Definition: Allows a user to fetch an equipment from database
+
+* Example Response Value:
+    ```javascript
+    {
+        "@context": "https://www.w3.org/ns/activitystreams",
+        "object": {
+            "type": "Equipment",
+            "postId": "",
+            "ownerId": "",
+            "content": "",
+            "title": "Beginner friendly tennis racket",
+            "creationDate": "2014-11-31T23:00:00-08:00",
+            "lastUpdateDate": "2014-11-31T23:00:00-08:00",
+            "numberOfClicks": 0,
+            "location": {
+                "name": "Etiler Tennis Club",
+                "type": "Place",
+                "longitude": 12.34,
+                "latitude": 56.78,
+                "altitude": 90,
+                "units": "m"
+            },
+-           "sport": "Tennis",
+            "minSkillLevel": 1,
+            "maxSkillLevel": 5,
+            "equipmentType": "racket"
+        }
+    } 
+    ```
+
+* Parameters
+    | Parameter | Description | Parameter Type | Data Type | 
+    | :---: | :---: | :---: | :---: |
+    | id | ID of the searched equipment | Path | Int |
+
+* Response Messages
+  * 200: Ok.
+  * 404: Not Found.
+
+
+
+
+
+## Get all equipments
+
+`GET 'api/equipments/'`
+
+* Author: Ege Can Kaya
+
+* Definition: Returns a list of post ids using filters. 
+
+
+
+* Example Response Value:
+    ```javascript
+    { 
+        "@context": "https://www.w3.org/ns/activitystreams",
+        "summary": "Object history",
+        "type": "OrderedCollection",
+        "totalItems": 2,
+        "totalPages": 2,
+        "orderedItems": [ 
+            { 
+                "object": "/api/equipments/1/" 
+            },
+            { 
+                "object": "/api/equipments/2/" 
+            } 
+        ] 
+    } 
+   ```
+
+* Parameters
+    | Parameter | Description | Parameter Type | Data Type | 
+    | :---: | :---: | :---: | :---: |
+    | query | Query string | Query | String |
+    | creation_date | Creation date of the searched equipment | Body | DateTime |
+    | location | Location of the searched equipment | Body | String |
+    | duration | Duration of the searched event | Body | DateTime |
+    | sport | Sport type of the searched equipment | Body | Char |
+    | latitude| Latitude of the searched event | Body | Float |
+    | longitude| Longitude of the searched event | Body | Float |
+    | owner | Owner of the searched event | Body | User |
+    | min_skill | Min skill level of the searched equipment | Body | User |
+    | max_skill | Max skill level of the searched equipment | Body | User |
+    | type | Equipment type of the searched equipment | Body | String | 
+
+
+* Response Messages
+  * 200: Ok.
+
+## Get equipments in pages
+
+`GET 'api/equipments?page=<page>'`
+
+* Author: Ege Can Kaya
+
+* Definition: Returns a list of equipment ids using filters. 
+
+
+
+* Example Response Value:
+    ```javascript
+   [1,2,3]
+   ```
+
+* Parameters
+    | Parameter | Description | Parameter Type | Data Type | 
+    | :---: | :---: | :---: | :---: |
+    | page | Page of the list of events | Query | Integer |
+
+
+* Response Messages
+  * 200: Ok.
+  * 500: Internal server error.
+
+
+## Create an equipment
+
+`POST 'api/equipments/'`
+
+* Author: Ege Can Kaya
+
+* Definition: Allows a user to create an event
+
+* Example Response Value:
+    ```javascript
+
+    {
+        "@context": "https://www.w3.org/ns/activitystreams",
+        "summary": "Sally posted an equipment",
+        "type": "Create",
+        "actor": {
+            "type": "Person",
+            "name": "Sally"
+        },
+        "object": {
+            "type": "Equipment",
+            "name": "A Simple Equipment Post",
+            "postId": "",
+            "ownerId": "",
+            "content": "",
+            "title": "Beginner friendly tennis racket",
+            "creationDate": "2014-11-31T23:00:00-08:00",
+            "lastUpdateDate": "2014-11-31T23:00:00-08:00",
+            "numberOfClicks": 0,
+            "location": {
+                "name": "Etiler Tennis Club",
+                "type": "Place",
+                "longitude": 12.34,
+                "latitude": 56.78,
+                "altitude": 90,
+                "units": "m"
+            },
+            "sport": "Tennis",
+            "equipmentMinSkillLevel": 1,
+            "equipmentMaxSkillLevel": 5,
+            "equipmentType": "racket"
+        }
+    } 
+    
+   ```
+
+* Parameters
+    | Parameter | Description | Parameter Type | Data Type | 
+    | :---: | :---: | :---: | :---: |
+    | id| ID of the searched equipment | Body| Int|
+    | content|  Content of the searched equipment | Body | String |
+    | title | Title of the searched equipment | Body | String |
+    | creation_date | Creation date of the searched equipment | Body | DateTime |
+    | location| Location of the searched equipment | Body | String |
+    | sport| Sport type of the searched equipment | Body | Char |
+    | latitude| Latitude of the searched equipment | Body | Float |
+    | longitude| Longitude of the searched equipment | Body | Float |
+    | owner | Owner of the searched equipment | Body | User |
+    | min_skill | Min skill level of the searched equipment | Body | User |
+    | max_skill | Max skill level of the searched equipment | Body | User |
+    | type | Type of the searched equipment | Body | User |
+
+
+
+
+* Response Messages
+  * 201: Created.
+  * 400: Bad request.
+
