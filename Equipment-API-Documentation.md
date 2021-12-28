@@ -98,7 +98,7 @@
     | owner | Owner of the searched event | Body | User |
     | min_skill | Min skill level of the searched equipment | Body | Int |
     | max_skill | Max skill level of the searched equipment | Body | Int |
-    | type | Equipment type of the searched equipment | Body | String | 
+    | equipment_type | Equipment type of the searched equipment | Body | String | 
 
 
 * Response Messages
@@ -189,7 +189,7 @@
     | owner | Owner of the created equipment | Body | User |
     | min_skill | Min skill level of the created equipment | Body | Int |
     | max_skill | Max skill level of the created equipment | Body | Int |
-    | type | Type of the created equipment | Body | String |
+    | equipment_type | Type of the created equipment | Body | String |
     | url | URL of the created equipment | Body | String |
 
 
