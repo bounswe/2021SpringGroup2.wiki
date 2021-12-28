@@ -27,6 +27,7 @@
                 "altitude": 90,
                 "units": "m"
             },
+            "url":"",
             "sport": "Tennis",
             "minSkillLevel": 1,
             "maxSkillLevel": 5,
@@ -159,6 +160,7 @@
                 "altitude": 90,
                 "units": "m"
             },
+            "url":"",
             "sport": "Tennis",
             "equipmentMinSkillLevel": 1,
             "equipmentMaxSkillLevel": 5,
@@ -171,18 +173,18 @@
 * Parameters
     | Parameter | Description | Parameter Type | Data Type | 
     | :---: | :---: | :---: | :---: |
-    | id| ID of the searched equipment | Body| Int|
-    | content|  Content of the searched equipment | Body | String |
-    | title | Title of the searched equipment | Body | String |
-    | creation_date | Creation date of the searched equipment | Body | DateTime |
-    | location| Location of the searched equipment | Body | String |
-    | sport| Sport type of the searched equipment | Body | Char |
-    | latitude| Latitude of the searched equipment | Body | Float |
-    | longitude| Longitude of the searched equipment | Body | Float |
-    | owner | Owner of the searched equipment | Body | User |
-    | min_skill | Min skill level of the searched equipment | Body | User |
-    | max_skill | Max skill level of the searched equipment | Body | User |
-    | type | Type of the searched equipment | Body | User |
+    | id| ID of the created equipment | Body| Int|
+    | content|  Content of the created equipment | Body | String |
+    | title | Title of the created equipment | Body | String |
+    | location| Location of the created equipment | Body | String |
+    | sport| Sport type of the created equipment | Body | Char |
+    | latitude| Latitude of the created equipment | Body | Float |
+    | longitude| Longitude of the created equipment | Body | Float |
+    | owner | Owner of the created equipment | Body | User |
+    | min_skill | Min skill level of the created equipment | Body | User |
+    | max_skill | Max skill level of the created equipment | Body | User |
+    | type | Type of the created equipment | Body | User |
+    | url | URL of the created equipment | Body | User |
 
 
 
