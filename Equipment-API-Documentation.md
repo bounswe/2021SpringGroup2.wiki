@@ -92,7 +92,6 @@
     | query | Query string | Query | String |
     | creation_date | Creation date of the searched equipment | Body | DateTime |
     | location | Location of the searched equipment | Body | String |
-    | duration | Duration of the searched event | Body | DateTime |
     | sport | Sport type of the searched equipment | Body | Char |
     | latitude| Latitude of the searched event | Body | Float |
     | longitude| Longitude of the searched event | Body | Float |
