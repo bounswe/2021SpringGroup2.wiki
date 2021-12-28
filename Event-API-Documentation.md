@@ -235,3 +235,172 @@
   * 201: Created.
   * 400: Bad request.
 
+## Apply to an event
+
+`POST 'api/posts/<id>/apply'`
+
+* Author: Kerem Zaman
+
+* Definition: Allows a user to apply for an event as a spectator or a player
+
+* Example Response Value:
+
+```javascript 
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "summary": "1 applied to event 1 as spectator",
+  "type": "Join",
+  "actor": {
+    "type": "Person",
+    "name": "kerem"
+  },
+  "object": {
+    "type": "Event",
+    "name": "A Simple Event",
+    "postId": 1,
+    "ownerId": 1,
+    "content": "nba fans gathering for the lakers vs miami match",
+    "title": "basketball event",
+    "creationDate": "2021-12-28T19:44:28.254597Z",
+    "numberOfClicks": 0,
+    "location": {
+      "name": "Istanbul",
+      "type": "Place",
+      "longitude": 28.9784,
+      "latitude": 41.0082,
+      "units": "m"
+    },
+    "eventDate": "2022-01-03T10:00:00Z",
+    "eventSport": "Basketball",
+    "eventMinAge": 18,
+    "eventMaxAge": 80,
+    "eventMinSkillLevel": 1,
+    "eventMaxSkillLevel": 4,
+    "eventPlayerCapacity": 3,
+    "eventSpectatorCapacity": 3,
+    "eventApplicantsAsPlayer": [],
+    "eventApplicantsAsSpectator": [
+      1
+    ],
+    "eventPlayers": []
+  }
+}
+```
+
+* Parameters
+    | Parameter | Description | Parameter Type | Data Type | 
+    | :---: | :---: | :---: | :---: |
+    | id | ID of the event to apply | Path | Int |
+    | user | ID of the user applying to the event | Body | Int |
+    | type | Type of the applicant (`spectator`/`player`) | Body | String |
+
+* Response Messages
+  * 200: Ok.
+  * 400: Bad Request.
+  * 409: Conflict.
+
+
+## Get list of users applied to an event
+
+
+`GET'api/posts/<id>/applicants'`
+
+* Author: Kerem Zaman
+
+* Definition: Allows users to see spectator/player applicants for an event
+
+* Example Response Value:
+
+```javascript
+{
+  "applicants": [
+    1,
+    2
+  ]
+}
+```
+
+* Parameters
+    | Parameter | Description | Parameter Type | Data Type | 
+    | :---: | :---: | :---: | :---: |
+    | id | ID of the event | Path | Int |
+    | type | Type of the applicant (`spectator`/`player`) | Query | String |
+
+
+* Response Messages
+  * 200: Ok.
+  * 400: Bad Request.
+
+
+## Accept or reject users applied to an event
+
+`POST 'api/posts/<id>/applicants'`
+
+* Author: Kerem Zaman
+
+* Definition: Allows event owners to accept or reject spectator/player applicants
+
+* Example Response Value:
+
+```javascript 
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "summary": "1 accepted 3 to event 1 as player",
+  "type": "Accept",
+  "actor": {
+    "type": "Person",
+    "name": "3"
+  },
+  "object": {
+    "type": "Event",
+    "name": "A Simple Event",
+    "postId": 1,
+    "ownerId": 1,
+    "content": "nba nba",
+    "title": "basketball event",
+    "creationDate": "2021-12-28T19:44:28.254597Z",
+    "numberOfClicks": 0,
+    "location": {
+      "name": "Istanbul",
+      "type": "Place",
+      "longitude": 28.9784,
+      "latitude": 41.0082,
+      "units": "m"
+    },
+    "eventDate": "2022-01-03T10:00:00Z",
+    "eventSport": "Basketball",
+    "eventMinAge": 18,
+    "eventMaxAge": 80,
+    "eventMinSkillLevel": 1,
+    "eventMaxSkillLevel": 4,
+    "eventPlayerCapacity": 3,
+    "eventSpectatorCapacity": 3,
+    "eventApplicantsAsPlayer": [],
+    "eventApplicantsAsSpectator": [
+      1,
+      2
+    ],
+    "eventPlayers": [
+      3
+    ]
+  }
+}
+```
+
+* Parameters
+    | Parameter | Description | Parameter Type | Data Type | 
+    | :---: | :---: | :---: | :---: |
+    | id | ID of the event | Path | Int |
+    | type | Type of the applicant (`spectator`/`player`) | Body | String |
+    | user | ID of the user applying to the event | Body | Int |
+    | owner | ID of the user hosts the event | Body | Int |
+    | accept | status of the applicant | Body | Bool |
+
+
+* Response Messages
+  * 200: Ok.
+  * 400: Bad Request.
+  * 409: Conflict.
+
+
+
