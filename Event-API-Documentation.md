@@ -33,8 +33,7 @@
                 "altitude": 90,
                 "units": "m"
             },
-            "eventStartDate": "2014-12-31T23 00 00-08 00",
-            "eventEndDate": "2014-12-31T23 00 00-08 00",
+            "eventDate": "2014-12-31T23 00 00-08 00",
             "eventSport": "Tennis",
             "eventMinAge": 16,
             "eventMaxAge": 18,
@@ -106,7 +105,8 @@
     | query | Query string | Query | String |
     | creation_date| Creation date of the searched event | Body | DateTime |
     | location| Location of the searched event | Body | String |
-    | date | Date of the searched event | Body | DateTime |
+    | date| Date of the searched event | Body | DateTime |
+    | duration| Duration of the searched event | Body | DateTime |
     | sport| Sport type of the searched event | Body | Char |
     | age_group| Which age group is preferred for the  searched event | Body | Integer|
     | player_capacity| Player capacity of the searched event | Body | Integer|
@@ -185,8 +185,7 @@
                 "altitude": 90,
                 "units": "m"
             },
-            "eventStartDate": "2014-12-31T23 00 00-08 00",
-            "eventEndDate": "2014-12-31T23 00 00-08 00",
+            "eventDate": "2014-12-31T23 00 00-08 00",
             "eventSport": "Tennis",
             "eventMinAge": 16,
             "eventMaxAge": 18,
@@ -213,19 +212,22 @@
 * Parameters
     | Parameter | Description | Parameter Type | Data Type | 
     | :---: | :---: | :---: | :---: |
-    | id| ID of the created event | Body| Int|
-    | content|  Content of the created event | Body | String |
-    | title| Title of the created event| Body | String |
-    | location| Location of the created event | Body | String |
-    | event_start | Date of the created event | Body | DateTime |
-    | event_end | Date of the created event | Body | DateTime |
-    | sport| Sport type of the created event | Body | Char |
-    | age_group| Which age group is preferred for the  created event | Body | Integer|
-    | player_capacity| Player capacity of the created event | Body | Integer|
-    | spec_capacity| Spectator capacity of the created event | Body | Integer |
-    | latitude| Latitude of the created event | Body | Float |
-    | longitude| Longitude of the created event | Body | Float |
-    | owner| Owner of the created event | Body | User |
+    | id| ID of the searched event | Body| Int|
+    | content|  Content of the searched event | Body | String |
+    | title| Title of the searched event| Body | String |
+    | creation_date| Creation date of the searched event | Body | DateTime |
+    | location| Location of the searched event | Body | String |
+    | date| Date of the searched event | Body | DateTime |
+    | duration| Duration of the searched event | Body | DateTime |
+    | sport| Sport type of the searched event | Body | Char |
+    | age_group| Which age group is preferred for the  searched event | Body | Integer|
+    | player_capacity| Player capacity of the searched event | Body | Integer|
+    | spec_capacity| Spectator capacity of the searched event | Body | Integer |
+    | players| Players of the searched event | Body | Integer|
+    | spectators| Spectators of the searched event | Body | Integer |
+    | latitude| Latitude of the searched event | Body | Float |
+    | longitude| Longitude of the searched event | Body | Float |
+    | owner| Owner of the searched event | Body | User |
 
 
 
