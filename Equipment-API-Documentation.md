@@ -27,7 +27,7 @@
                 "altitude": 90,
                 "units": "m"
             },
--           "sport": "Tennis",
+            "sport": "Tennis",
             "minSkillLevel": 1,
             "maxSkillLevel": 5,
             "equipmentType": "racket"
