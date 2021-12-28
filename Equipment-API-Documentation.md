@@ -144,7 +144,6 @@
         },
         "object": {
             "type": "Equipment",
-            "name": "A Simple Equipment Post",
             "postId": "",
             "ownerId": "",
             "content": "",
