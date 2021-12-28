@@ -8,8 +8,15 @@
 
 * Example Response Value:
     ```javascript
+
     {
         "@context": "https://www.w3.org/ns/activitystreams",
+        "summary": "Sally posted an equipment",
+        "type": "Create",
+        "actor": {
+            "type": "Person",
+            "name": "Sally"
+        },
         "object": {
             "type": "Equipment",
             "postId": "",
@@ -29,12 +36,13 @@
             },
             "url":"",
             "sport": "Tennis",
-            "minSkillLevel": 1,
-            "maxSkillLevel": 5,
+            "equipmentMinSkillLevel": 1,
+            "equipmentMaxSkillLevel": 5,
             "equipmentType": "racket"
         }
     } 
-    ```
+    
+   ```
 
 * Parameters
     | Parameter | Description | Parameter Type | Data Type | 
