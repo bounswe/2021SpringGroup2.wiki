@@ -201,3 +201,34 @@ https://www.youtube.com/watch?v=n-FTlQ7Djqc ( I watched first 14 videos from the
 **Details:** I have reviewed a pull request about android event view.[Pull Request](https://github.com/bounswe/2021SpringGroup2/pull/258) <br/>
 
 
+
+
+##  14.12 - 30.12
+
+### Task: Implementing get comments by id function.
+**Duration:** 2 hours <br/>
+**Type of Work:** Coding <br/>
+**Details:** I have created get comments by id functions according to related documentation and activity stream. [(Related commit)](https://github.com/bounswe/2021SpringGroup2/commit/354d9c9518e88c31e2239e571519ce7774784e9f) <br/>
+
+
+### Task: Implementing get answers of a comment function.
+**Duration:** 2 hours <br/>
+**Type of Work:** Coding <br/>
+**Details:** I have implemented get answers of a comment according to related documentation and activity stream. [(Related commit)](https://github.com/bounswe/2021SpringGroup2/commit/d3c6c2500cc5de701ce5defa3b94c14ce6cb52a7) <br/>
+
+
+### Task: Implementing creating an answer for a comment function.
+**Duration:** 2 hours <br/>
+**Type of Work:** Coding <br/>
+**Details:** I have implemented creating an answer for a comment function according to related documentation and activity stream. [(Related commit)](https://github.com/bounswe/2021SpringGroup2/commit/361c058697bac3adf90df5105595ad7c87c94a0e) <br/>
+
+
+### Task: Reviewing a pull request for applying to an event functionality.
+**Duration:** 30 minutes <br/>
+**Type of Work:** Review<br/>
+**Details:** I have reviewed the pull request for applying an event functionality [(Related pull request)](https://github.com/bounswe/2021SpringGroup2/pull/276) <br/>
+
+### Task: Reviewing a pull request for getting profiles.
+**Duration:** 10 minutes <br/>
+**Type of Work:** Review<br/>
+**Details:** I have reviewed the pull request for getting user profiles with both username and user ids. User can use any of them. [(Related request)](https://github.com/bounswe/2021SpringGroup2/pull/296) <br/>
