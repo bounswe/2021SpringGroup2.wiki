@@ -152,7 +152,6 @@
     | Parameter | Description | Parameter Type | Data Type | 
     | :---: | :---: | :---: | :---: |
     | target | Username of the target user | Path | String |
-    | offerer | Username of the offering user | Body | String |
     | badge_name| Name of the badge to be given | Body | String |
     | event_id| ID of the event where badge is awarded | Body | Integer |
     
