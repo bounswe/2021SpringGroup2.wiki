@@ -71,7 +71,7 @@
 
 ## Get all related events
 
-`POST 'api/users/<username>/relatedEvents/'`
+`GET 'api/users/<username>/related-events/'`
 
 * Definition: Allows a user to fetch all events of the target user where the user can give a badge
 
@@ -108,7 +108,6 @@
     | Parameter | Description | Parameter Type | Data Type | 
     | :---: | :---: | :---: | :---: |
     | target | Username of the target user | Path | String |
-    | offerer | Username of the offering user | Body | String |
  
 * Response Messages
   * 200: OK
