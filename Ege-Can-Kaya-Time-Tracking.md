@@ -35,6 +35,13 @@
 * Getting feedback from other subteams and working on final bug fixes before the milestone: the CORS-headers bug, guest users not being able to access the GET methods, users not being properly authenticated with JWT, get user method not returning their IDs (2 hours)(Bug fixing)
 * Writing the backend subgroup executive summary for the milestone report (30 minutes)(Documentation)
 * Updating the API documentation (45 minutes)(Documentation)
+## 14 December - 04 January (4 weeks of work)
+* Implemented the Equipment Posts API (8 hours)(Implementation)
+* Wrote unit tests for Equipment Posts (1 hour)(Implementation)
+* Implemented looking up users with both IDs and usernames, general bug fixing (4 hours)(Implementation)
+* Implemented the Badges API (10 hours)(Implementation)
+* Implemented privacy settings for user profiles (3.5 hours)(Implementation)
+* Implemented the Comments/Answers API (10 hours)(Implementation)
 # 352
 ## 23-30 March
 * Group meeting about the first assignment, exploration of GitHub features and mechanics (2 hours)(Communication)
