@@ -45,6 +45,7 @@
 * Implemented the Comments/Answers API (10 hours)(Implementation)
 * Writing, reviewing and updating API documentation for Equipment Posts, Badges, Profiles, Follow/Block (4 hours)(Documentation)
 * Implemented the event search by applicants, player, spectators API endpoints (30 min)(Implementation)
+* Debugging, testing and helping in the implementation of Follow/Block API (2 hours)(Implementation)
 # 352
 ## 23-30 March
 * Group meeting about the first assignment, exploration of GitHub features and mechanics (2 hours)(Communication)
