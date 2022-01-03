@@ -38,11 +38,12 @@
 ## 14 December - 04 January (4 weeks of work)
 * Implemented the Equipment Posts API (8 hours)(Implementation)
 * Wrote unit tests for Equipment Posts (1 hour)(Implementation)
-* Implemented looking up users with both IDs and usernames, profile search (2 hours)(Implementation)
+* Implemented minor quality-of-life functionalities such as looking up users with both IDs and usernames, profile search (2 hours)(Implementation)
 * General bug fixing (4 hours)(Testing)
 * Implemented the Badges API (10 hours)(Implementation)
 * Implemented privacy settings for user profiles (3.5 hours)(Implementation)
 * Implemented the Comments/Answers API (10 hours)(Implementation)
+* Writing, reviewing and updating API documentation (1.5 hours)(Documentation)
 # 352
 ## 23-30 March
 * Group meeting about the first assignment, exploration of GitHub features and mechanics (2 hours)(Communication)
