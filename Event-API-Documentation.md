@@ -1,6 +1,6 @@
 ## Get event by id
 
-`GET 'api/posts/<id>'`
+`GET 'api/posts/<id>/'`
 
 * Author: Doğukan Akar
 
@@ -62,7 +62,7 @@
 
 ## Get all events 
 
-`GET 'api/posts'`
+`GET 'api/posts/'`
 
 * Author: Doğukan Akar
 
@@ -103,19 +103,23 @@
     | Parameter | Description | Parameter Type | Data Type | 
     | :---: | :---: | :---: | :---: |
     | query | Query string | Query | String |
-    | creation_date| Creation date of the searched event | Body | DateTime |
-    | location| Location of the searched event | Body | String |
-    | date| Date of the searched event | Body | DateTime |
-    | duration| Duration of the searched event | Body | DateTime |
-    | sport| Sport type of the searched event | Body | Char |
-    | age_group| Which age group is preferred for the  searched event | Body | Integer|
-    | player_capacity| Player capacity of the searched event | Body | Integer|
-    | spec_capacity| Spectator capacity of the searched event | Body | Integer |
-    | players| Players of the searched event | Body | Integer|
-    | spectators| Spectators of the searched event | Body | Integer |
-    | latitude| Latitude of the searched event | Body | Float |
-    | longitude| Longitude of the searched event | Body | Float |
-    | owner| Owner of the searched event | Body | User |
+    | creation_date| Creation date of the searched event | Query | DateTime |
+    | location| Location of the searched event | Query | String |
+    | date| Date of the searched event | Query | DateTime |
+    | duration| Duration of the searched event | Query | DateTime |
+    | sport| Sport type of the searched event | Query | Char |
+    | age_group| Which age group is preferred for the  searched event | Query | Integer|
+    | player_capacity| Player capacity of the searched event | Query | Integer|
+    | spec_capacity| Spectator capacity of the searched event | Query | Integer |
+    | players| Players of the searched event | Query | Integer|
+    | spectators| Spectators of the searched event | Query | Integer |
+    | latitude| Latitude of the searched event | Query | Float |
+    | longitude| Longitude of the searched event | Query | Float |
+    | owner| Owner of the searched event | Query | User |
+    | player| Player of the searched event | Query | User |
+    | spectator| Spectator of the searched event | Query | User |
+    | player_applicant| Player applicant of the searched event | Query | User |
+    | spectator_applicant| Spectator of the searched event | Query | User |
 
 
 * Response Messages
