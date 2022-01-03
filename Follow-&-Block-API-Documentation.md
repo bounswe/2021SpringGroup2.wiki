@@ -15,7 +15,7 @@
 * Example Failure Value:
     ```javascript
     {
-        "user_id": [
+        "username": [
             "User does not exist."
         ]
     }
@@ -23,8 +23,7 @@
 * Parameters
     | Parameter | Description | Parameter Type | Data Type | 
     | :---: | :---: | :---: | :---: |
-    | username | Name of following user | Path | String |
-    | user_id | Name of followed user | Body | String |
+    | username | Name of followed user | Path | String |
 
 * Response Messages
   * 200: Followed.
@@ -47,7 +46,7 @@
 * Example Failure Value:
     ```javascript
     {
-        "user_id": [
+        "username": [
             "User does not exist."
         ]
     }
@@ -55,8 +54,7 @@
 * Parameters
     | Parameter | Description | Parameter Type | Data Type | 
     | :---: | :---: | :---: | :---: |
-    | username | Name of unfollowing user | Path | String |
-    | user_id | Name of unfollowed user | Body | String |
+    | username | Name of unfollowed user | Path | String |
 
 * Response Messages
   * 200: Unfollowed.
@@ -97,7 +95,7 @@
 * Example Failure Value:
     ```javascript
     {
-        "user_id": [
+        "username": [
             "User does not exist."
         ]
     }
@@ -161,7 +159,7 @@
 * Example Failure Value:
     ```javascript
     {
-        "user_id": [
+        "username": [
             "User does not exist."
         ]
     }
@@ -192,7 +190,7 @@
 * Example Failure Value:
   ```javascript
   {
-      "user_id": [
+      "username": [
           "User does not exist."
       ]
   }
@@ -200,8 +198,7 @@
 * Parameters
   | Parameter | Description | Parameter Type | Data Type | 
   | :---: | :---: | :---: | :---: |
-  | username | Name of blocking user | Path | String |
-  | user_id | Name of blocked user | Body | String |
+  | username | Name of blocked user | Path | String |
 
 * Response Messages
 * 200: Blocked.
@@ -224,7 +221,7 @@
 * Example Failure Value:
   ```javascript
   {
-      "user_id": [
+      "username": [
           "User does not exist."
       ]
   }
@@ -232,8 +229,7 @@
 * Parameters
   | Parameter | Description | Parameter Type | Data Type | 
   | :---: | :---: | :---: | :---: |
-  | username | Name of unblocking user | Path | String |
-  | user_id | Name of unblocked user | Body | String |
+  | username | Name of unblocked user | Path | String |
 
 * Response Messages
 * 200: Unblocked.
@@ -274,7 +270,7 @@
 * Example Failure Value:
   ```javascript
   {
-      "user_id": [
+      "username": [
           "User does not exist."
       ]
   }
