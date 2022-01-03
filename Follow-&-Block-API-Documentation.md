@@ -1,6 +1,6 @@
 ## Follow user
 
-`POST 'api/users/<username>/following'`
+`GET 'api/users/<username>/follow/'`
 
 * Author: Bengisu Özaydın
 
@@ -31,7 +31,7 @@
 
 ## Unfollow user
 
-`DELETE 'api/users/<username>/following'`
+`GET 'api/users/<username>/unfollow/'`
 
 * Author: Bengisu Özaydın
 
@@ -62,7 +62,7 @@
 
 ## Get followings of user
 
-`GET 'api/users/<username>/following'`
+`GET 'api/users/<username>/following/'`
 
 * Author: Bengisu Özaydın
 
@@ -112,7 +112,7 @@
 
 ## Get followers of user
 
-`GET 'api/users/<username>/followers'`
+`GET 'api/users/<username>/followers/'`
 
 * Author: Bengisu Özaydın
 
@@ -175,7 +175,7 @@
 
 ## Block user
 
-`POST 'api/users/<username>/blocked'`
+`GET 'api/users/<username>/block/'`
 
 * Author: Bengisu Özaydın
 
@@ -206,7 +206,7 @@
 
 ## Unblock user
 
-`DELETE 'api/users/<username>/blocked'`
+`GET 'api/users/<username>/unblock/'`
 
 * Author: Bengisu Özaydın
 
@@ -237,7 +237,7 @@
 
 ## Get blockings of user
 
-`GET 'api/users/<username>/blocking'`
+`GET 'api/users/<username>/blocking/'`
 
 * Author: Bengisu Özaydın
 
