@@ -43,7 +43,7 @@
 * Implemented the Badges API (10 hours)(Implementation)
 * Implemented privacy settings for user profiles (3.5 hours)(Implementation)
 * Implemented the Comments/Answers API (10 hours)(Implementation)
-* Writing, reviewing and updating API documentation (1.5 hours)(Documentation)
+* Writing, reviewing and updating API documentation for Equipment Posts, Badges, Profiles, Follow/Block (4 hours)(Documentation)
 # 352
 ## 23-30 March
 * Group meeting about the first assignment, exploration of GitHub features and mechanics (2 hours)(Communication)
