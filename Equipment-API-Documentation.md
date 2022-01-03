@@ -36,8 +36,6 @@
             },
             "url":"https://www.redbullracing.com/adverts",
             "sport": "F1",
-            "equipmentMinSkillLevel": 1,
-            "equipmentMaxSkillLevel": 5,
             "equipmentType": "Car"
         }
     } 
@@ -96,8 +94,6 @@
     | latitude| Latitude of the searched event | Body | Float |
     | longitude| Longitude of the searched event | Body | Float |
     | owner | Owner of the searched event | Body | User |
-    | min_skill | Min skill level of the searched equipment | Body | Int |
-    | max_skill | Max skill level of the searched equipment | Body | Int |
     | equipment_type | Equipment type of the searched equipment | Body | String | 
 
 
@@ -168,8 +164,6 @@
             },
             "url":"https://www.redbullracing.com/adverts",
             "sport": "F1",
-            "equipmentMinSkillLevel": 1,
-            "equipmentMaxSkillLevel": 5,
             "equipmentType": "Car"
         }
     } 
@@ -179,7 +173,6 @@
 * Parameters
     | Parameter | Description | Parameter Type | Data Type | 
     | :---: | :---: | :---: | :---: |
-    | id| ID of the created equipment | Body| Int|
     | content|  Content of the created equipment | Body | String |
     | title | Title of the created equipment | Body | String |
     | location| Location of the created equipment | Body | String |
@@ -187,8 +180,6 @@
     | latitude| Latitude of the created equipment | Body | Float |
     | longitude| Longitude of the created equipment | Body | Float |
     | owner | Owner of the created equipment | Body | User |
-    | min_skill | Min skill level of the created equipment | Body | Int |
-    | max_skill | Max skill level of the created equipment | Body | Int |
     | equipment_type | Type of the created equipment | Body | String |
     | url | URL of the created equipment | Body | String |
 
