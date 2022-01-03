@@ -248,6 +248,39 @@
   * 200: OK.
   * 401: Unauthorized
 
+## Search profiles
 
+`GET 'api/users/?query=<query>'`
+
+* Author: Ege Can Kaya
+
+* Definition: Searches profiles by username according to given query
+
+* Example Response Value:
+    ```javascript
+    [
+        {
+            "id": 1,
+            "username": "egecky",
+            "avatar": "",
+            "privacy": false
+        },
+        {
+            "id": 2,
+            "username": "dude",
+            "avatar": "",
+            "privacy": true
+        }
+    ]
+    ```
+
+* Parameters
+    | Parameter | Description | Parameter Type | Data Type | 
+    | :---: | :---: | :---: | :---: |
+    | query | Query string by which usernames will be searched | Query | String |
+
+
+* Response Messages
+  * 200: OK.
 
 
