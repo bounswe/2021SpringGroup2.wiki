@@ -62,7 +62,7 @@
 
 ## Get followings of user
 
-`GET 'api/users/<username>/following/'`
+`GET 'api/users/<username>/followings/'`
 
 * Author: Bengisu Özaydın
 
@@ -237,7 +237,7 @@
 
 ## Get blockings of user
 
-`GET 'api/users/<username>/blocking/'`
+`GET 'api/users/<username>/blockings/'`
 
 * Author: Bengisu Özaydın
 
@@ -279,6 +279,55 @@
   | Parameter | Description | Parameter Type | Data Type | 
   | :---: | :---: | :---: | :---: |
   | username | Name of user to get blockings of | Path | String |
+
+* Response Messages
+* 200: OK.
+* 400: Bad request.
+
+## Get blockers of user
+
+`GET 'api/users/<username>/blockers/'`
+
+* Author: Bengisu Özaydın
+
+* Definition: Allows to get users that blocked a user 
+
+* Example Response Value:
+  ```javascript
+  {
+      "@context": "https://www.w3.org/ns/activitystreams",
+      "summary": "Users that blocked Sally.",
+      "type": "Collection",
+      "total_items": 1,
+      "items": [
+          {
+              "@context": "https://www.w3.org/ns/activitystreams",
+              "summary": "John blocked Sally",
+              "type": "Block",
+              "actor": {
+                  "type": "Person",
+                  "name": "John"
+              },
+              "object": {
+                  "type": "Person",
+                  "identifier": "Sally"
+              }
+          }
+      ]
+  }
+  ```
+* Example Failure Value:
+  ```javascript
+  {
+      "username": [
+          "User does not exist."
+      ]
+  }
+  ```
+* Parameters
+  | Parameter | Description | Parameter Type | Data Type | 
+  | :---: | :---: | :---: | :---: |
+  | username | Name of user to get blockers of | Path | String |
 
 * Response Messages
 * 200: OK.
