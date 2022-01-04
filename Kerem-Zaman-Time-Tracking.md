@@ -290,6 +290,13 @@
 
 [Update Dockerfile for migrations of recently added apps](https://github.com/bounswe/2021SpringGroup2/commit/41a35b142c32273d4374eefc9dc6f37127af3fda)
 
+[Update backend/equipmentposts/views.py](https://github.com/bounswe/2021SpringGroup2/pull/292/commits/4b52a92fbb869402dc606352c48a5600d22e284e)
+[Update backend/equipmentposts/views.py](https://github.com/bounswe/2021SpringGroup2/pull/292/commits/38080478b452583c8ce316af4c59b4c0c4a65ac2)
+[Update backend/equipmentposts/views.py](https://github.com/bounswe/2021SpringGroup2/pull/292/commits/06e28515d8ac08800e1bc531f979af86beac21eb)
+[Update backend/equipmentposts/views.py](https://github.com/bounswe/2021SpringGroup2/pull/292/commits/9c9d62e5ae44a6068166b03395c55d2708f8d10c)
+[Update backend/equipmentposts/views.py](https://github.com/bounswe/2021SpringGroup2/pull/292/commits/707c89e995d1350862dc112fa43c943bed1894ac)
+[Update backend/equipmentposts/views.py](https://github.com/bounswe/2021SpringGroup2/pull/292/commits/e4d933653c8e0712bc1531bbc735b8bbc38b6025)
+
 ### Pull requests
 
 #### Opened
@@ -301,6 +308,11 @@
 [Docker update](https://github.com/bounswe/2021SpringGroup2/commit/86139f6fe261291c23033de96d97832e25c0164e)
 
 #### Reviewed
+
+[Equipment posts API (resolves #268)](https://github.com/bounswe/2021SpringGroup2/pull/292)
+[Badges API](https://github.com/bounswe/2021SpringGroup2/pull/297)
+[Privacy settings](https://github.com/bounswe/2021SpringGroup2/pull/298)
+[Comments/answers API](https://github.com/bounswe/2021SpringGroup2/pull/309)
 
 
 # CMPE 352
