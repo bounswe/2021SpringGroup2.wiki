@@ -236,6 +236,71 @@
 #### Reviewed
 
 
+##  20.12.2021 - 27.12.2021
+| Task  | Type | Duration
+| ------ | ---- |----|
+| Attending group meetings  | Meeting  | 2 hours  |
+| Writing API documentation for event application | Implementation |  20 mins |
+| Implementing event application feature | Implementation | 4 hours |
+| Adding unit tests and testing event application feature | Implementation | 2 hours |
+| Deployment | Implementation | 30 mins |
+
+### Issues opened
+
+[Implementing event application functionality](https://github.com/bounswe/2021SpringGroup2/issues/275)
+
+
+### Issues closed
+
+
+### Commits
+
+[Implement event application functionality](https://github.com/bounswe/2021SpringGroup2/commit/1ccbd9f7c7d799fd19d559a38a44b424284bf2f9)
+
+[Add tests for event application](https://github.com/bounswe/2021SpringGroup2/commit/0143b42caa86e8d9240cab5b6ea0cc5c5308f2de)
+
+### Pull requests
+
+#### Opened
+
+[Applying to event functionality](https://github.com/bounswe/2021SpringGroup2/pull/276)
+
+#### Merged
+
+[Applying to event functionality](https://github.com/bounswe/2021SpringGroup2/pull/276)
+
+#### Reviewed
+
+
+##  27.12.2021 - 04.01.2022
+| Task  | Type | Duration
+| ------ | ---- |----|
+| Attending group meetings  | Meeting  | 2 hours  |
+| Updating Dockerfile | Implementation | 20 mins |
+
+### Issues opened
+
+[Update Dockerfile for recent changes](https://github.com/bounswe/2021SpringGroup2/issues/302)
+
+
+### Issues closed
+
+
+### Commits
+
+[Update Dockerfile for migrations of recently added apps](https://github.com/bounswe/2021SpringGroup2/commit/41a35b142c32273d4374eefc9dc6f37127af3fda)
+
+### Pull requests
+
+#### Opened
+
+[Docker update](https://github.com/bounswe/2021SpringGroup2/commit/86139f6fe261291c23033de96d97832e25c0164e)
+
+#### Merged
+
+[Docker update](https://github.com/bounswe/2021SpringGroup2/commit/86139f6fe261291c23033de96d97832e25c0164e)
+
+#### Reviewed
 
 
 # CMPE 352
