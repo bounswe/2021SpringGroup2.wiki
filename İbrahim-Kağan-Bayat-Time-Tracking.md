@@ -232,3 +232,40 @@ https://www.youtube.com/watch?v=n-FTlQ7Djqc ( I watched first 14 videos from the
 **Duration:** 10 minutes <br/>
 **Type of Work:** Review<br/>
 **Details:** I have reviewed the pull request for getting user profiles with both username and user ids. User can use any of them. [(Related request)](https://github.com/bounswe/2021SpringGroup2/pull/296) <br/>
+
+
+
+##  30.12 - 04.01
+
+### Task: Writing tests for comments and answers
+**Duration:** 2 hours <br/>
+**Type of Work:** Coding <br/>
+**Details:** I have tried to write test for my post and get functions related to comments and answers. 
+[(Related commit)](https://github.com/bounswe/2021SpringGroup2/commit/0b4bc02116b658cb95093b0ff3f2c34ae2955006) <br/> [(Related pull request)](https://github.com/bounswe/2021SpringGroup2/pull/248) <br/> [(Related issue)](https://github.com/bounswe/2021SpringGroup2/issues/359) 
+
+### Task: Opening pull request for comments and answers
+**Duration:** 10 minutes <br/>
+**Type of Work:** Coding  <br/>
+**Details:** I have opened a pull request for comments and answers. I merged it to another branch other than development because there was a miscommunication, I will explain it more clearly in individual report. [(Related pull request)](https://github.com/bounswe/2021SpringGroup2/pull/248) <br/>[(Related issue)](https://github.com/bounswe/2021SpringGroup2/issues/205)  [(Related issue)](https://github.com/bounswe/2021SpringGroup2/issues/206) 
+
+
+### Task: Reviewing a pull request for events
+**Duration:** 30 minutes <br/>
+**Type of Work:** Review<br/>
+**Details:** I have reviewed the pull request for get event and post event implemented according to activity stream .[(Related pull request)](https://github.com/bounswe/2021SpringGroup2/pull/218) <br/>
+
+### Task: Reviewing a pull request for comments
+**Duration:** 30 minutes <br/>
+**Type of Work:** Review<br/>
+**Details:** I have reviewed the pull request for get comments and answers.[(Related pull request)](https://github.com/bounswe/2021SpringGroup2/pull/309) <br/>
+
+### Task: Reviewing a pull request for searching user by their usernames
+**Duration:** 10 minutes <br/>
+**Type of Work:** Review<br/>
+**Details:** I have reviewed the pull request searching users by their usernames[(Related pull request)](https://github.com/bounswe/2021SpringGroup2/pull/324) <br/>
+
+### Task: Reviewing a pull request for searching events by their applicant, spectators, and players.
+**Duration:** 10 minutes <br/>
+**Type of Work:** Review<br/>
+**Details:** I have reviewed the pull request for searching events by their applicant, spectators, and players. Also, a bug is fixed related to date. [(Related pull request)](https://github.com/bounswe/2021SpringGroup2/pull/336) <br/>
+
