@@ -6,7 +6,6 @@
 # Attendees
 * Doğukan Akar
 * Şefika Akman
-* Ömer Arslan
 * İbrahim Kağan Bayat
 * Berkay Döner
 * Ahmet Necip Görgülü
