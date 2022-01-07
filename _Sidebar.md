@@ -6,6 +6,7 @@
 * [Time Tracking](https://github.com/bounswe/2021SpringGroup2/wiki/Time-Tracking)
 * [RAM](https://github.com/bounswe/2021SpringGroup2/wiki/RAM)
 * [Lessons Learned](https://github.com/bounswe/2021SpringGroup2/wiki/Lessons-learned-Group-2)
+* [System Manual]()
 
 # People
 * [Doğukan Akar](https://github.com/bounswe/2021SpringGroup2/wiki/Do%C4%9Fukan-Akar)
