@@ -481,4 +481,158 @@ I also had implemented a helper method to check if the given parameter is a numb
 **Duration:** 3 Hours    
 **Type of Work:** Documentation  
 **Details:** I wrote my personal milestone report where I explained my contributions in detail and explained my implementations together with images of the pages I implemented, links to the related issues, pull requests and commits.
+
+## Week-11
+### Task: Implementing the badge related components
+**Duration:** 4 Hours   
+**Type of Work:** Implementation  
+**Details:**  I first met with Ege and together we decided on the details of the badge system as it was not clear. Following these details, we decided on the API documentation of badges. We decided to have an endpoint which returns the events for that user can grant badges to another user. I implemented a list where users can see the events they can give a badge. For each event, there is a button to give a badge, that directs user to the list of all badges. In the listing part, user can see all the badges and can select one of them by clicking. The selected badge is highlighted with green window.   
+[#295](https://github.com/bounswe/2021SpringGroup2/issues/295), PR: [#320](https://github.com/bounswe/2021SpringGroup2/pull/320)  
+**Commits:**
+* https://github.com/bounswe/2021SpringGroup2/pull/320/commits/24dab85c812a12bd79affcba04e098b395032778
+* https://github.com/bounswe/2021SpringGroup2/pull/320/commits/302018f2b31ea568338515781ec7edbc0c2cb9d5
+* https://github.com/bounswe/2021SpringGroup2/pull/320/commits/e6cc9c7ebe57849d2f64a9518758373306ba1d49
+* https://github.com/bounswe/2021SpringGroup2/pull/320/commits/511748b9a20eb8c7cdcb2269a39d1d21c5ef77c9
+* https://github.com/bounswe/2021SpringGroup2/pull/320/commits/151da21e79cacef30e9fa14a4bf66af17a448830
+* https://github.com/bounswe/2021SpringGroup2/pull/320/commits/1aa6db47bae6535719713d92e71d78c47a811dac
+* https://github.com/bounswe/2021SpringGroup2/pull/320/commits/aad9e4ff493a2d2dd121aa68be589e9ceb964c42
+* https://github.com/bounswe/2021SpringGroup2/pull/320/commits/383a352c7b25c6813ae63e5db5c56c4471b17350
+* https://github.com/bounswe/2021SpringGroup2/pull/320/commits/a6587c7d9420f54a6e6e587c5b33b11c80ec4cbd
+* https://github.com/bounswe/2021SpringGroup2/pull/320/commits/ab1fbc35984d9ef74695d4b06ac4066f25f77560
+* https://github.com/bounswe/2021SpringGroup2/pull/320/commits/78ebfd86ca0d1c3d8fd59afaf68149a054d0d3ee
+* https://github.com/bounswe/2021SpringGroup2/pull/320/commits/20f741f62d0e13a526a9f16e5f67a8aa41002290
+   
+### Task: Implementing the event application related components
+**Duration:** 2 Hours   
+**Type of Work:** Implementation  
+**Details:**  I first started this task by implementing the display of list of players&spectators in the event page. I added a stacked avatars component that consists of the avatars of players/spectators. I made this component clickable, once clicked, a detailed page of list of users is displayed. In this page, avatars and usernames of users are displayed side by side. I finally implemented a page where event creators can accept/reject applications. In this page, a list of users is displayed similar to the players/spectators list. However, there are also check and cross buttons for each player for accepting and rejecting.    
+[#300](https://github.com/bounswe/2021SpringGroup2/issues/300), PR: [#321](https://github.com/bounswe/2021SpringGroup2/pull/321)  
+**Commits:**   
+https://github.com/bounswe/2021SpringGroup2/pull/321/commits/cc35c121c0ef4108ca522feecb7490d5687efae3
+https://github.com/bounswe/2021SpringGroup2/pull/321/commits/64020da8ae10c0b939aeef025abd29fbda464384
+https://github.com/bounswe/2021SpringGroup2/pull/321/commits/2ec7fbbdafb975d26c9b50ab8d1f27772540ea08
+https://github.com/bounswe/2021SpringGroup2/pull/321/commits/ee7fd63b434c8e7f5dc6bd5ec43377bcd8727103
+
+### Task: Improving the forgot password page
+**Duration:** 2 Hours   
+**Type of Work:** Implementation  
+**Details:**  I noticed that I did not implement an input validation on email and password inputs given in the forgot password page, I decided to improve this page by implementing validation methods for these fields. I decided to implement a basic regular expression check on the email field so that given string should contain a @ and it should have one or two segment separations after @. I also checked if the password got from the user is a valid password. I checked if the length of the string is at least 8 and it contains digits, lowercase characters and uppercase characters based on our requirements.  
+[#367](https://github.com/bounswe/2021SpringGroup2/issues/367), PR: [#304](https://github.com/bounswe/2021SpringGroup2/pull/304)  
+**Commits:**   
+* https://github.com/bounswe/2021SpringGroup2/pull/304/commits/7ffefa31e90c958c94a56a0ead0fee9f8aad494b
+
+### Task: Integrating badge components to profile page
+**Duration:** 2.5 Hours   
+**Type of Work:** Implementation  
+**Details:**  I also implemented the display of badges in the profile page. Given the list of the names of the badges of the profile owner, I send a request for each badge and receive the details such as description and icon. I also calculate the counts of each badge so that, if the user has more than one badge for a badge type, count is shown at the top.  
+[#295](https://github.com/bounswe/2021SpringGroup2/issues/295), PR: [#320](https://github.com/bounswe/2021SpringGroup2/pull/320)  
+**Commits:**   
+* https://github.com/bounswe/2021SpringGroup2/pull/320/commits/8f720ee6b5c13cd45b193963acfb5b37eaa00582
+* https://github.com/bounswe/2021SpringGroup2/pull/320/commits/46bd70614460a54f062b9a0d483e06a6d9404cbb
+* https://github.com/bounswe/2021SpringGroup2/pull/320/commits/8167bbf0b99cfe3bb9ebb1bfe01645035fe0ac5d
+* https://github.com/bounswe/2021SpringGroup2/pull/320/commits/7ae0e6e77a468db4a0f05eebbb2f3aa3f1446fa9
+
+## Week-12
+### Task: Integrating event application components to event page
+**Duration:** 1 Hour   
+**Type of Work:** Implementation  
+**Details:**  For the applications, I implemented two buttons for player and spectator applications, and I connected them to the backend. I also implemented some checks over these buttons. I made these buttons to be enabled only when the viewer user is a logged in user and the user is not a player/spectator already and the user is not an applicant to be a player/spectator already and the capacity is not full, correspondingly for both buttons. I also added “View application” buttons to the side of players and spectators. These buttons are only visible to the event creator.   
+[#300](https://github.com/bounswe/2021SpringGroup2/issues/300), PR: [#327](https://github.com/bounswe/2021SpringGroup2/pull/327)  
+**Commits:**   
+* https://github.com/bounswe/2021SpringGroup2/pull/327/commits/617eee0d08d4ca3073439b6f598ba8df1d9f40cf
+* https://github.com/bounswe/2021SpringGroup2/pull/327/commits/13fc39e807378f5f0203bec8c8c9c413e19776a5
+* https://github.com/bounswe/2021SpringGroup2/pull/327/commits/0c191a8ef4e4175bfb6f920357622bd56874261a
+* https://github.com/bounswe/2021SpringGroup2/pull/327/commits/80f49094ccd358b77a0857cbb8cd0e1df64a4fa7
+* https://github.com/bounswe/2021SpringGroup2/pull/327/commits/67d623e5a4a75afb401a50185ba535efa750ec96
+* https://github.com/bounswe/2021SpringGroup2/pull/327/commits/67d623e5a4a75afb401a50185ba535efa750ec96
+
+
+### Task: Pull request review&bug reports
+**Duration:** 1.5 Hours   
+**Type of Work:** Review  
+**Details:** During these two weeks, I noticed some bugs and reported them, I also participated in the review of a few pull requests.  
+**Bugs:**
+* https://github.com/bounswe/2021SpringGroup2/issues/294
+* https://github.com/bounswe/2021SpringGroup2/issues/306   
+**Reviews:**   
+* https://github.com/bounswe/2021SpringGroup2/pull/266
+* https://github.com/bounswe/2021SpringGroup2/pull/296
+* https://github.com/bounswe/2021SpringGroup2/pull/297
+* https://github.com/bounswe/2021SpringGroup2/pull/307
+* https://github.com/bounswe/2021SpringGroup2/pull/326
+* https://github.com/bounswe/2021SpringGroup2/pull/329
+* https://github.com/bounswe/2021SpringGroup2/pull/331
+* https://github.com/bounswe/2021SpringGroup2/pull/366
+
+### Task: Integrating comments to event and equipment pages
+**Duration:** 1 Hour   
+**Type of Work:** Implementation  
+**Details:**  I started this task by changing the controller methods of comments&answers because the API documentation was changed when backend was implementing this functionality. After I changed the controller methods, I also changed the details of my unit tests since they were also checking the controller methods with mock response data. I finally integrated “Comments” buttons to event and equipment pages. For this, I found the details such as event id, equipment id and send it to comments component as a parameter. I also sent if the post is an event or equipment post. 
+PR: [#347](https://github.com/bounswe/2021SpringGroup2/pull/347)  
+**Commits:**   
+* https://github.com/bounswe/2021SpringGroup2/pull/347/commits/726363abfd5b03b96624b0a2f225f0aaa5efd750
+* https://github.com/bounswe/2021SpringGroup2/pull/347/commits/ce1996518214c688d3ac5b971897e8a83c956d6f
+* https://github.com/bounswe/2021SpringGroup2/pull/347/commits/2be15e937f9493102a2d418fcde422d05fa7489b
+* https://github.com/bounswe/2021SpringGroup2/pull/347/commits/79071eb67d1dbb757c39128336fb43d52d2fc5dc
+
+
+### Task: Implementing the create equipment page 
+**Duration:** 1.5 Hours   
+**Type of Work:** Implementation  
+**Details:**  I developed the equipment creation page according to our requirements. I implemented this page by following the event page creation template since they are very similar. I just removed event specific fields and added equipment page specific fields such as equipment type and URL. To check if the given URL string is valid, I implemented a link format checker function using regular expressions. I just checked if the given has www. or http:// or https:// at the beginning and it has a domain segment separation with a dot like equipment.com. I used this function to check the URL string whenever user types in the URL field and I displayed an alert in case the string is not a valid URL.  
+[#365](https://github.com/bounswe/2021SpringGroup2/issues/365), PR: [#328](https://github.com/bounswe/2021SpringGroup2/pull/328)  
+**Commits:**   
+* https://github.com/bounswe/2021SpringGroup2/pull/328/commits/b5deb49e2d8dd6a29a6c6c4b84bc88b140875aae
+* https://github.com/bounswe/2021SpringGroup2/pull/328/commits/ce995af99d8e7564fc7442e0bb0872de973f381e
+* https://github.com/bounswe/2021SpringGroup2/pull/328/commits/680d18b08707689745c2ff284116c7fc29e63b00
+* https://github.com/bounswe/2021SpringGroup2/pull/328/commits/8b9f48af8fc6e09118a61abc206398c8e934e540
+
+### Task: Implementing the unit tests for create equipment page 
+**Duration:** 1 Hour   
+**Type of Work:** Implementation  
+**Details:**  I implemented a URL format check function in the create equipment page, I decided to write unit tests for checking this function. I tried many false strings without http://, www. or https:// at the beginning and without domain separation like .com .edu… and checked if the response from the function is false. I also tried valid URL’s and checked if they are identified as valid.  
+[#365](https://github.com/bounswe/2021SpringGroup2/issues/365), PR: [#350](https://github.com/bounswe/2021SpringGroup2/pull/350)  
+**Commits:**   
+* https://github.com/bounswe/2021SpringGroup2/pull/350/commits/f50541bd162c89ef64845893387a6603bb60a4b8
+
+### Task: Implementing the unit tests for forgot password page 
+**Duration:** 1 Hour   
+**Type of Work:** Implementation  
+**Details:** I implemented email and password check functions in this milestone, I decided to write unit tests for these functions. For email check function, I tried many valid and invalid email strings and checked if they are correctly identified as valid and invalid. For password check function, I similarly tried many false strings with insufficient length or lacking character and checked if they are identified as invalid. I also tried some valid password strings.  
+[#367](https://github.com/bounswe/2021SpringGroup2/issues/367), PR: [#304](https://github.com/bounswe/2021SpringGroup2/pull/304)  
+**Commits:**   
+* https://github.com/bounswe/2021SpringGroup2/pull/304/commits/6521813fe702561245f27aa54641341be25ed7f5
+
+### Task: Implementing the unit tests for badges
+**Duration:** 2 Hours   
+**Type of Work:** Implementation  
+**Details:**  For displaying the badges, I checked if the responses got from the backend are formatted correctly before used in components. For fetching the badges of a user, I checked the calls made to the individual badge detail fetch method since this method should be called for each badge of the user.  
+[#369](https://github.com/bounswe/2021SpringGroup2/issues/369), PR: [#352](https://github.com/bounswe/2021SpringGroup2/pull/352)  
+**Commits:**   
+* https://github.com/bounswe/2021SpringGroup2/pull/352/commits/372c536904c9abac2fd51dbfbdfc913d4b906b46
+* https://github.com/bounswe/2021SpringGroup2/pull/352/commits/d34e60e5f439df9945ba63418d02434f4cc0adbe
+* https://github.com/bounswe/2021SpringGroup2/pull/352/commits/479da53581cd53afb470e6c64dae84ddedee5c07
+* https://github.com/bounswe/2021SpringGroup2/pull/352/commits/f4d5abadf6666fe828d9ccb7e1b137d4b714537f
+* https://github.com/bounswe/2021SpringGroup2/pull/352/commits/8edea6bf78094133049f5706c1702915761f65a8
+
+### Task: Implementing the unit tests for event applications
+**Duration:** 2 Hours   
+**Type of Work:** Implementation  
+**Details:**  I checked if the controller method makes the correct number of calls to the user info fetching function. I also checked if the responses are formatted correctly.
+For the requests sent to the backend for applications and evaluating applications, I checked if the bodies are in the correct format given the parameters and if the method type is POST, as it is decided on the API documentation.  
+[#370](https://github.com/bounswe/2021SpringGroup2/issues/370), PR: [#355](https://github.com/bounswe/2021SpringGroup2/pull/355)  
+**Commits:**   
+* https://github.com/bounswe/2021SpringGroup2/pull/355/commits/0a2709689a44a0e74c1732cc22a66fb373dd1c92
+* https://github.com/bounswe/2021SpringGroup2/pull/355/commits/61a520829bc8b4bbf99d8a00a4c056ab760f95fe
+* https://github.com/bounswe/2021SpringGroup2/pull/355/commits/de97e3256a939e8356ee95c8ead56bf01211033c
+* https://github.com/bounswe/2021SpringGroup2/pull/355/commits/c3deaea17b5db0bb2377a9a7062da86edd98fde0
+* https://github.com/bounswe/2021SpringGroup2/pull/355/commits/c3deaea17b5db0bb2377a9a7062da86edd98fde0
+
+## Week-13
+### Task: Writing the individual milestone report
+**Duration:** 3 Hours    
+**Type of Work:** Documentation  
+**Details:** I wrote my personal milestone report where I explained my contributions in detail and explained my implementations together with images of the pages I implemented, links to the related issues, pull requests and commits.
+
+
 </details>
