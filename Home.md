@@ -4,7 +4,7 @@
   <img src="https://user-images.githubusercontent.com/52797716/140935836-c313f1fe-f0ca-4dcf-a6a4-6848e5b36da6.png" alt="rebound" width="700" height="400">
 </div>
 
-reBOUNd is a community based project that is focused on sports. Our project aims to bring together people who are willing to play sports through sport events. Users can create new sports events or apply to other people's events. Also, these sports events are supported by equipment posts, which people can create to display their sports equipment to find customers. Our project also allows users to interact with each other through conversations in the comments sections and by giving badges to each other.
+reBOUNd is a community based project that is focused on sports. Our project aims to bring together people who are willing to play sports through sport events. Users can create new sports events or apply to other people's events. Also, these sports events are supported by equipment posts, which people can create to display their sports equipment. Our project also allows users to interact with each other through conversations in the comments sections and by giving badges to each other.
 ## Our Squad
 We are computer engineering students from Boğaziçi University, and this is our project repository for our journey of software development during the courses CMPE 352 Fundamentals of Software Engineering, and CMPE 451 Project Development in Software Engineering.
 | | | | | | 
