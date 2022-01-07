@@ -16,20 +16,11 @@
 * Kerem Zaman
 # Agenda
 * Deciding on the tasks every team is going to deal with this week
-* Writing documentation for some of the API's we are going to use this week
-* Fixing some outdated API documentation
 * Getting each other up to date about the things done.
 
 
 
 # Meeting Notes
-* Frontend and Android View All Events functionality is complete. Waiting for API.
-* Create Post API needs to be redone.
-* Until next week we want to complete Search Event functionality.
+* Not much was completed since the Milestone 2 Presentation
+* Decided that we need to implement the core functionalities first.
 
-# Task Distribution
-| Team | Task | 
-|--------|----------- |
-| Frontend | Search Event |
-| Backend | Post API's, Search Event Post API, API documentation|
-| Android | Search Event |
