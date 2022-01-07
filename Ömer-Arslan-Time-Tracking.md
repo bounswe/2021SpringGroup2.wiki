@@ -158,3 +158,8 @@ deleted.(0.25 hours)
 * Fixing errors
 * Fixing typos
 * Testing scenarios
+# **Week 9** (19.12.2021 - 25.12.2021)
+* I was in quarantine because my COVID-19 test result came as positive. I could not do anything except resting.
+# **Week 10** (26.12.2021 - 01.01.2022)
+### Task: Give Badges to Users and Show the Badges in Detail (10 hours)
+* [Linked Issue](https://github.com/bounswe/2021SpringGroup2/issues/375)
