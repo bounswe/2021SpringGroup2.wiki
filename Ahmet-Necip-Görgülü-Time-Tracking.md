@@ -102,5 +102,24 @@
 ## 14-21 December
 * Make map markers create a box taking them as corners.(2 hours)(Implementation)
 * Setting default values and field checks for Search Event and Create Event(1 hour)(Implementation)
-
+## 21-28 December
+* Adjusted View All Events and Search Events functionalities so they are compatible with pagination(2 hours)(Enhancement)
+* Implemented working OnClickListeners to Recycle Adapters(2 hours)(Enhancement)
+* Implemented a feature where users can see the events they have created from their profile (2 hours)(Implementation)
+* Implemented User Search Funcitonality (2 hours)(Implementation)
+* Imlemented Detailed User Result page (1 hour)(Implementation)
+* Implemented the adapter for discussion related recyclerViews (1 hour)(Implementation)
+* Designed the Equipment CardView (15 minutes)(Implementation)
+## 28 December 2021 - 04 January 2022
+* Designed the Detailed Equipment Page (30 minutes)(Implementation)
+* Implemented Comment Functionality for events and equipment (4 hours)(Implementation)
+* Implemented Create Event functionality (1 hour)(Implementation)
+* Implemented Answer to Comment Functionality for events and equipment(2 hours)(Implementation)
+* Implemented Follow+Block functionalities (2 hours)(Implementation) - Block functionality was later removed from the build since it served no purpose.
+* Reworked the User Search to work with the new API(1 hour 30 minutes)(Enhancement)
+* Implemented "View events a user has participated in" functionality. (1 hour)(Implementation)
+* Implemented "View players, spectators participating in an event" funcitonality (1 hour)(Implementation)
+* Added MapView for event and equipment location. (1 hour)(Implemetation)
+* QOL changes on MapView (1 hour)(Implementation)
+* Event creator added to detailed event page (30 minutes)(Implementation)
 
