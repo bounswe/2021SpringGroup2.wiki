@@ -1,6 +1,6 @@
 # CMPE 451
 
-## 07.11.2021 - 14.11.2021
+## WEEK 1
 
 ### Task: Learning React (1 Hour)
 * I watched videos and read documents.
@@ -11,14 +11,14 @@
 * Pull request: #169
 * I have added logo, home page button, personal page button, notifications button, search button and sign up button.
 
-## 25.10.2021 - 31.10.2021
+## WEEK 2
 
 ### Task: Team Meeting (1 Hour)
 
 ### Task: Learning React (2 Hours)
 * I watched videos and read documents.
 
-## 01.11.2021 - 07.11.2021
+## WEEK 3
 
 ### Task: UI Implementation Help (1 Hour)
 * I did my own repository research and write them to my repository reseaarch page.
@@ -29,17 +29,55 @@
 ### Task: Editing RAM and Project Plan
 * We have orginized RAM and project plan.
 
-## 15.11.2021 - 22.11.2021
+## WEEK 5
 
 ### Task: Learning Hooks and Other React Details (3 Hours)
 
-## 23.11.2021 - 29.11.2021
+## WEEK 6
 
 ### Task: Implementing View Event Page for All Events
 * I started impementation of exploring events.
 
 ### Task: Navigation Sign Up Control
 * I tried to add sign up control to navogation.
+
+## WEEK 7
+
+### Task: Implementing View Event Page
+* I have implemented view event page. It has features of an event. When users want to see detaild of an event, it shows type of sport, location, event date, minimum and maximum ages, minimum and maximum skill levels, event owner, vreation date and player capacity informatio of that event. It also has an image of the sport which is taken from Decathlon sports api. It has further features that we have added later.
+
+### Task: Adding Sport Type Filter to the Search Event Page
+* Because we forgot before, I have added sport type filter to the search event page. It has sport types as text and users can select which event they want to search. While implementing, I have used Decathlon sports api for sport names. 
+
+## WEEK 8
+
+### Task: Session variables should be fixed.
+* When users refreshed the page, data was getting lost. I fixed this probem by using local storage. Access and refresh tokens are working right now.
+
+### Task: Creating View Equipment Page
+* I have implemented a page that has content, type of sport, type of equipment, creation date, location information of an equipment. When users search equipments or go to equipments from events, this page shows itself. It has more features that we have added after.
+
+### Task: Navigation Restart
+* When users log in or log out, navigation buttons and features should be changed. Before I have implemented this function, users must restart the page to renew navigation. Now, it updates automatically.
+
+## WEEK 9
+
+### Task: Updating Navigation Buttons for Logged In Users and Logged Out Users
+* For logged in users, there are home, search, new event, new equipment, profile and log out buttons and for logged out users, there are home, search, sign up and log in buttons in the navigation. 
+
+### Task: Fixing Event Page sport Images
+* For most events, there was no picture on the event page. It was because we were using more limited type of api for sports. I have changed the implementation to make it more comprehensive. 
+
+### Task: Creating Event Cards for View Equipment Page
+* I have added recommended events for each equipment. There are three events for every equipment which are selected according to sport type of equipment. Users can click on the events to see page of that event.
+
+### Task: Creating Equipment Cards for Event Page
+* I have added recommended equipments for each event. There are three equipments for every event which are selected according to sport type of event. Users can click on the equipments to see page of that equipment. 
+
+### Task: Adding Events to Profile Page
+* Users can see their applied and owned events in their own profile page. It helps them to manage their events easily. They can click events from their profile page to see pages of that events. I have implemented applied and owned events as two tags to make them use properly and easily.
+
+
 
 # CMPE 352
 
