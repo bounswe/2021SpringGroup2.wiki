@@ -350,6 +350,21 @@ Work: I draw a schema and worked on about the task. After I implemented this.
 
 Duration: 10 Hours
 
+## Week 10
+
+**Task: Merging the necessary parts.**
+
+Work: Synchronized old commits and new commits.
+
+Duration: 2 Hours
+
+## Week 11
+
+**Task: Reverting the old broken commit and reimplementing same feature.**
+
+Work: Fixed the broken commit, returned the android branch to old one and merged reimplemented code.
+
+Duration: 4 Hours
 
 
 
