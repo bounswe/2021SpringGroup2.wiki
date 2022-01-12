@@ -241,7 +241,7 @@ https://www.youtube.com/watch?v=n-FTlQ7Djqc ( I watched first 14 videos from the
 **Duration:** 2 hours <br/>
 **Type of Work:** Coding <br/>
 **Details:** I have tried to write test for my post and get functions related to comments and answers. 
-[(Related commit)](https://github.com/bounswe/2021SpringGroup2/commit/0b4bc02116b658cb95093b0ff3f2c34ae2955006) <br/> [(Related pull request)](https://github.com/bounswe/2021SpringGroup2/pull/248) <br/> [(Related issue)](https://github.com/bounswe/2021SpringGroup2/issues/359) 
+[(Related commit)](https://github.com/bounswe/2021SpringGroup2/commit/0b4bc02116b658cb95093b0ff3f2c34ae2955006) <br/> [(Related pull request)](https://github.com/bounswe/2021SpringGroup2/pull/360) <br/> [(Related issue)](https://github.com/bounswe/2021SpringGroup2/issues/359) 
 
 ### Task: Opening pull request for comments and answers
 **Duration:** 10 minutes <br/>
