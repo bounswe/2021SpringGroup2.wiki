@@ -47,6 +47,15 @@
 | Task  | Duration | Type of Work | Additional |
 | ------------- | ------------- | ------------- | ------------- |
 | Reviewing a pull request of event application | 30 minutes | Implementation | Here is [Pull Request](https://github.com/bounswe/2021SpringGroup2/pull/276) |
+| Bug Report: Birthday creates error in the signup page | 60 minutes | Implementation | [Related issue](https://github.com/bounswe/2021SpringGroup2/issues/267)[Pull Request](https://github.com/bounswe/2021SpringGroup2/pull/285) |
+|  Updating the event card views: Birthday creates error in the signup page | 60 minutes | Implementation | [Related issue](https://github.com/bounswe/2021SpringGroup2/issues/277)[Pull Request](https://github.com/bounswe/2021SpringGroup2/pull/310) |
+| Adding map filter to the search page | 60 minutes | Implementation | [Related issue](https://github.com/bounswe/2021SpringGroup2/issues/279)[Pull Request](https://github.com/bounswe/2021SpringGroup2/pull/366) |
+|  Adding search parameters to the search events page | 60 minutes | Implementation | [Related issue](https://github.com/bounswe/2021SpringGroup2/issues/280)[Pull Request](https://github.com/bounswe/2021SpringGroup2/pull/329) |
+|  Search Equipments Page And Equipment Card Views | 60 minutes | Implementation | [Related issue](https://github.com/bounswe/2021SpringGroup2/issues/330)[Pull Request](https://github.com/bounswe/2021SpringGroup2/pull/341) |
+| User Search Functionality | 60 minutes | Implementation | [Related issue](https://github.com/bounswe/2021SpringGroup2/issues/348)[Pull Request](https://github.com/bounswe/2021SpringGroup2/pull/349) |
+| Bug Report: Search page sport type filter | 60 minutes | Implementation | [Related issue](https://github.com/bounswe/2021SpringGroup2/issues/333)[Pull Request](https://github.com/bounswe/2021SpringGroup2/pull/366) |
+| . Unit Tests for Search Page | 60 minutes | Implementation | [Related issue](https://github.com/bounswe/2021SpringGroup2/issues/353)[Pull Request](https://github.com/bounswe/2021SpringGroup2/pull/358) |
+
 
 
 # CMPE352
